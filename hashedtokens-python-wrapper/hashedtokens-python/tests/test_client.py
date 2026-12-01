@@ -93,12 +93,14 @@ class EDMSMock:
         disconnect_ws=False,
         send_result=True,
         omit_transaction_id=False,
+        result_op="insert",
     ):
         self.status_code = status_code
         self.immediate_error = immediate_error
         self.disconnect_ws = disconnect_ws
         self.send_result = send_result
         self.omit_transaction_id = omit_transaction_id
+        self.result_op = result_op
         self.submissions = []
         self.order = []
         self.ws_writers = []
@@ -236,7 +238,7 @@ class EDMSMock:
                         "type": "DevApiResult",
                         "payload": {
                             "transaction_id": "unrelated",
-                            "op": "insert",
+                            "op": self.result_op,
                             "result": self._result("unrelated", submission),
                         },
                     },
@@ -247,7 +249,7 @@ class EDMSMock:
                         "type": "DevApiResult",
                         "payload": {
                             "transaction_id": transaction_id,
-                            "op": "insert",
+                            "op": self.result_op,
                             "result": self._result(transaction_id, submission),
                         },
                     },
@@ -367,6 +369,19 @@ class WrapperTests(unittest.IsolatedAsyncioTestCase):
         result = await request(self.target.url, method="GET", edms_url=self.edms.base_url)
 
         self.assertEqual(result.ht_response["status"]["code"], 104)
+
+    async def test_namespaced_insert_operation_is_accepted(self):
+        self.edms.result_op = "api_collections_insert"
+
+        result = await request(self.target.url, method="GET", edms_url=self.edms.base_url)
+
+        self.assertEqual(result.ht_response["status"]["code"], 0)
+
+    async def test_unrelated_operation_is_rejected(self):
+        self.edms.result_op = "api_collections_delete"
+
+        with self.assertRaisesRegex(EDMSProtocolError, "api_collections_delete"):
+            await request(self.target.url, method="GET", edms_url=self.edms.base_url)
 
     async def test_edms_test_timeout_status_is_not_client_timeout(self):
         self.edms.status_code = 106

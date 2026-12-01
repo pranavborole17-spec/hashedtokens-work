@@ -53,6 +53,7 @@ _SENSITIVE_HEADERS = {
 _COLLECTIONS_ROUTE = "/hashedtokens/edms/api/collections/"
 _WEBSOCKET_ROUTE = "/hashedtokens/edms/api/ws"
 _ENDPOINT_LOOKUP_ROUTE = "/endpoints/lookup"
+_INSERT_OPERATION_NAMES = {"insert", "api_collections_insert"}
 
 
 class WrapperError(Exception):
@@ -246,9 +247,12 @@ async def request(
                     "Timed out waiting for the EDMS WebSocket result",
                     response_obj,
                 )
-                if event_payload.get("op") != "insert":
+                operation = event_payload.get("op")
+                if operation not in _INSERT_OPERATION_NAMES:
                     raise EDMSProtocolError(
-                        "EDMS returned a result for an unexpected operation",
+                        "EDMS returned op={!r} for transaction {}; expected 'insert'".format(
+                            operation, transaction_id
+                        ),
                         response_obj,
                         submission,
                     )
