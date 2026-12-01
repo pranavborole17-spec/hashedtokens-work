@@ -1,33 +1,25 @@
-"""HashedTokens package."""
+"""Blocking Python client for the HashedTokens EDMS API."""
 
 from .client import (
     EDMSIntegrationError,
     EDMSProtocolError,
     RequestResult,
+    TargetResponse,
     TransactionTimeout,
     WrapperError,
     request,
 )
-from .async_http import (
-    AsyncHTTPResponse,
-    HTTPClientError,
-    HTTPConnectionError,
-    HTTPProtocolError,
-    HTTPRequestTimeout,
-    request_external,
-)
+from .sync_http import HTTPClientError, HTTPConnectionError, HTTPRequestTimeout
 
 __all__ = [
-    "AsyncHTTPResponse",
     "EDMSIntegrationError",
     "EDMSProtocolError",
     "HTTPClientError",
     "HTTPConnectionError",
-    "HTTPProtocolError",
     "HTTPRequestTimeout",
     "RequestResult",
+    "TargetResponse",
     "TransactionTimeout",
     "WrapperError",
     "request",
-    "request_external",
 ]
