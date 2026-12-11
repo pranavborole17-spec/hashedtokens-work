@@ -1,0 +1,23 @@
+[
+  {
+    "data": {
+      "capacity": "128 GB",
+      "color": "Cloudy White"
+    },
+    "id": "1",
+    "name": "Google Pixel 6 Pro"
+  },
+  {
+    "data": null,
+    "id": "2",
+    "name": "Apple iPhone 12 Mini, 256GB, Blue"
+  },
+  {
+    "data": {
+      "capacity GB": 512,
+      "color": "Cloudy White"
+    },
+    "id": "3",
+    "name": "Apple iPhone 12 Pro Max"
+  }
+]

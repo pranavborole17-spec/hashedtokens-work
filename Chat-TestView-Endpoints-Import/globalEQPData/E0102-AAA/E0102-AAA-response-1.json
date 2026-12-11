@@ -1,0 +1,26 @@
+{
+  "count": 324568,
+  "country": [
+    {
+      "country_id": "US",
+      "probability": 0.290157
+    },
+    {
+      "country_id": "GB",
+      "probability": 0.14591
+    },
+    {
+      "country_id": "FR",
+      "probability": 0.127074
+    },
+    {
+      "country_id": "CA",
+      "probability": 0.081378
+    },
+    {
+      "country_id": "AU",
+      "probability": 0.034615
+    }
+  ],
+  "name": "jordan"
+}

@@ -1,0 +1,33 @@
+{
+  "request_headers": {},
+  "response_headers": {
+    "access-control-allow-headers": "Content-Type",
+    "access-control-allow-methods": "GET,POST,PUT,DELETE,OPTIONS",
+    "access-control-allow-origin": "*",
+    "age": "35",
+    "api-entity-payload": "Line,LineStatus",
+    "cache-control": "public, must-revalidate, max-age=30, s-maxage=60",
+    "cf-cache-status": "DYNAMIC",
+    "cf-ray": "a68671a8ac790522-BOM",
+    "connection": "keep-alive",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Fri, 11 Dec 2026 18:10:04 GMT",
+    "server": "cloudflare",
+    "strict-transport-security": "max-age=31536000",
+    "transfer-encoding": "chunked",
+    "vary": "accept-encoding",
+    "via": "1.1 varnish",
+    "x-api": "Line",
+    "x-aspnet-version": "4.0.30319",
+    "x-backend": "api",
+    "x-cache": "HIT",
+    "x-cache-hits": "22",
+    "x-cacheable": "Yes. Cacheable",
+    "x-frame-options": "deny",
+    "x-operation": "Line_StatusByModeByPathModesQueryDetailQuerySeverityLevel",
+    "x-proxy-connection": "unset",
+    "x-ttl": "60.000",
+    "x-ttl-rule": "0",
+    "x-varnish": "2039903247 2039893034"
+  }
+}

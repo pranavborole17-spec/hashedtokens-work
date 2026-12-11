@@ -1,0 +1,13 @@
+{
+  "request_headers": {},
+  "response_headers": {
+    "connection": "keep-alive",
+    "content-length": "134905",
+    "content-type": "application/json",
+    "date": "Mon, 07 Dec 2026 09:01:53 GMT",
+    "server": "nginx/1.24.0",
+    "vary": "Accept-Encoding",
+    "x-cache-status": "MISS",
+    "x-served-by-header": "hl"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "GalleryNumber": "822",
+  "accessionNumber": "1993.132",
+  "accessionYear": "1993",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/ep/original/LC-EP_1993_132_suppl_CH-004.jpg",
+    "https://images.metmuseum.org/CRDImages/ep/original/LC-EP_1993_132_suppl_CH-003.jpg",
+    "https://images.metmuseum.org/CRDImages/ep/original/LC-EP_1993_132_suppl_CH-002.jpg",
+    "https://images.metmuseum.org/CRDImages/ep/original/LC-EP_1993_132_suppl_CH-001.jpg"
+  ],
+  "artistAlphaSort": "Gogh, Vincent van",
+  "artistBeginDate": "1853",
+  "artistDisplayBio": "Dutch, Zundert 1853–1890 Auvers-sur-Oise",
+  "artistDisplayName": "Vincent van Gogh",
+  "artistEndDate": "1890",
+  "artistGender": "",
+  "artistNationality": "Dutch",
+  "artistPrefix": "",
+  "artistRole": "Artist",
+  "artistSuffix": "",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500115588",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q5582",
+  "city": "",
+  "classification": "Paintings",
+  "constituents": [
+    {
+      "constituentID": 161947,
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500115588",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q5582",
+      "gender": "",
+      "name": "Vincent van Gogh",
+      "role": "Artist"
+    }
+  ],
+  "country": "",
+  "county": "",
+  "creditLine": "Purchase, The Annenberg Foundation Gift, 1993",
+  "culture": "",
+  "department": "European Paintings",
+  "dimensions": "28 13/16 × 36 3/4 in. (73.2 × 93.4 cm)",
+  "dynasty": "",
+  "excavation": "",
+  "geographyType": "",
+  "isHighlight": true,
+  "isPublicDomain": true,
+  "isTimelineWork": true,
+  "linkResource": "",
+  "locale": "",
+  "locus": "",
+  "measurements": [
+    {
+      "elementDescription": "See Notes in Description",
+      "elementMeasurements": {
+        "Height": 75.24765,
+        "Width": 94.93269
+      },
+      "elementName": "Glazing"
+    },
+    {
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 73.2,
+        "Width": 93.4
+      },
+      "elementName": "Overall"
+    }
+  ],
+  "medium": "Oil on canvas",
+  "metadataDate": "2026-12-03T04:52:51.443Z",
+  "objectBeginDate": 1889,
+  "objectDate": "1889",
+  "objectEndDate": 1889,
+  "objectID": 436535,
+  "objectName": "Painting",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/436535",
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q18689458",
+  "period": "",
+  "portfolio": "",
+  "primaryImage": "https://images.metmuseum.org/CRDImages/ep/original/DP-42549-001.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-42549-001.jpg",
+  "region": "",
+  "reign": "",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "rightsAndReproduction": "",
+  "river": "",
+  "state": "",
+  "subregion": "",
+  "tags": [
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300132294",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q191163",
+      "term": "Landscapes"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300343641",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q146911",
+      "term": "Cypresses"
+    },
+    {
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300133099",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q1313",
+      "term": "Summer"
+    }
+  ],
+  "title": "Wheat Field with Cypresses"
+}

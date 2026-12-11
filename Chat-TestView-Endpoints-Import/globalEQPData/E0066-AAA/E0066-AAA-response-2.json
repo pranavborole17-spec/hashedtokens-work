@@ -1,0 +1,60 @@
+[
+  {
+    "lastupdated": "2026-11-11",
+    "page": 1,
+    "pages": 22,
+    "per_page": 3,
+    "sourceid": "2",
+    "total": 66
+  },
+  [
+    {
+      "country": {
+        "id": "IN",
+        "value": "India"
+      },
+      "countryiso3code": "IND",
+      "date": "2025",
+      "decimal": 0,
+      "indicator": {
+        "id": "SP.POP.TOTL",
+        "value": "Population, total"
+      },
+      "obs_status": "",
+      "unit": "",
+      "value": 1463865525
+    },
+    {
+      "country": {
+        "id": "IN",
+        "value": "India"
+      },
+      "countryiso3code": "IND",
+      "date": "2024",
+      "decimal": 0,
+      "indicator": {
+        "id": "SP.POP.TOTL",
+        "value": "Population, total"
+      },
+      "obs_status": "",
+      "unit": "",
+      "value": 1450935791
+    },
+    {
+      "country": {
+        "id": "IN",
+        "value": "India"
+      },
+      "countryiso3code": "IND",
+      "date": "2023",
+      "decimal": 0,
+      "indicator": {
+        "id": "SP.POP.TOTL",
+        "value": "Population, total"
+      },
+      "obs_status": "",
+      "unit": "",
+      "value": 1438069596
+    }
+  ]
+]

@@ -1,0 +1,116 @@
+{
+  "info": {
+    "page": 1,
+    "results": 2,
+    "seed": "5c8f0f6cf62cb202",
+    "version": "1.4"
+  },
+  "results": [
+    {
+      "cell": "000-000-0000",
+      "dob": {
+        "age": 27,
+        "date": "2000-01-01T00:00:00.000Z"
+      },
+      "email": "redacted@example.invalid",
+      "gender": "male",
+      "id": {
+        "name": "PPS",
+        "value": "redacted"
+      },
+      "location": {
+        "city": "Demo",
+        "coordinates": {
+          "latitude": "0.0000",
+          "longitude": "0.0000"
+        },
+        "country": "Ireland",
+        "postcode": "redacted",
+        "state": "Demo",
+        "street": "redacted",
+        "timezone": {
+          "description": "Kaliningrad, South Africa",
+          "offset": "+2:00"
+        }
+      },
+      "login": {
+        "md5": "redacted",
+        "password": "redacted",
+        "salt": "redacted",
+        "sha1": "redacted",
+        "sha256": "redacted",
+        "username": "redacted",
+        "uuid": "redacted"
+      },
+      "name": {
+        "first": "Demo",
+        "last": "Demo",
+        "title": "Mr"
+      },
+      "nat": "IE",
+      "phone": "000-000-0000",
+      "picture": {
+        "large": "https://randomuser.me/api/portraits/men/34.jpg",
+        "medium": "https://randomuser.me/api/portraits/med/men/34.jpg",
+        "thumbnail": "https://randomuser.me/api/portraits/thumb/men/34.jpg"
+      },
+      "registered": {
+        "age": 13,
+        "date": "2000-01-01T00:00:00.000Z"
+      }
+    },
+    {
+      "cell": "000-000-0000",
+      "dob": {
+        "age": 34,
+        "date": "2000-01-01T00:00:00.000Z"
+      },
+      "email": "redacted@example.invalid",
+      "gender": "male",
+      "id": {
+        "name": "SVNR",
+        "value": "redacted"
+      },
+      "location": {
+        "city": "Demo",
+        "coordinates": {
+          "latitude": "0.0000",
+          "longitude": "0.0000"
+        },
+        "country": "Germany",
+        "postcode": "redacted",
+        "state": "Demo",
+        "street": "redacted",
+        "timezone": {
+          "description": "Adelaide, Darwin",
+          "offset": "+9:30"
+        }
+      },
+      "login": {
+        "md5": "redacted",
+        "password": "redacted",
+        "salt": "redacted",
+        "sha1": "redacted",
+        "sha256": "redacted",
+        "username": "redacted",
+        "uuid": "redacted"
+      },
+      "name": {
+        "first": "Demo",
+        "last": "Demo",
+        "title": "Mr"
+      },
+      "nat": "DE",
+      "phone": "000-000-0000",
+      "picture": {
+        "large": "https://randomuser.me/api/portraits/men/94.jpg",
+        "medium": "https://randomuser.me/api/portraits/med/men/94.jpg",
+        "thumbnail": "https://randomuser.me/api/portraits/thumb/men/94.jpg"
+      },
+      "registered": {
+        "age": 6,
+        "date": "2000-01-01T00:00:00.000Z"
+      }
+    }
+  ]
+}

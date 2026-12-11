@@ -1,0 +1,107 @@
+[
+  {
+    "data": {
+      "capacity": "128 GB",
+      "color": "Cloudy White"
+    },
+    "id": "1",
+    "name": "Google Pixel 6 Pro"
+  },
+  {
+    "data": null,
+    "id": "2",
+    "name": "Apple iPhone 12 Mini, 256GB, Blue"
+  },
+  {
+    "data": {
+      "capacity GB": 512,
+      "color": "Cloudy White"
+    },
+    "id": "3",
+    "name": "Apple iPhone 12 Pro Max"
+  },
+  {
+    "data": {
+      "color": "Purple",
+      "price": 389.99
+    },
+    "id": "4",
+    "name": "Apple iPhone 11, 64GB"
+  },
+  {
+    "data": {
+      "color": "Brown",
+      "price": 689.99
+    },
+    "id": "5",
+    "name": "Samsung Galaxy Z Fold2"
+  },
+  {
+    "data": {
+      "generation": "3rd",
+      "price": 120
+    },
+    "id": "6",
+    "name": "Apple AirPods"
+  },
+  {
+    "data": {
+      "CPU model": "Intel Core i9",
+      "Hard disk size": "1 TB",
+      "price": 1849.99,
+      "year": 2019
+    },
+    "id": "7",
+    "name": "Apple MacBook Pro 16"
+  },
+  {
+    "data": {
+      "Case Size": "41mm",
+      "Strap Colour": "Elderberry"
+    },
+    "id": "8",
+    "name": "Apple Watch Series 8"
+  },
+  {
+    "data": {
+      "Color": "Red",
+      "Description": "High-performance wireless noise cancelling headphones"
+    },
+    "id": "9",
+    "name": "Beats Studio3 Wireless"
+  },
+  {
+    "data": {
+      "Capacity": "64 GB",
+      "Screen size": 7.9
+    },
+    "id": "10",
+    "name": "Apple iPad Mini 5th Gen"
+  },
+  {
+    "data": {
+      "Capacity": "254 GB",
+      "Screen size": 7.9
+    },
+    "id": "11",
+    "name": "Apple iPad Mini 5th Gen"
+  },
+  {
+    "data": {
+      "Capacity": "64 GB",
+      "Generation": "4th",
+      "Price": "419.99"
+    },
+    "id": "12",
+    "name": "Apple iPad Air"
+  },
+  {
+    "data": {
+      "Capacity": "256 GB",
+      "Generation": "4th",
+      "Price": "519.99"
+    },
+    "id": "13",
+    "name": "Apple iPad Air"
+  }
+]

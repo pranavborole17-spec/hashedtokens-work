@@ -1,0 +1,23 @@
+{
+  "current": {
+    "carbon_monoxide": 551.0,
+    "interval": 3600,
+    "pm10": 70.3,
+    "pm2_5": 68.9,
+    "time": "2026-12-04T12:00"
+  },
+  "current_units": {
+    "carbon_monoxide": "μg/m³",
+    "interval": "seconds",
+    "pm10": "μg/m³",
+    "pm2_5": "μg/m³",
+    "time": "iso8601"
+  },
+  "elevation": 6.0,
+  "generationtime_ms": 0.2219676971435547,
+  "latitude": 19.099998,
+  "longitude": 72.90001,
+  "timezone": "GMT",
+  "timezone_abbreviation": "GMT",
+  "utc_offset_seconds": 0
+}

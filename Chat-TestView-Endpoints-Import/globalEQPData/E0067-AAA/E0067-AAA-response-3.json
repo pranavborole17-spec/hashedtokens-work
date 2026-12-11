@@ -1,0 +1,142 @@
+{
+  "bbox": [
+    -148.228,
+    38.786834716797,
+    0.70999997854233,
+    -122.75033569336,
+    64.083,
+    5
+  ],
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          -122.801002502441,
+          38.8401679992676,
+          2.04999995231628
+        ],
+        "type": "Point"
+      },
+      "id": "nc75474036",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "75474036",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nc75474036&format=geojson",
+        "dmin": 0.008507,
+        "felt": null,
+        "gap": 95,
+        "ids": ",nc75474036,",
+        "mag": 0.21,
+        "magType": "md",
+        "mmi": null,
+        "net": "nc",
+        "nst": 7,
+        "place": "7 km WNW of Cobb, CA",
+        "rms": 0.04,
+        "sig": 1,
+        "sources": ",nc,",
+        "status": "automatic",
+        "time": 1796495040910,
+        "title": "M 0.2 - 7 km WNW of Cobb, CA",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",nearby-cities,origin,phase-data,",
+        "tz": null,
+        "updated": 1796495139023,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75474036"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -148.228,
+          64.083,
+          5
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026ybscqn",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026ybscqn",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026ybscqn&format=geojson",
+        "dmin": 0.4,
+        "felt": null,
+        "gap": 58,
+        "ids": ",aka2026ybscqn,",
+        "mag": 1.6,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 19,
+        "place": "44 km E of Ferry, Alaska",
+        "rms": 0.7,
+        "sig": 39,
+        "sources": ",ak,",
+        "status": "automatic",
+        "time": 1796494854095,
+        "title": "M 1.6 - 44 km E of Ferry, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1796494964426,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ybscqn"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -122.750335693359,
+          38.7868347167969,
+          0.709999978542328
+        ],
+        "type": "Point"
+      },
+      "id": "nc75474031",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "75474031",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nc75474031&format=geojson",
+        "dmin": 0.01123,
+        "felt": null,
+        "gap": 89,
+        "ids": ",nc75474031,",
+        "mag": 0.75,
+        "magType": "md",
+        "mmi": null,
+        "net": "nc",
+        "nst": 8,
+        "place": "1 km NNE of The Geysers, CA",
+        "rms": 0.01,
+        "sig": 9,
+        "sources": ",nc,",
+        "status": "automatic",
+        "time": 1796494221340,
+        "title": "M 0.8 - 1 km NNE of The Geysers, CA",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",nearby-cities,origin,phase-data,",
+        "tz": null,
+        "updated": 1796494319003,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75474031"
+      },
+      "type": "Feature"
+    }
+  ],
+  "metadata": {
+    "api": "2.8.4",
+    "generated": 1796495685000,
+    "limit": 3,
+    "offset": 1,
+    "status": 200,
+    "title": "USGS Earthquakes",
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&limit=3"
+  },
+  "type": "FeatureCollection"
+}

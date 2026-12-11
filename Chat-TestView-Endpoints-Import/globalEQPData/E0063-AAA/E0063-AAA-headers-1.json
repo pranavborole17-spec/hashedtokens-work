@@ -1,0 +1,22 @@
+{
+  "request_headers": {},
+  "response_headers": {
+    "accept-ranges": "bytes",
+    "age": "26155",
+    "cache-control": "public, max-age=86400",
+    "cf-cache-status": "HIT",
+    "cf-ray": "a654fef419de1f8a-BOM",
+    "connection": "keep-alive",
+    "content-length": "71",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Sat, 05 Dec 2026 18:08:23 GMT",
+    "deprecation": "@1779103800",
+    "etag": "\"2f3a245a08ee57f703dd40024c79cccb\"",
+    "link": "<https://api.frankfurter.dev/v2/rates>; rel=\"successor-version\"",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=0ezhv4z%2BfccNZyUUFFmIJorlirNyb8%2FhNeo2eB1P0b1FXwaP0rDwdC2ed5OS9NbJxT%2FcsjDq7JiBjll%2BMfCOOOIkXMyCbGz3%2FqZ6epHAxPS5Fc6om2lSLdOmoWx7HagWxvM0KX0%3D\"}]}",
+    "server": "cloudflare",
+    "vary": "Origin",
+    "x-robots-tag": "noindex"
+  }
+}

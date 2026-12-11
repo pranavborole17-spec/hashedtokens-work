@@ -1,0 +1,28 @@
+{
+  "request_headers": {},
+  "response_headers": {
+    "access-control-allow-credentials": "true",
+    "age": "18475",
+    "cache-control": "no-store",
+    "cf-cache-status": "HIT",
+    "cf-ray": "a4a8236d8e7f3e44-SIN",
+    "connection": "keep-alive",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Wed, 14 Oct 2026 17:00:06 GMT",
+    "etag": "W/\"5e6-LuZgXJ6APIKHswyRKC9GQ6dxUNE\"",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=J5hxSXAkApnwzbbSGM9%2B80MfY24RuSNBTTwqWUmSc%2F4SCAQCFHlJGP4dlabHx22s11leiQLsAiHUQi6anMaD4UmbX381qmut1n9VwsYVbAL%2F52wumVs02hHy1rPMentB\"}]}",
+    "server": "cloudflare",
+    "strict-transport-security": "max-age=15552000; includeSubDomains",
+    "transfer-encoding": "chunked",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-dns-prefetch-control": "off",
+    "x-download-options": "noopen",
+    "x-frame-options": "SAMEORIGIN",
+    "x-ratelimit-limit": "100",
+    "x-ratelimit-remaining": "98",
+    "x-ratelimit-reset": "1791978733",
+    "x-xss-protection": "1; mode=block"
+  }
+}

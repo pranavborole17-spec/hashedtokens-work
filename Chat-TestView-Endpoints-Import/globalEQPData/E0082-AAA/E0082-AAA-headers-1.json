@@ -1,0 +1,29 @@
+{
+  "request_headers": {},
+  "response_headers": {
+    "access-control-allow-methods": "GET, HEAD, OPTIONS",
+    "access-control-allow-origin": "*",
+    "cache-control": "no-cache, no-store, must-revalidate",
+    "connection": "keep-alive",
+    "content-length": "45",
+    "content-security-policy": "default-src 'self'",
+    "content-type": "application/json;charset=UTF-8",
+    "date": "Mon, 07 Dec 2026 09:04:02 GMT",
+    "expires": "0",
+    "pragma": "no-cache",
+    "server": "nginx",
+    "strict-transport-security": "max-age=31536000; includeSubdomains",
+    "via": "1.1 5f86e7fa27035b38ef0ef45834a51c9c.cloudfront.net (CloudFront)",
+    "x-amz-cf-id": "ftcyU3omnwZma_4atOaYo4HfNz_7jgbX4uLwqYtl2yti2gRBo56AKw==",
+    "x-amz-cf-pop": "BOM78-P9",
+    "x-cache": "Miss from cloudfront",
+    "x-content-security-policy": "default-src 'self'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-mbx-used-weight": "2",
+    "x-mbx-used-weight-1m": "2",
+    "x-mbx-uuid": "2197f2ed-ccad-42f5-a636-a16d95644062",
+    "x-webkit-csp": "default-src 'self'",
+    "x-xss-protection": "1; mode=block"
+  }
+}

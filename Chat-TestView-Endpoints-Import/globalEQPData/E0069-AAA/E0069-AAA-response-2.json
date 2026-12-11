@@ -1,0 +1,41 @@
+{
+  "response_code": 0,
+  "results": [
+    {
+      "category": "Entertainment: Japanese Anime &amp; Manga",
+      "correct_answer": "Pearl Jam",
+      "difficulty": "medium",
+      "incorrect_answers": [
+        "Red Hot Chili Pepper",
+        "Cream Starter",
+        "Nut King Call"
+      ],
+      "question": "Which of the stands from &quot;JoJo&#039;s Bizarre Adventure&quot; mimics the likeness of a tomato?",
+      "type": "multiple"
+    },
+    {
+      "category": "Geography",
+      "correct_answer": "Indonesia",
+      "difficulty": "hard",
+      "incorrect_answers": [
+        "Saudi Arabia",
+        "Iran",
+        "Sudan"
+      ],
+      "question": "What is the most populous Muslim-majority nation in 2010?",
+      "type": "multiple"
+    },
+    {
+      "category": "Entertainment: Music",
+      "correct_answer": "Don&#039;t Ever Play Yourself",
+      "difficulty": "medium",
+      "incorrect_answers": [
+        "Major Key",
+        "Suffering From Success",
+        "I Changed A Lot"
+      ],
+      "question": "Which of these is NOT the name of an album released by Miami-based producer DJ Khaled?",
+      "type": "multiple"
+    }
+  ]
+}

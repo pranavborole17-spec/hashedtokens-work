@@ -1,0 +1,18 @@
+{
+  "request_headers": {},
+  "response_headers": {
+    "access-control-allow-origin": "*",
+    "cache-control": "no-store, no-cache, must-revalidate",
+    "connection": "Upgrade",
+    "content-type": "application/json",
+    "date": "Sat, 05 Dec 2026 18:36:15 GMT",
+    "expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+    "pragma": "no-cache",
+    "server": "Apache",
+    "set-cookie": "redacted",
+    "strict-transport-security": "max-age=31536000",
+    "transfer-encoding": "chunked",
+    "upgrade": "h2",
+    "vary": "User-Agent"
+  }
+}

@@ -1,0 +1,1184 @@
+{
+  "endpoints": [
+    {
+      "annotation": "Create a post.",
+      "created_at": "2026-10-14 17:00:26",
+      "eid": "E0022-AAA",
+      "endpoint_str": "https://dummyjson.com/posts/add",
+      "method": "POST",
+      "qps": [
+        {
+          "method": "POST",
+          "request_number": 1,
+          "response_time_ms": 511,
+          "status_code": 400
+        },
+        {
+          "method": "POST",
+          "request_number": 2,
+          "response_time_ms": 555,
+          "status_code": 400
+        },
+        {
+          "method": "POST",
+          "request_number": 3,
+          "response_time_ms": null,
+          "status_code": null
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-10-14 17:00:26"
+    },
+    {
+      "annotation": "Echo a POST body.",
+      "created_at": "2026-11-04 19:35:34",
+      "eid": "E0038-AAA",
+      "endpoint_str": "https://httpbin.org/post",
+      "method": "POST",
+      "qps": [
+        {
+          "method": "POST",
+          "request_number": 1,
+          "response_time_ms": 194,
+          "status_code": 200
+        },
+        {
+          "method": "POST",
+          "request_number": 2,
+          "response_time_ms": 739,
+          "status_code": 200
+        },
+        {
+          "method": "POST",
+          "request_number": 3,
+          "response_time_ms": null,
+          "status_code": null
+        }
+      ],
+      "tags": [
+        "echo",
+        "write"
+      ],
+      "updated_at": "2026-11-04 19:35:34"
+    },
+    {
+      "annotation": "Fetch a product by ID.",
+      "created_at": "2026-10-14 17:00:07",
+      "eid": "E0010-AAA",
+      "endpoint_str": "https://dummyjson.com/products/1",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 507,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "production"
+      ],
+      "updated_at": "2026-10-14 17:00:07"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-04 12:34:35",
+      "eid": "E0062-AAA",
+      "endpoint_str": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=19.0760&longitude=72.8777&current=pm10%2Cpm2_5%2Ccarbon_monoxide",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 686,
+          "status_code": 200
+        },
+        {
+          "method": "GET",
+          "request_number": 2,
+          "response_time_ms": 608,
+          "status_code": 200
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-04 12:34:35"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-05 18:08:23",
+      "eid": "E0063-AAA",
+      "endpoint_str": "https://api.frankfurter.dev/v1/latest?from=USD&to=EUR",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 109,
+          "status_code": 200
+        },
+        {
+          "method": "GET",
+          "request_number": 2,
+          "response_time_ms": null,
+          "status_code": null
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-05 18:08:23"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-05 18:09:24",
+      "eid": "E0064-AAA",
+      "endpoint_str": "https://api.github.com/repos/octocat/Hello-World",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 66,
+          "status_code": 403
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-05 18:09:24"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-05 18:13:50",
+      "eid": "E0065-AAA",
+      "endpoint_str": "https://api.openbrewerydb.org/v1/breweries?by_city=san_diego&per_page=3",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 599,
+          "status_code": 200
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-05 18:13:50"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-05 18:26:27",
+      "eid": "E0066-AAA",
+      "endpoint_str": "https://api.worldbank.org/v2/country/IND/indicator/SP.POP.TOTL?format=json&per_page=3",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": null,
+          "status_code": null
+        },
+        {
+          "method": "GET",
+          "request_number": 2,
+          "response_time_ms": 131,
+          "status_code": 200
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-05 18:26:27"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-05 18:28:04",
+      "eid": "E0067-AAA",
+      "endpoint_str": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&limit=3",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 727,
+          "status_code": 200
+        },
+        {
+          "method": "GET",
+          "request_number": 2,
+          "response_time_ms": null,
+          "status_code": null
+        },
+        {
+          "method": "GET",
+          "request_number": 3,
+          "response_time_ms": 564,
+          "status_code": 200
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-05 18:28:04"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-05 18:28:39",
+      "eid": "E0068-AAA",
+      "endpoint_str": "https://randomuser.me/api/?results=2",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 567,
+          "status_code": 200
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-05 18:28:39"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-05 18:29:06",
+      "eid": "E0069-AAA",
+      "endpoint_str": "https://opentdb.com/api.php?amount=3&type=multiple",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 983,
+          "status_code": 200
+        },
+        {
+          "method": "GET",
+          "request_number": 2,
+          "response_time_ms": null,
+          "status_code": null
+        },
+        {
+          "method": "GET",
+          "request_number": 3,
+          "response_time_ms": 735,
+          "status_code": 200
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-05 18:29:06"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-05 18:29:30",
+      "eid": "E0070-AAA",
+      "endpoint_str": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436535",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 1341,
+          "status_code": 200
+        },
+        {
+          "method": "GET",
+          "request_number": 2,
+          "response_time_ms": 1377,
+          "status_code": 200
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-05 18:29:30"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-05 18:30:01",
+      "eid": "E0071-AAA",
+      "endpoint_str": "https://date.nager.at/api/v3/PublicHolidays/2026/US",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 76,
+          "status_code": 200
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-05 18:30:01"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-05 18:30:49",
+      "eid": "E0072-AAA",
+      "endpoint_str": "https://world.openfoodfacts.org/api/v2/product/737628064502.json",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 879,
+          "status_code": 200
+        },
+        {
+          "method": "GET",
+          "request_number": 2,
+          "response_time_ms": 564,
+          "status_code": 200
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-05 18:30:49"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-05 18:31:12",
+      "eid": "E0073-AAA",
+      "endpoint_str": "https://gutendex.com/books/?search=tolkien",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": null,
+          "status_code": null
+        },
+        {
+          "method": "GET",
+          "request_number": 2,
+          "response_time_ms": 206,
+          "status_code": 200
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-05 18:31:12"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-05 18:31:43",
+      "eid": "E0074-AAA",
+      "endpoint_str": "https://api.genderize.io/?name=lucas",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 825,
+          "status_code": 200
+        },
+        {
+          "method": "GET",
+          "request_number": 2,
+          "response_time_ms": 873,
+          "status_code": 200
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-05 18:31:43"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-05 18:32:32",
+      "eid": "E0075-AAA",
+      "endpoint_str": "https://httpbingo.org/get?source=edms-test",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 413,
+          "status_code": 402
+        },
+        {
+          "method": "GET",
+          "request_number": 2,
+          "response_time_ms": 397,
+          "status_code": 402
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-05 18:32:32"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-05 18:37:09",
+      "eid": "E0076-AAA",
+      "endpoint_str": "https://httpbingo.org/post",
+      "method": "POST",
+      "qps": [
+        {
+          "method": "POST",
+          "request_number": 1,
+          "response_time_ms": 415,
+          "status_code": 402
+        },
+        {
+          "method": "POST",
+          "request_number": 2,
+          "response_time_ms": 502,
+          "status_code": 402
+        },
+        {
+          "method": "POST",
+          "request_number": 3,
+          "response_time_ms": 430,
+          "status_code": 402
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-05 18:37:09"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-05 18:37:38",
+      "eid": "E0077-AAA",
+      "endpoint_str": "https://httpbingo.org/put",
+      "method": "PUT",
+      "qps": [
+        {
+          "method": "PUT",
+          "request_number": 1,
+          "response_time_ms": 400,
+          "status_code": 402
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-05 18:37:38"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-07 09:07:06",
+      "eid": "E0085-AAA",
+      "endpoint_str": "https://httpbingo.org/delete",
+      "method": "DELETE",
+      "qps": [
+        {
+          "method": "DELETE",
+          "request_number": 1,
+          "response_time_ms": 415,
+          "status_code": 402
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-07 09:07:06"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-07 09:00:08",
+      "eid": "E0078-AAA",
+      "endpoint_str": "https://en.wikipedia.org/api/rest_v1/page/summary/Albert_Einstein",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 407,
+          "status_code": 403
+        },
+        {
+          "method": "GET",
+          "request_number": 2,
+          "response_time_ms": null,
+          "status_code": null
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-07 09:00:08"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-07 09:01:53",
+      "eid": "E0079-AAA",
+      "endpoint_str": "https://api.mfapi.in/mf/119551",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 191,
+          "status_code": 200
+        },
+        {
+          "method": "GET",
+          "request_number": 2,
+          "response_time_ms": null,
+          "status_code": null
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-07 09:01:53"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-07 09:02:53",
+      "eid": "E0080-AAA",
+      "endpoint_str": "https://api.fda.gov/drug/label.json?limit=1",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 2434,
+          "status_code": 200
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-07 09:02:53"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-07 09:03:34",
+      "eid": "E0081-AAA",
+      "endpoint_str": "https://api.nobelprize.org/2.1/laureates?limit=3",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 180,
+          "status_code": 200
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-07 09:03:34"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-07 09:04:03",
+      "eid": "E0082-AAA",
+      "endpoint_str": "https://api.binance.com/api/v3/ticker/price?symbol=BTCUSDT",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 254,
+          "status_code": 200
+        },
+        {
+          "method": "GET",
+          "request_number": 2,
+          "response_time_ms": 186,
+          "status_code": 200
+        },
+        {
+          "method": "GET",
+          "request_number": 3,
+          "response_time_ms": 177,
+          "status_code": 200
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-07 09:04:03"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-07 09:05:06",
+      "eid": "E0083-AAA",
+      "endpoint_str": "https://api.adviceslip.com/advice",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 733,
+          "status_code": 200
+        },
+        {
+          "method": "GET",
+          "request_number": 2,
+          "response_time_ms": 525,
+          "status_code": 200
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-07 09:05:06"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-08 12:08:34",
+      "eid": "E0086-AAA",
+      "endpoint_str": "https://api.restful-api.dev/objects",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 276,
+          "status_code": 200
+        },
+        {
+          "method": "GET",
+          "request_number": 2,
+          "response_time_ms": null,
+          "status_code": null
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-08 12:08:34"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-08 12:09:14",
+      "eid": "E0087-AAA",
+      "endpoint_str": "https://api.restful-api.dev/objects?id=1&id=2&id=3",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 223,
+          "status_code": 200
+        },
+        {
+          "method": "GET",
+          "request_number": 2,
+          "response_time_ms": null,
+          "status_code": null
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-08 12:09:14"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-08 12:09:56",
+      "eid": "E0088-AAA",
+      "endpoint_str": "https://api.restful-api.dev/objects/7",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 212,
+          "status_code": 200
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-08 12:09:56"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-08 12:21:22",
+      "eid": "E0092-AAA",
+      "endpoint_str": "https://api.restful-api.dev/objects/REPLACE_WITH_POST_ID",
+      "method": "PUT",
+      "qps": [
+        {
+          "method": "PUT",
+          "request_number": 1,
+          "response_time_ms": 194,
+          "status_code": 404
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-08 12:21:22"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-08 12:22:03",
+      "eid": "E0093-AAA",
+      "endpoint_str": "https://api.restful-api.dev/objects/REPLACE_WITH_POST_ID",
+      "method": "DELETE",
+      "qps": [
+        {
+          "method": "DELETE",
+          "request_number": 1,
+          "response_time_ms": 185,
+          "status_code": 404
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-08 12:22:03"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-08 12:10:37",
+      "eid": "E0089-AAA",
+      "endpoint_str": "https://api.sampleapis.com/coffee/hot/1",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 1086,
+          "status_code": 200
+        },
+        {
+          "method": "GET",
+          "request_number": 2,
+          "response_time_ms": null,
+          "status_code": null
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-08 12:10:37"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-08 12:19:46",
+      "eid": "E0090-AAA",
+      "endpoint_str": "https://api.sampleapis.com/futurama/characters/1",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 515,
+          "status_code": 200
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-08 12:19:46"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-08 12:20:22",
+      "eid": "E0091-AAA",
+      "endpoint_str": "https://api.aladhan.com/v1/timingsByCity/08-12-2026?city=Mumbai&country=India&method=2",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 606,
+          "status_code": 200
+        },
+        {
+          "method": "GET",
+          "request_number": 2,
+          "response_time_ms": 532,
+          "status_code": 200
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-08 12:20:22"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-09 07:54:43",
+      "eid": "E0094-AAA",
+      "endpoint_str": "https://rickandmortyapi.com/api/character/1",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 152,
+          "status_code": 200
+        },
+        {
+          "method": "GET",
+          "request_number": 2,
+          "response_time_ms": null,
+          "status_code": null
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-09 07:54:43"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-09 07:57:36",
+      "eid": "E0095-AAA",
+      "endpoint_str": "https://www.thecocktaildb.com/api/json/v1/1/search.php?s=margarita",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 286,
+          "status_code": 200
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-09 07:57:36"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-09 07:58:21",
+      "eid": "E0096-AAA",
+      "endpoint_str": "https://deckofcardsapi.com/api/deck/new/shuffle/?deck_count=1",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 327,
+          "status_code": 200
+        },
+        {
+          "method": "GET",
+          "request_number": 2,
+          "response_time_ms": null,
+          "status_code": null
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-09 07:58:21"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-09 07:59:44",
+      "eid": "E0097-AAA",
+      "endpoint_str": "https://vpic.nhtsa.dot.gov/api/vehicles/getmodelsformake/honda?format=json",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 526,
+          "status_code": 200
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-09 07:59:44"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-09 08:00:19",
+      "eid": "E0098-AAA",
+      "endpoint_str": "https://api.github.com/repos/vercel/next.js/releases/latest",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 65,
+          "status_code": 403
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-09 08:00:19"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-09 08:00:51",
+      "eid": "E0099-AAA",
+      "endpoint_str": "https://bored-api.appbrewery.com/random",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 590,
+          "status_code": 200
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-09 08:00:51"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-09 08:01:22",
+      "eid": "E0100-AAA",
+      "endpoint_str": "https://api.fda.gov/food/enforcement.json?limit=2",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 1255,
+          "status_code": 200
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-09 08:01:22"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-09 08:02:50",
+      "eid": "E0101-AAA",
+      "endpoint_str": "https://api.agify.io/?name=jordan",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 1785,
+          "status_code": 200
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-09 08:02:50"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-09 08:03:28",
+      "eid": "E0102-AAA",
+      "endpoint_str": "https://api.nationalize.io/?name=jordan",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 1748,
+          "status_code": 200
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-09 08:03:28"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-09 08:07:02",
+      "eid": "E0103-AAA",
+      "endpoint_str": "https://api.genderize.io/?name=jordan",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 859,
+          "status_code": 200
+        },
+        {
+          "method": "GET",
+          "request_number": 2,
+          "response_time_ms": 893,
+          "status_code": 200
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-09 08:07:02"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-11 17:56:06",
+      "eid": "E0107-AAA",
+      "endpoint_str": "https://api.dictionaryapi.dev/api/v2/entries/en/serendipity",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 862,
+          "status_code": 200
+        },
+        {
+          "method": "GET",
+          "request_number": 2,
+          "response_time_ms": null,
+          "status_code": null
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-11 17:56:06"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-11 17:58:01",
+      "eid": "E0109-AAA",
+      "endpoint_str": "https://itunes.apple.com/search?term=radiohead&entity=album&limit=3",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 386,
+          "status_code": 200
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-11 17:58:01"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-11 17:59:01",
+      "eid": "E0110-AAA",
+      "endpoint_str": "https://api.crossref.org/works?query.title=climate%20change&rows=3",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 885,
+          "status_code": 200
+        },
+        {
+          "method": "GET",
+          "request_number": 2,
+          "response_time_ms": 3785,
+          "status_code": 200
+        },
+        {
+          "method": "GET",
+          "request_number": 3,
+          "response_time_ms": null,
+          "status_code": null
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-11 17:59:01"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-11 18:00:39",
+      "eid": "E0111-AAA",
+      "endpoint_str": "https://api.openalex.org/works?search=climate%20change&per-page=3",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 1892,
+          "status_code": 200
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-11 18:00:39"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-11 18:01:32",
+      "eid": "E0112-AAA",
+      "endpoint_str": "https://hacker-news.firebaseio.com/v0/item/8863.json",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 679,
+          "status_code": 200
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-11 18:01:32"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-11 18:02:20",
+      "eid": "E0113-AAA",
+      "endpoint_str": "https://registry.npmjs.org/lodash",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 70,
+          "status_code": 200
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-11 18:02:20"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-11 18:04:23",
+      "eid": "E0114-AAA",
+      "endpoint_str": "https://pypi.org/pypi/requests/json",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 59,
+          "status_code": 200
+        },
+        {
+          "method": "GET",
+          "request_number": 2,
+          "response_time_ms": 276,
+          "status_code": 200
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-11 18:04:23"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-11 18:06:29",
+      "eid": "E0115-AAA",
+      "endpoint_str": "https://gitlab.com/api/v4/projects?search=gitlab&per_page=3",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 2516,
+          "status_code": 200
+        },
+        {
+          "method": "GET",
+          "request_number": 2,
+          "response_time_ms": null,
+          "status_code": null
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-11 18:06:29"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-11 18:07:18",
+      "eid": "E0116-AAA",
+      "endpoint_str": "https://api.chess.com/pub/player/hikaru/stats",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 259,
+          "status_code": 403
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-11 18:07:18"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-11 18:08:10",
+      "eid": "E0117-AAA",
+      "endpoint_str": "https://lichess.org/api/user/DrNykterstein",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 948,
+          "status_code": 200
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-11 18:08:10"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-11 18:09:07",
+      "eid": "E0118-AAA",
+      "endpoint_str": "https://api.carbonintensity.org.uk/intensity",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 586,
+          "status_code": 200
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-11 18:09:07"
+    },
+    {
+      "annotation": null,
+      "created_at": "2026-12-11 18:10:03",
+      "eid": "E0119-AAA",
+      "endpoint_str": "https://api.tfl.gov.uk/Line/Mode/tube/Status",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 197,
+          "status_code": 200
+        }
+      ],
+      "tags": [],
+      "updated_at": "2026-12-11 18:10:03"
+    }
+  ],
+  "format": "edms-repoview",
+  "repoview": {
+    "annotation": "Saved Test View captures for endpoints suggested in this chat; privacy-sensitive header and synthetic profile fields are redacted.",
+    "created_at": "2026-12-11 23:41:07",
+    "kind": "repoview",
+    "name": "chat-tested-endpoints",
+    "source": "test-view-chat-suggestions",
+    "tags": [
+      "chat-test",
+      "captured-qps"
+    ]
+  },
+  "version": 1
+}

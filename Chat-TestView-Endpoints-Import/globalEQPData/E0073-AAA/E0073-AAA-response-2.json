@@ -1,0 +1,47 @@
+{
+  "count": 1,
+  "next": null,
+  "previous": null,
+  "results": [
+    {
+      "authors": [
+        {
+          "birth_year": 1892,
+          "death_year": 1973,
+          "name": "Tolkien, J. R. R. (John Ronald Reuel)"
+        }
+      ],
+      "bookshelves": [
+        "Category: Encyclopedias/Dictionaries/Reference",
+        "Category: Language & Communication",
+        "Category: Teaching & Education"
+      ],
+      "copyright": false,
+      "download_count": 1310,
+      "editors": [],
+      "formats": {
+        "application/epub+zip": "https://www.gutenberg.org/ebooks/43737.epub3.images",
+        "application/octet-stream": "https://www.gutenberg.org/cache/epub/43737/pg43737-h.zip",
+        "application/rdf+xml": "https://www.gutenberg.org/ebooks/43737.rdf",
+        "application/x-mobipocket-ebook": "https://www.gutenberg.org/ebooks/43737.kf8.images",
+        "image/jpeg": "https://www.gutenberg.org/cache/epub/43737/pg43737.cover.medium.jpg",
+        "text/html": "https://www.gutenberg.org/ebooks/43737.html.images",
+        "text/plain; charset=us-ascii": "https://www.gutenberg.org/files/43737/43737-0.txt",
+        "text/plain; charset=utf-8": "https://www.gutenberg.org/ebooks/43737.txt.utf-8"
+      },
+      "id": 43737,
+      "languages": [
+        "en"
+      ],
+      "media_type": "Text",
+      "subjects": [
+        "English language -- Middle English, 1100-1500 -- Glossaries, vocabularies, etc."
+      ],
+      "summaries": [
+        "\"A Middle English Vocabulary\" by J.R.R. Tolkien is a scholarly educational work written in the early 20th century. The volume serves as a glossary designed to assist readers in understanding Middle English, particularly in conjunction with the text \"Fourteenth Century Verse & Prose\" by Kenneth Sisam. This vocabulary focuses on common words and phrases, providing etymological insights and usage examples to foster a better grasp of the language's structure and idiom.  The opening of the vocabulary outlines its purpose and methodology, explaining that it does not strive for completeness but aims at facilitating a working knowledge of Middle English. Tolkien emphasizes the importance of familiarizing oneself with the ordinary machinery of expression—including prepositions and idiomatic phrases—rather than merely acquiring a rare vocabulary. Furthermore, he mentions that extensive cross-references and a concise etymological framework are provided for each entry, thereby allowing beginners to approach the study of Middle English with both confidence and clarity. (This is an automatically generated summary.)"
+      ],
+      "title": "A Middle English Vocabulary, Designed for use with Sisam's Fourteenth Century Verse & Prose",
+      "translators": []
+    }
+  ]
+}

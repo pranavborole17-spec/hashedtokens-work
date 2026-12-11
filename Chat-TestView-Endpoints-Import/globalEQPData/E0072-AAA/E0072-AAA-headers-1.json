@@ -1,0 +1,20 @@
+{
+  "request_headers": {},
+  "response_headers": {
+    "access-control-allow-headers": "DNT,User-Agent,X-User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Range,If-None-Match,Authorization",
+    "access-control-allow-methods": "HEAD, GET, PATCH, POST, PUT, OPTIONS",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Content-Length,Content-Range",
+    "access-control-max-age": "1728000",
+    "connection": "keep-alive",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Sat, 05 Dec 2026 18:30:49 GMT",
+    "server": "nginx",
+    "transfer-encoding": "chunked",
+    "x-cache-status": "EXPIRED",
+    "x-content-type-options": "nosniff",
+    "x-download-options": "noopen",
+    "x-request-id": "UGIivhYMqcIiCcGT",
+    "x-xss-protection": "1; mode=block"
+  }
+}

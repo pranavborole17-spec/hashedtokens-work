@@ -1,0 +1,13 @@
+{
+  "request_headers": {},
+  "response_headers": {
+    "content-length": "2794",
+    "content-type": "application/json",
+    "date": "Sat, 05 Dec 2026 18:29:29 GMT",
+    "set-cookie": "redacted",
+    "vary": "Origin",
+    "x-cdn": "Imperva",
+    "x-iinfo": "52-256137455-256137462 NNNN CT(238 239 0) RT(1796495369849 14) q(0 0 4 -1) r(12 12) U12",
+    "x-powered-by": "ASP.NET"
+  }
+}

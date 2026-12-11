@@ -1,0 +1,10 @@
+{
+  "request_headers": {},
+  "response_headers": {
+    "content-length": "0",
+    "date": "Sat, 05 Dec 2026 18:32:35 GMT",
+    "fly-request-id": "01M93QNEG20YX782XC4Z48YHA9-sin",
+    "server": "Fly/9bb2ac9a88 (2026-11-23)",
+    "via": "1.1 fly.io, 1.1 fly.io"
+  }
+}

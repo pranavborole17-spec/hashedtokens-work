@@ -1,0 +1,546 @@
+{
+  "message": {
+    "facets": {},
+    "items": [
+      {
+        "DOI": "10.1142/9789811208003_0018",
+        "ISBN": [
+          "9789811207990",
+          "9789811208003"
+        ],
+        "ISSN": [
+          "1793-074X"
+        ],
+        "URL": "https://doi.org/10.1142/9789811208003_0018",
+        "alternative-id": [
+          "10.1142/9789811208003_0018",
+          "10.1142/ASOE",
+          "10.1142/11491"
+        ],
+        "container-title": [
+          "Advanced Series on Ocean Engineering",
+          "Introduction to Coastal Engineering and Management"
+        ],
+        "content-domain": {
+          "crossmark-restriction": false,
+          "domain": []
+        },
+        "created": {
+          "date-parts": [
+            [
+              2020,
+              5,
+              26
+            ]
+          ],
+          "date-time": "2020-05-26T20:09:47Z",
+          "timestamp": 1590523787000
+        },
+        "deposited": {
+          "date-parts": [
+            [
+              2020,
+              5,
+              26
+            ]
+          ],
+          "date-time": "2020-05-26T20:09:50Z",
+          "timestamp": 1590523790000
+        },
+        "edition-number": "3",
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              11,
+              14
+            ]
+          ],
+          "date-time": "2026-11-14T05:01:11Z",
+          "timestamp": 1794632471359,
+          "version": "4.9.1"
+        },
+        "is-referenced-by-count": 0,
+        "isbn-type": [
+          {
+            "type": "print",
+            "value": "9789811207990"
+          },
+          {
+            "type": "electronic",
+            "value": "9789811208003"
+          }
+        ],
+        "issn-type": [
+          {
+            "type": "print",
+            "value": "1793-074X"
+          }
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2020,
+              5,
+              26
+            ]
+          ]
+        },
+        "language": "en",
+        "member": "219",
+        "page": "431-454",
+        "prefix": "10.1142",
+        "published": {
+          "date-parts": [
+            [
+              2020,
+              5,
+              26
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2020,
+              5,
+              26
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2020,
+              6
+            ]
+          ]
+        },
+        "publisher": "WORLD SCIENTIFIC",
+        "reference-count": 0,
+        "references-count": 0,
+        "relation": {
+          "is-part-of": [
+            {
+              "asserted-by": "object",
+              "id": "https://doi.org/10.1142/11491",
+              "id-type": "doi"
+            }
+          ]
+        },
+        "resource": {
+          "primary": {
+            "URL": "https://www.worldscientific.com/doi/abs/10.1142/9789811208003_0018"
+          }
+        },
+        "score": 18.221079,
+        "source": "Crossref",
+        "title": [
+          "Climate, Climate Change and Climate Change Impacts"
+        ],
+        "type": "book-chapter"
+      },
+      {
+        "DOI": "10.1007/978-981-15-8832-7_2",
+        "ISBN": [
+          "9789811588310",
+          "9789811588327"
+        ],
+        "ISSN": [
+          "2363-6866",
+          "2363-6874"
+        ],
+        "URL": "https://doi.org/10.1007/978-981-15-8832-7_2",
+        "assertion": [
+          {
+            "group": {
+              "label": "Chapter History",
+              "name": "ChapterHistory"
+            },
+            "label": "First Online",
+            "name": "first_online",
+            "order": 1,
+            "value": "14 December 2020"
+          }
+        ],
+        "author": [
+          {
+            "affiliation": [],
+            "family": "Wang",
+            "given": "Binbin",
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ],
+            "sequence": "first"
+          }
+        ],
+        "container-title": [
+          "Research Series on the Chinese Dream and China’s Development Path",
+          "China’s Transition on Climate Change Communication and Governance"
+        ],
+        "content-domain": {
+          "crossmark-restriction": false,
+          "domain": [
+            "link.springer.com"
+          ]
+        },
+        "created": {
+          "date-parts": [
+            [
+              2020,
+              12,
+              13
+            ]
+          ],
+          "date-time": "2020-12-13T16:05:47Z",
+          "timestamp": 1607875547000
+        },
+        "deposited": {
+          "date-parts": [
+            [
+              2020,
+              12,
+              16
+            ]
+          ],
+          "date-time": "2020-12-16T09:14:40Z",
+          "timestamp": 1608110080000
+        },
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              11,
+              14
+            ]
+          ],
+          "date-time": "2026-11-14T11:05:55Z",
+          "timestamp": 1794654355277,
+          "version": "4.9.1"
+        },
+        "is-referenced-by-count": 2,
+        "isbn-type": [
+          {
+            "type": "print",
+            "value": "9789811588310"
+          },
+          {
+            "type": "electronic",
+            "value": "9789811588327"
+          }
+        ],
+        "issn-type": [
+          {
+            "type": "print",
+            "value": "2363-6866"
+          },
+          {
+            "type": "electronic",
+            "value": "2363-6874"
+          }
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2020,
+              12,
+              14
+            ]
+          ]
+        },
+        "language": "en",
+        "license": [
+          {
+            "URL": "http://www.springer.com/tdm",
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "start": {
+              "date-parts": [
+                [
+                  2020,
+                  12,
+                  14
+                ]
+              ],
+              "date-time": "2020-12-14T00:00:00Z",
+              "timestamp": 1607904000000
+            }
+          },
+          {
+            "URL": "http://www.springer.com/tdm",
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "start": {
+              "date-parts": [
+                [
+                  2020,
+                  12,
+                  14
+                ]
+              ],
+              "date-time": "2020-12-14T00:00:00Z",
+              "timestamp": 1607904000000
+            }
+          }
+        ],
+        "link": [
+          {
+            "URL": "http://link.springer.com/content/pdf/10.1007/978-981-15-8832-7_2",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "member": "297",
+        "page": "17-41",
+        "prefix": "10.1007",
+        "published": {
+          "date-parts": [
+            [
+              2020,
+              12,
+              14
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2020,
+              12,
+              14
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2021
+            ]
+          ]
+        },
+        "publisher": "Springer Singapore",
+        "publisher-location": "Singapore",
+        "reference-count": 0,
+        "references-count": 0,
+        "relation": {
+          "is-part-of": [
+            {
+              "asserted-by": "object",
+              "id": "https://doi.org/10.1007/978-981-15-8832-7",
+              "id-type": "doi"
+            }
+          ]
+        },
+        "resource": {
+          "primary": {
+            "URL": "http://link.springer.com/10.1007/978-981-15-8832-7_2"
+          }
+        },
+        "score": 17.737877,
+        "source": "Crossref",
+        "title": [
+          "Climate Change and Climate Change Communication"
+        ],
+        "type": "book-chapter",
+        "update-policy": "https://doi.org/10.1007/springer_crossmark_policy"
+      },
+      {
+        "DOI": "10.1016/b978-0-12-382225-3.00492-8",
+        "ISBN": [
+          "9780123822253"
+        ],
+        "URL": "https://doi.org/10.1016/b978-0-12-382225-3.00492-8",
+        "author": [
+          {
+            "affiliation": [],
+            "family": "Trenberth",
+            "given": "K.E.",
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ],
+            "sequence": "first"
+          }
+        ],
+        "container-title": [
+          "Encyclopedia of Atmospheric Sciences"
+        ],
+        "content-domain": {
+          "crossmark-restriction": false,
+          "domain": []
+        },
+        "created": {
+          "date-parts": [
+            [
+              2014,
+              9,
+              18
+            ]
+          ],
+          "date-time": "2014-09-18T15:47:14Z",
+          "timestamp": 1411055234000
+        },
+        "deposited": {
+          "date-parts": [
+            [
+              2018,
+              9,
+              29
+            ]
+          ],
+          "date-time": "2018-09-29T12:55:58Z",
+          "timestamp": 1538225758000
+        },
+        "indexed": {
+          "date-parts": [
+            [
+              2026,
+              11,
+              12
+            ]
+          ],
+          "date-time": "2026-11-12T12:04:33Z",
+          "timestamp": 1794485073219,
+          "version": "4.9.1"
+        },
+        "is-referenced-by-count": 3,
+        "isbn-type": [
+          {
+            "type": "print",
+            "value": "9780123822253"
+          }
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2015
+            ]
+          ]
+        },
+        "language": "en",
+        "license": [
+          {
+            "URL": "https://www.elsevier.com/tdm/userlicense/1.0/",
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "start": {
+              "date-parts": [
+                [
+                  2015,
+                  1,
+                  1
+                ]
+              ],
+              "date-time": "2015-01-01T00:00:00Z",
+              "timestamp": 1420070400000
+            }
+          }
+        ],
+        "link": [
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:B9780123822253004928?httpAccept=text/xml",
+            "content-type": "text/xml",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:B9780123822253004928?httpAccept=text/plain",
+            "content-type": "text/plain",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          }
+        ],
+        "member": "78",
+        "page": "90-94",
+        "prefix": "10.1016",
+        "published": {
+          "date-parts": [
+            [
+              2015
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2015
+            ]
+          ]
+        },
+        "publisher": "Elsevier",
+        "reference": [
+          {
+            "author": "Archer",
+            "key": "10.1016/B978-0-12-382225-3.00492-8_fur_Archer_and_Rahmstorf_2010",
+            "series-title": "The Climate Crisis: An Introductory Guide to Climate Change",
+            "year": "2010"
+          },
+          {
+            "author": "Henson",
+            "key": "10.1016/B978-0-12-382225-3.00492-8_fur_Henson_2011",
+            "series-title": "The Rough Guide to Climate Change",
+            "year": "2011"
+          },
+          {
+            "author": "Houghton",
+            "key": "10.1016/B978-0-12-382225-3.00492-8_fur_Houghton_2009",
+            "series-title": "Global Warming: The Complete Briefing",
+            "year": "2009"
+          },
+          {
+            "article-title": "Climate Change 2007. The Physical Science Basis. Contribution of Working Group I to the Fourth Assessment Report of the Intergovernmental Panel on Climate Change",
+            "author": "IPCC",
+            "key": "10.1016/B978-0-12-382225-3.00492-8_fur_IPCC_et_al_2007a",
+            "year": "2007"
+          },
+          {
+            "article-title": "Climate Change 2007. Impacts, Adaptation and Vulnerability. Contribution of Working Group II to the Fourth Assessment Report of the Intergovernmental Panel on Climate Change",
+            "author": "IPCC",
+            "key": "10.1016/B978-0-12-382225-3.00492-8_fur_IPCC_2007b",
+            "year": "2007"
+          },
+          {
+            "article-title": "Climate Change 2007. Mitigation of Climate Change. Contribution of Working Group III to the Fourth Assessment Report of the Intergovernmental Panel on Climate Change, 2007",
+            "author": "IPCC",
+            "key": "10.1016/B978-0-12-382225-3.00492-8_fur_IPCC_et_al_2007c",
+            "year": "2007"
+          },
+          {
+            "article-title": "Climate Change 2007. Synthesis Report. Contribution of Working Groups I, II and III to the Fourth Assessment Report of the Intergovernmental Panel on Climate Change",
+            "author": "IPCC",
+            "key": "10.1016/B978-0-12-382225-3.00492-8_fur_IPCC_et_al_2007d",
+            "year": "2007"
+          }
+        ],
+        "reference-count": 7,
+        "references-count": 7,
+        "resource": {
+          "primary": {
+            "URL": "https://linkinghub.elsevier.com/retrieve/pii/B9780123822253004928"
+          }
+        },
+        "score": 17.400059,
+        "source": "Crossref",
+        "title": [
+          "CLIMATE AND CLIMATE CHANGE | Intergovernmental Panel on Climate Change"
+        ],
+        "type": "book-chapter"
+      }
+    ],
+    "items-per-page": 3,
+    "query": {
+      "search-terms": null,
+      "start-index": 0
+    },
+    "total-results": 1053455
+  },
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "status": "ok"
+}

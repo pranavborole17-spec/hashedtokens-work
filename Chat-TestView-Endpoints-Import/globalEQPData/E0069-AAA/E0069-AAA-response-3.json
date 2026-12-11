@@ -1,0 +1,41 @@
+{
+  "response_code": 0,
+  "results": [
+    {
+      "category": "Entertainment: Cartoon &amp; Animations",
+      "correct_answer": "Lilo",
+      "difficulty": "easy",
+      "incorrect_answers": [
+        "Lolo",
+        "Lucy",
+        "Lulu"
+      ],
+      "question": "What is lost in Hawaiian and is also the name of a little girl in a 2002 film which features a alien named &quot;Stitch&quot;?",
+      "type": "multiple"
+    },
+    {
+      "category": "Entertainment: Video Games",
+      "correct_answer": "Second World War",
+      "difficulty": "medium",
+      "incorrect_answers": [
+        "Manga",
+        "World of Warcraft",
+        "An Anime"
+      ],
+      "question": "What is the browser game Kantai Collection heavily inspired by?",
+      "type": "multiple"
+    },
+    {
+      "category": "History",
+      "correct_answer": "Peru",
+      "difficulty": "hard",
+      "incorrect_answers": [
+        "United States ",
+        "Ireland",
+        "New Zealand"
+      ],
+      "question": "Which country were potatoes originally grown?",
+      "type": "multiple"
+    }
+  ]
+}

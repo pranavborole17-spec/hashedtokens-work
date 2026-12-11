@@ -1,0 +1,671 @@
+{
+  "laureates": [
+    {
+      "birth": {
+        "date": "1943-11-07",
+        "place": {
+          "city": {
+            "en": "Montclair, NJ",
+            "no": "Montclair, NJ",
+            "se": "Montclair, NJ"
+          },
+          "cityNow": {
+            "en": "Montclair, NJ",
+            "latitude": "40.825930",
+            "longitude": "-74.209030",
+            "no": "Montclair, NJ",
+            "sameAs": [
+              "https://www.wikidata.org/wiki/Q678437",
+              "https://www.wikipedia.org/wiki/Montclair,_New_Jersey"
+            ],
+            "se": "Montclair, NJ"
+          },
+          "continent": {
+            "en": "North America",
+            "no": "Nord-Amerika",
+            "se": "Nordamerika"
+          },
+          "country": {
+            "en": "USA",
+            "no": "USA",
+            "se": "USA"
+          },
+          "countryNow": {
+            "en": "USA",
+            "latitude": "39.828175",
+            "longitude": "-98.579500",
+            "no": "USA",
+            "sameAs": [
+              "https://www.wikidata.org/wiki/Q30"
+            ],
+            "se": "USA"
+          },
+          "locationString": {
+            "en": "Montclair, NJ, USA",
+            "no": "Montclair, NJ, USA",
+            "se": "Montclair, NJ, USA"
+          }
+        },
+        "year": "1943"
+      },
+      "familyName": {
+        "en": "Spence",
+        "se": "Spence"
+      },
+      "fileName": "spence",
+      "fullName": {
+        "en": "A. Michael Spence",
+        "se": "A. Michael Spence"
+      },
+      "gender": "male",
+      "givenName": {
+        "en": "A. Michael",
+        "se": "A. Michael"
+      },
+      "id": "745",
+      "knownName": {
+        "en": "A. Michael Spence",
+        "se": "A. Michael Spence"
+      },
+      "links": [
+        {
+          "action": "GET",
+          "href": "https://api.nobelprize.org/2/laureate/745",
+          "rel": "laureate",
+          "types": "application/json"
+        },
+        {
+          "action": "GET",
+          "class": [
+            "laureate facts"
+          ],
+          "href": "https://www.nobelprize.org/laureate/745",
+          "rel": "external",
+          "title": "A. Michael Spence - Facts",
+          "types": "text/html"
+        }
+      ],
+      "nobelPrizes": [
+        {
+          "affiliations": [
+            {
+              "city": {
+                "en": "Stanford, CA",
+                "no": "Stanford, CA",
+                "se": "Stanford, CA"
+              },
+              "cityNow": {
+                "en": "Stanford, CA",
+                "latitude": "37.424734",
+                "longitude": "-122.163858",
+                "no": "Stanford, CA",
+                "sameAs": [
+                  "https://www.wikidata.org/wiki/Q173813",
+                  "https://www.wikipedia.org/wiki/Stanford,_California"
+                ],
+                "se": "Stanford, CA"
+              },
+              "continent": {
+                "en": "North America"
+              },
+              "country": {
+                "en": "USA",
+                "no": "USA",
+                "se": "USA"
+              },
+              "countryNow": {
+                "en": "USA",
+                "latitude": "39.828175",
+                "longitude": "-98.579500",
+                "no": "USA",
+                "sameAs": [
+                  "https://www.wikidata.org/wiki/Q30"
+                ],
+                "se": "USA"
+              },
+              "locationString": {
+                "en": "Stanford, CA, USA",
+                "no": "Stanford, CA, USA",
+                "se": "Stanford, CA, USA"
+              },
+              "name": {
+                "en": "Stanford University",
+                "no": "Stanford University",
+                "se": "Stanford University"
+              },
+              "nameNow": {
+                "en": "Stanford University"
+              }
+            }
+          ],
+          "awardYear": "2001",
+          "category": {
+            "en": "Economic Sciences",
+            "no": "Økonomi",
+            "se": "Ekonomi"
+          },
+          "categoryFullName": {
+            "en": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel",
+            "no": "Sveriges Riksbanks pris i økonomisk vitenskap til minne om Alfred Nobel",
+            "se": "Sveriges Riksbanks pris i ekonomisk vetenskap till Alfred Nobels minne"
+          },
+          "dateAwarded": "2001-10-10",
+          "links": [
+            {
+              "action": "GET",
+              "href": "https://api.nobelprize.org/2/nobelPrize/eco/2001",
+              "rel": "nobelPrize",
+              "types": "application/json"
+            },
+            {
+              "action": "GET",
+              "class": [
+                "laureate facts"
+              ],
+              "href": "https://www.nobelprize.org/prizes/economic-sciences/2001/spence/facts/",
+              "rel": "external",
+              "title": "A. Michael Spence - Facts",
+              "types": "text/html"
+            },
+            {
+              "action": "GET",
+              "class": [
+                "prize summary"
+              ],
+              "href": "https://www.nobelprize.org/prizes/economic-sciences/2001/summary/",
+              "rel": "external",
+              "title": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2001",
+              "types": "text/html"
+            }
+          ],
+          "motivation": {
+            "en": "for their analyses of markets with asymmetric information",
+            "se": "för deras analys av marknader med assymetrisk informations"
+          },
+          "portion": "1/3",
+          "prizeAmount": 10000000,
+          "prizeAmountAdjusted": 15547541,
+          "prizeStatus": "received",
+          "sortOrder": "2"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q157245",
+        "https://en.wikipedia.org/wiki/Michael_Spence"
+      ],
+      "wikidata": {
+        "id": "Q157245",
+        "url": "https://www.wikidata.org/wiki/Q157245"
+      },
+      "wikipedia": {
+        "english": "https://en.wikipedia.org/wiki/Michael_Spence",
+        "slug": "Michael_Spence"
+      }
+    },
+    {
+      "birth": {
+        "date": "1922-06-19",
+        "place": {
+          "city": {
+            "en": "Copenhagen",
+            "no": "København",
+            "se": "Köpenhamn"
+          },
+          "cityNow": {
+            "en": "Copenhagen",
+            "latitude": "55.678127",
+            "longitude": "12.572532",
+            "no": "København",
+            "sameAs": [
+              "https://www.wikidata.org/wiki/Q1748",
+              "https://www.wikipedia.org/wiki/Copenhagen"
+            ],
+            "se": "Köpenhamn"
+          },
+          "continent": {
+            "en": "Europe",
+            "no": "Europa",
+            "se": "Europa"
+          },
+          "country": {
+            "en": "Denmark",
+            "no": "Danmark",
+            "se": "Danmark"
+          },
+          "countryNow": {
+            "en": "Denmark",
+            "latitude": "56.000000",
+            "longitude": "10.000000",
+            "no": "Danmark",
+            "sameAs": [
+              "https://www.wikidata.org/wiki/Q35"
+            ],
+            "se": "Danmark"
+          },
+          "locationString": {
+            "en": "Copenhagen, Denmark",
+            "no": "København, Danmark",
+            "se": "Köpenhamn, Danmark"
+          }
+        },
+        "year": "1922"
+      },
+      "death": {
+        "date": "2009-09-08",
+        "place": {
+          "city": {
+            "en": "Copenhagen",
+            "no": "København",
+            "se": "Köpenhamn"
+          },
+          "cityNow": {
+            "en": "Copenhagen",
+            "latitude": "55.678127",
+            "longitude": "12.572532",
+            "no": "København",
+            "sameAs": [
+              "https://www.wikidata.org/wiki/Q1748",
+              "https://www.wikipedia.org/wiki/Copenhagen"
+            ],
+            "se": "Köpenhamn"
+          },
+          "continent": {
+            "en": "Europe",
+            "no": "Europa",
+            "se": "Europa"
+          },
+          "country": {
+            "en": "Denmark",
+            "no": "Danmark",
+            "sameAs": "https://www.wikidata.org/wiki/Q35",
+            "se": "Danmark"
+          },
+          "countryNow": {
+            "en": "Denmark",
+            "latitude": "56.000000",
+            "longitude": "10.000000",
+            "no": "Danmark",
+            "sameAs": [
+              "https://www.wikidata.org/wiki/Q35"
+            ],
+            "se": "Danmark"
+          },
+          "locationString": {
+            "en": "Copenhagen, Denmark",
+            "no": "København, Danmark",
+            "se": "Köpenhamn, Danmark"
+          }
+        }
+      },
+      "familyName": {
+        "en": "Bohr",
+        "se": "Bohr"
+      },
+      "fileName": "bohr",
+      "fullName": {
+        "en": "Aage Niels Bohr",
+        "se": "Aage Niels Bohr"
+      },
+      "gender": "male",
+      "givenName": {
+        "en": "Aage N.",
+        "se": "Aage N."
+      },
+      "id": "102",
+      "knownName": {
+        "en": "Aage N. Bohr",
+        "se": "Aage N. Bohr"
+      },
+      "links": [
+        {
+          "action": "GET",
+          "href": "https://api.nobelprize.org/2/laureate/102",
+          "rel": "laureate",
+          "types": "application/json"
+        },
+        {
+          "action": "GET",
+          "class": [
+            "laureate facts"
+          ],
+          "href": "https://www.nobelprize.org/laureate/102",
+          "rel": "external",
+          "title": "Aage N. Bohr - Facts",
+          "types": "text/html"
+        }
+      ],
+      "nobelPrizes": [
+        {
+          "affiliations": [
+            {
+              "city": {
+                "en": "Copenhagen",
+                "no": "København",
+                "se": "Köpenhamn"
+              },
+              "cityNow": {
+                "en": "Copenhagen",
+                "latitude": "55.678127",
+                "longitude": "12.572532",
+                "no": "København",
+                "sameAs": [
+                  "https://www.wikidata.org/wiki/Q1748",
+                  "https://www.wikipedia.org/wiki/Copenhagen"
+                ],
+                "se": "Köpenhamn"
+              },
+              "continent": {
+                "en": "Europe"
+              },
+              "country": {
+                "en": "Denmark",
+                "no": "Danmark",
+                "se": "Danmark"
+              },
+              "countryNow": {
+                "en": "Denmark",
+                "latitude": "56.000000",
+                "longitude": "10.000000",
+                "no": "Danmark",
+                "sameAs": [
+                  "https://www.wikidata.org/wiki/Q35"
+                ],
+                "se": "Danmark"
+              },
+              "locationString": {
+                "en": "Copenhagen, Denmark",
+                "no": "København, Danmark",
+                "se": "Köpenhamn, Danmark"
+              },
+              "name": {
+                "en": "Niels Bohr Institute",
+                "no": "Niels Bohr Institute",
+                "se": "Niels Bohr Institute"
+              },
+              "nameNow": {
+                "en": "Niels Bohr Institute"
+              }
+            }
+          ],
+          "awardYear": "1975",
+          "category": {
+            "en": "Physics",
+            "no": "Fysikk",
+            "se": "Fysik"
+          },
+          "categoryFullName": {
+            "en": "The Nobel Prize in Physics",
+            "no": "Nobelprisen i fysikk",
+            "se": "Nobelpriset i fysik"
+          },
+          "dateAwarded": "1975-10-17",
+          "links": [
+            {
+              "action": "GET",
+              "href": "https://api.nobelprize.org/2/nobelPrize/phy/1975",
+              "rel": "nobelPrize",
+              "types": "application/json"
+            },
+            {
+              "action": "GET",
+              "class": [
+                "laureate facts"
+              ],
+              "href": "https://www.nobelprize.org/prizes/physics/1975/bohr/facts/",
+              "rel": "external",
+              "title": "Aage N. Bohr - Facts",
+              "types": "text/html"
+            },
+            {
+              "action": "GET",
+              "class": [
+                "prize summary"
+              ],
+              "href": "https://www.nobelprize.org/prizes/physics/1975/summary/",
+              "rel": "external",
+              "title": "The Nobel Prize in Physics 1975",
+              "types": "text/html"
+            }
+          ],
+          "motivation": {
+            "en": "for the discovery of the connection between collective motion and particle motion in atomic nuclei and the development of the theory of the structure of the atomic nucleus based on this connection",
+            "se": "för upptäckten av sambandet mellan kollektiva rörelser och partikelrörelser i atomkärnor, samt den därpå baserade utvecklingen av teorien för atomkärnans struktur"
+          },
+          "portion": "1/3",
+          "prizeAmount": 630000,
+          "prizeAmountAdjusted": 4304697,
+          "prizeStatus": "received",
+          "sortOrder": "1"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q103854",
+        "https://en.wikipedia.org/wiki/Aage_Bohr"
+      ],
+      "wikidata": {
+        "id": "Q103854",
+        "url": "https://www.wikidata.org/wiki/Q103854"
+      },
+      "wikipedia": {
+        "english": "https://en.wikipedia.org/wiki/Aage_Bohr",
+        "slug": "Aage_Bohr"
+      }
+    },
+    {
+      "birth": {
+        "date": "1947-10-01",
+        "place": {
+          "city": {
+            "en": "Haifa",
+            "no": "Haifa",
+            "se": "Haifa"
+          },
+          "cityNow": {
+            "en": "Haifa",
+            "latitude": "32.794421",
+            "longitude": "34.990340",
+            "no": "Haifa",
+            "sameAs": [
+              "https://www.wikidata.org/wiki/Q41621",
+              "https://www.wikipedia.org/wiki/Haifa"
+            ],
+            "se": "Haifa"
+          },
+          "continent": {
+            "en": "Asia",
+            "no": "Asia",
+            "se": "Asien"
+          },
+          "country": {
+            "en": "British Protectorate of Palestine",
+            "no": "British i Palestina",
+            "se": "British Protectorate of Palestine"
+          },
+          "countryNow": {
+            "en": "Israel",
+            "latitude": "31.000000",
+            "longitude": "35.000000",
+            "no": "Israel",
+            "sameAs": [
+              "https://www.wikidata.org/wiki/Q801"
+            ],
+            "se": "Israel"
+          },
+          "locationString": {
+            "en": "Haifa, British Protectorate of Palestine (now Israel)",
+            "no": "Haifa, British i Palestina (nå Israel)",
+            "se": "Haifa, British Protectorate of Palestine (nu Israel)"
+          }
+        },
+        "year": "1947"
+      },
+      "familyName": {
+        "en": "Ciechanover",
+        "se": "Ciechanover"
+      },
+      "fileName": "ciechanover",
+      "fullName": {
+        "en": "Aaron Ciechanover",
+        "se": "Aaron Ciechanover"
+      },
+      "gender": "male",
+      "givenName": {
+        "en": "Aaron",
+        "se": "Aaron"
+      },
+      "id": "779",
+      "knownName": {
+        "en": "Aaron Ciechanover",
+        "se": "Aaron Ciechanover"
+      },
+      "links": [
+        {
+          "action": "GET",
+          "href": "https://api.nobelprize.org/2/laureate/779",
+          "rel": "laureate",
+          "types": "application/json"
+        },
+        {
+          "action": "GET",
+          "class": [
+            "laureate facts"
+          ],
+          "href": "https://www.nobelprize.org/laureate/779",
+          "rel": "external",
+          "title": "Aaron Ciechanover - Facts",
+          "types": "text/html"
+        }
+      ],
+      "nobelPrizes": [
+        {
+          "affiliations": [
+            {
+              "city": {
+                "en": "Haifa",
+                "no": "Haifa",
+                "se": "Haifa"
+              },
+              "cityNow": {
+                "en": "Haifa",
+                "latitude": "32.794421",
+                "longitude": "34.990340",
+                "no": "Haifa",
+                "sameAs": [
+                  "https://www.wikidata.org/wiki/Q41621",
+                  "https://www.wikipedia.org/wiki/Haifa"
+                ],
+                "se": "Haifa"
+              },
+              "continent": {
+                "en": "Asia"
+              },
+              "country": {
+                "en": "Israel",
+                "no": "Israel",
+                "se": "Israel"
+              },
+              "countryNow": {
+                "en": "Israel",
+                "latitude": "31.000000",
+                "longitude": "35.000000",
+                "no": "Israel",
+                "sameAs": [
+                  "https://www.wikidata.org/wiki/Q801"
+                ],
+                "se": "Israel"
+              },
+              "locationString": {
+                "en": "Haifa, Israel",
+                "no": "Haifa, Israel",
+                "se": "Haifa, Israel"
+              },
+              "name": {
+                "en": "Technion - Israel Institute of Technology",
+                "no": "Technion - Israel Institute of Technology",
+                "se": "Technion - Israel Institute of Technology"
+              },
+              "nameNow": {
+                "en": "Technion - Israel Institute of Technology"
+              }
+            }
+          ],
+          "awardYear": "2004",
+          "category": {
+            "en": "Chemistry",
+            "no": "Kjemi",
+            "se": "Kemi"
+          },
+          "categoryFullName": {
+            "en": "The Nobel Prize in Chemistry",
+            "no": "Nobelprisen i kjemi",
+            "se": "Nobelpriset i kemi"
+          },
+          "dateAwarded": "2004-10-06",
+          "links": [
+            {
+              "action": "GET",
+              "href": "https://api.nobelprize.org/2/nobelPrize/che/2004",
+              "rel": "nobelPrize",
+              "types": "application/json"
+            },
+            {
+              "action": "GET",
+              "class": [
+                "laureate facts"
+              ],
+              "href": "https://www.nobelprize.org/prizes/chemistry/2004/ciechanover/facts/",
+              "rel": "external",
+              "title": "Aaron Ciechanover - Facts",
+              "types": "text/html"
+            },
+            {
+              "action": "GET",
+              "class": [
+                "prize summary"
+              ],
+              "href": "https://www.nobelprize.org/prizes/chemistry/2004/summary/",
+              "rel": "external",
+              "title": "The Nobel Prize in Chemistry 2004",
+              "types": "text/html"
+            }
+          ],
+          "motivation": {
+            "en": "for the discovery of ubiquitin-mediated protein degradation",
+            "se": "för upptäckten av ubiquitinmedierad proteinnedbrytning"
+          },
+          "portion": "1/3",
+          "prizeAmount": 10000000,
+          "prizeAmountAdjusted": 14874529,
+          "prizeStatus": "received",
+          "sortOrder": "1"
+        }
+      ],
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q233205",
+        "https://en.wikipedia.org/wiki/Aaron_Ciechanover"
+      ],
+      "wikidata": {
+        "id": "Q233205",
+        "url": "https://www.wikidata.org/wiki/Q233205"
+      },
+      "wikipedia": {
+        "english": "https://en.wikipedia.org/wiki/Aaron_Ciechanover",
+        "slug": "Aaron_Ciechanover"
+      }
+    }
+  ],
+  "links": {
+    "first": "http://nobel-external-api-app.azurewebsites.net/2.1/laureates?offset=0&limit=3",
+    "last": "http://nobel-external-api-app.azurewebsites.net/2.1/laureates?offset=1026&limit=3",
+    "next": "http://nobel-external-api-app.azurewebsites.net/2.1/laureates?offset=3&limit=3",
+    "self": "http://nobel-external-api-app.azurewebsites.net/2.1/laureates?offset=0&limit=3"
+  },
+  "meta": {
+    "count": 1028,
+    "disclaimer": "https://www.nobelprize.org/about/terms-of-use-for-api-nobelprize-org-and-data-nobelprize-org/#disclaimer",
+    "license": "https://www.nobelprize.org/about/terms-of-use-for-api-nobelprize-org-and-data-nobelprize-org/#licence",
+    "limit": 3,
+    "offset": 0,
+    "terms": "https://www.nobelprize.org/about/terms-of-use-for-api-nobelprize-org-and-data-nobelprize-org/"
+  }
+}

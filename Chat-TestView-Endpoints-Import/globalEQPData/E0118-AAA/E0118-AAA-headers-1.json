@@ -1,0 +1,17 @@
+{
+  "request_headers": {},
+  "response_headers": {
+    "access-control-allow-origin": "*",
+    "connection": "keep-alive",
+    "content-length": "187",
+    "content-type": "application/json",
+    "date": "Fri, 11 Dec 2026 18:09:08 GMT",
+    "via": "1.1 d73fe43a0a2e6638e0427bc7769f5c74.cloudfront.net (CloudFront)",
+    "x-amz-apigw-id": "IO5axGKMLPEEvhA=",
+    "x-amz-cf-id": "Hg9OyFw8IpSA-Cr6UCUCWTkqCaGi011JfYaFpzHni5z6pF6-W9veIA==",
+    "x-amz-cf-pop": "BOM78-P10",
+    "x-amzn-requestid": "4b6b12f0-b365-4c40-861c-fe1b43029f12",
+    "x-amzn-trace-id": "redacted",
+    "x-cache": "Miss from cloudfront"
+  }
+}

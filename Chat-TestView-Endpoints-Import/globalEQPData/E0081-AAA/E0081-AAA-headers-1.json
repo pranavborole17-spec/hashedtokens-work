@@ -1,0 +1,23 @@
+{
+  "request_headers": {},
+  "response_headers": {
+    "access-control-allow-headers": "X-Requested-With, Content-Type, Accept, Origin, Authorization",
+    "access-control-allow-methods": "GET",
+    "access-control-allow-origin": "*",
+    "age": "64856",
+    "alt-svc": "h3=\":443\"; ma=86400",
+    "cache-control": "public, max-age=60",
+    "cf-cache-status": "HIT",
+    "cf-ray": "a6625ba04b26a76a-BOM",
+    "connection": "keep-alive",
+    "content-type": "application/json",
+    "date": "Mon, 07 Dec 2026 09:03:34 GMT",
+    "expires": "Mon, 07 Dec 2026 09:04:34 GMT",
+    "last-modified": "Mon, 07 Dec 2026 06:16:43 GMT",
+    "pragma": "no-cache",
+    "server": "cloudflare",
+    "transfer-encoding": "chunked",
+    "vary": "accept-encoding",
+    "x-powered-by": "PHP/8.5.13"
+  }
+}

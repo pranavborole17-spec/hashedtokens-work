@@ -1,0 +1,107 @@
+[
+  {
+    "avatar_url": null,
+    "created_at": "2026-12-11T18:03:18.160Z",
+    "default_branch": "trunk",
+    "description": "GitLab CI/CD function that turns the findings of ShellCheck into a Code Quality report, shown in merge requests.",
+    "forks_count": 0,
+    "http_url_to_repo": "https://gitlab.com/swepy/cicd/functions/shellcheck-code-quality-256.git",
+    "id": 90209917,
+    "last_activity_at": "2026-12-11T18:03:18.081Z",
+    "name": "shellcheck-code-quality 256",
+    "name_with_namespace": "SWEPY / CICD / Functions / shellcheck-code-quality 256",
+    "namespace": {
+      "avatar_url": null,
+      "full_path": "swepy/cicd/functions",
+      "id": 137831805,
+      "kind": "group",
+      "name": "Functions",
+      "parent_id": 137831512,
+      "path": "functions",
+      "web_url": "https://gitlab.com/groups/swepy/cicd/functions"
+    },
+    "path": "shellcheck-code-quality-256",
+    "path_with_namespace": "swepy/cicd/functions/shellcheck-code-quality-256",
+    "readme_url": "https://gitlab.com/swepy/cicd/functions/shellcheck-code-quality-256/-/blob/trunk/README.md",
+    "ssh_url_to_repo": "git@gitlab.com:swepy/cicd/functions/shellcheck-code-quality-256.git",
+    "star_count": 0,
+    "tag_list": [
+      "shell",
+      "shellcheck"
+    ],
+    "topics": [
+      "shell",
+      "shellcheck"
+    ],
+    "visibility": "public",
+    "web_url": "https://gitlab.com/swepy/cicd/functions/shellcheck-code-quality-256"
+  },
+  {
+    "avatar_url": null,
+    "created_at": "2026-12-11T18:03:15.770Z",
+    "default_branch": "trunk",
+    "description": "GitLab CI/CD function that lists the shell scripts of a project, found by extension or shebang, for the next steps of a job.",
+    "forks_count": 0,
+    "http_url_to_repo": "https://gitlab.com/swepy/cicd/functions/find-shell-scripts-256.git",
+    "id": 90209916,
+    "last_activity_at": "2026-12-11T18:03:15.663Z",
+    "name": "find-shell-scripts 256",
+    "name_with_namespace": "SWEPY / CICD / Functions / find-shell-scripts 256",
+    "namespace": {
+      "avatar_url": null,
+      "full_path": "swepy/cicd/functions",
+      "id": 137831805,
+      "kind": "group",
+      "name": "Functions",
+      "parent_id": 137831512,
+      "path": "functions",
+      "web_url": "https://gitlab.com/groups/swepy/cicd/functions"
+    },
+    "path": "find-shell-scripts-256",
+    "path_with_namespace": "swepy/cicd/functions/find-shell-scripts-256",
+    "readme_url": "https://gitlab.com/swepy/cicd/functions/find-shell-scripts-256/-/blob/trunk/README.md",
+    "ssh_url_to_repo": "git@gitlab.com:swepy/cicd/functions/find-shell-scripts-256.git",
+    "star_count": 0,
+    "tag_list": [
+      "shell",
+      "shellcheck"
+    ],
+    "topics": [
+      "shell",
+      "shellcheck"
+    ],
+    "visibility": "public",
+    "web_url": "https://gitlab.com/swepy/cicd/functions/find-shell-scripts-256"
+  },
+  {
+    "avatar_url": null,
+    "created_at": "2026-12-11T17:54:56.714Z",
+    "default_branch": "main",
+    "description": "Compress images, video, audio and PDFs in a GitLab CI/CD pipeline with Compressor (compressor.app). Rewrites the files in a folder in place and keeps them as job artifacts.",
+    "forks_count": 0,
+    "http_url_to_repo": "https://gitlab.com/compressor-app/compress.git",
+    "id": 90209705,
+    "last_activity_at": "2026-12-11T17:56:45.411Z",
+    "name": "compress",
+    "name_with_namespace": "Przemek Matylla / compress",
+    "namespace": {
+      "avatar_url": "https://secure.gravatar.com/avatar/a649f1ca2fa1f18ed68a975f8bde471ff87c23eab4a26bbc3d5890031b15da51?s=80&d=identicon",
+      "full_path": "compressor-app",
+      "id": 150221618,
+      "kind": "user",
+      "name": "Przemek Matylla",
+      "parent_id": null,
+      "path": "compressor-app",
+      "web_url": "https://gitlab.com/compressor-app"
+    },
+    "path": "compress",
+    "path_with_namespace": "compressor-app/compress",
+    "readme_url": "https://gitlab.com/compressor-app/compress/-/blob/main/README.md",
+    "ssh_url_to_repo": "git@gitlab.com:compressor-app/compress.git",
+    "star_count": 0,
+    "tag_list": [],
+    "topics": [],
+    "visibility": "public",
+    "web_url": "https://gitlab.com/compressor-app/compress"
+  }
+]

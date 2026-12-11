@@ -1,0 +1,95 @@
+{
+  "code": 200,
+  "data": {
+    "date": {
+      "gregorian": {
+        "date": "08-12-2026",
+        "day": "08",
+        "designation": {
+          "abbreviated": "AD",
+          "expanded": "Anno Domini"
+        },
+        "format": "DD-MM-YYYY",
+        "lunarSighting": false,
+        "month": {
+          "en": "December",
+          "number": 12
+        },
+        "weekday": {
+          "en": "Tuesday"
+        },
+        "year": "2026"
+      },
+      "hijri": {
+        "adjustedHolidays": [],
+        "date": "28-06-1448",
+        "day": "28",
+        "designation": {
+          "abbreviated": "AH",
+          "expanded": "Anno Hegirae"
+        },
+        "format": "DD-MM-YYYY",
+        "holidays": [],
+        "method": "HJCoSA",
+        "month": {
+          "ar": "جُمادى الآخرة",
+          "days": 29,
+          "en": "Jumādá al-ākhirah",
+          "number": 6
+        },
+        "weekday": {
+          "ar": "الثلاثاء",
+          "en": "Al Thalaata"
+        },
+        "year": "1448"
+      },
+      "readable": "08 Dec 2026",
+      "timestamp": "1796693400"
+    },
+    "meta": {
+      "latitude": 8.8888888,
+      "latitudeAdjustmentMethod": "ANGLE_BASED",
+      "longitude": 7.7777777,
+      "method": {
+        "id": 2,
+        "location": {
+          "latitude": 39.70421229999999,
+          "longitude": -86.39943869999999
+        },
+        "name": "Islamic Society of North America (ISNA)",
+        "params": {
+          "Fajr": 15,
+          "Isha": 15
+        }
+      },
+      "midnightMode": "STANDARD",
+      "offset": {
+        "Asr": 0,
+        "Dhuhr": 0,
+        "Fajr": 0,
+        "Imsak": 0,
+        "Isha": 0,
+        "Maghrib": 0,
+        "Midnight": 0,
+        "Sunrise": 0,
+        "Sunset": 0
+      },
+      "school": "STANDARD",
+      "timezone": "Asia/Kolkata"
+    },
+    "timings": {
+      "Asr": "15:39",
+      "Dhuhr": "12:30",
+      "Fajr": "05:55",
+      "Firstthird": "22:21",
+      "Imsak": "05:45",
+      "Isha": "19:06",
+      "Lastthird": "02:40",
+      "Maghrib": "18:01",
+      "Midnight": "00:30",
+      "Sunrise": "06:59",
+      "Sunset": "18:01"
+    }
+  },
+  "status": "OK"
+}

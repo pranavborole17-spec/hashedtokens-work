@@ -1,0 +1,20 @@
+{
+  "request_headers": {},
+  "response_headers": {
+    "accept-ranges": "bytes",
+    "access-control-allow-origin": "*",
+    "age": "58",
+    "cache-control": "public, max-age=300",
+    "cf-cache-status": "HIT",
+    "cf-ray": "a6866660ea6d60b0-BOM",
+    "connection": "keep-alive",
+    "content-length": "247678",
+    "content-type": "application/json",
+    "date": "Fri, 11 Dec 2026 18:02:22 GMT",
+    "etag": "\"a5f2a2e321bca5b822ad01ef34ee11a5\"",
+    "last-modified": "Fri, 11 Dec 2026 00:41:00 GMT",
+    "server": "cloudflare",
+    "set-cookie": "redacted",
+    "vary": "accept-encoding, accept"
+  }
+}

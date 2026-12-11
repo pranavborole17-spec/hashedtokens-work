@@ -1,0 +1,17 @@
+{
+  "request_headers": {},
+  "response_headers": {
+    "access-control-allow-origin": "*",
+    "alt-svc": "h3=\":443\"; ma=86400",
+    "cf-cache-status": "DYNAMIC",
+    "cf-ray": "a67275c8d8ac99c8-BOM",
+    "connection": "keep-alive",
+    "content-length": "17762",
+    "content-type": "application/json",
+    "date": "Wed, 09 Dec 2026 07:57:38 GMT",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=aZF9phZQ4M3Fyabbopo66JjvECBQWO5igvJbmcrMOwUWNy7yIm6tscpEbFnbeT5SHhRx8rRMOiEPZZ8NB3Yy6rt%2BokCnZOVHUZtOB8w4puOOfpKT1Z7uVWEjimaK%2BnDd9Byc2gsbxdc%3D\"}]}",
+    "server": "cloudflare",
+    "x-powered-by": "PHP/8.5.12"
+  }
+}

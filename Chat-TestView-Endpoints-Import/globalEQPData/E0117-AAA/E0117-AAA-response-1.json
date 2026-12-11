@@ -1,0 +1,89 @@
+{
+  "count": {
+    "all": 10460,
+    "bookmark": 0,
+    "draw": 834,
+    "import": 0,
+    "loss": 2409,
+    "me": 0,
+    "playing": 0,
+    "rated": 10445,
+    "win": 7217
+  },
+  "createdAt": 1544100290814,
+  "flair": "people.santa-claus-light-skin-tone",
+  "id": "drnykterstein",
+  "patron": true,
+  "patronColor": 10,
+  "perfs": {
+    "atomic": {
+      "games": 25,
+      "prog": 85,
+      "prov": true,
+      "rating": 2160,
+      "rd": 266
+    },
+    "blitz": {
+      "games": 614,
+      "prog": 66,
+      "prov": true,
+      "rating": 3196,
+      "rd": 154
+    },
+    "bullet": {
+      "games": 9585,
+      "prog": 23,
+      "rating": 3263,
+      "rd": 94
+    },
+    "chess960": {
+      "games": 129,
+      "prog": -26,
+      "prov": true,
+      "rating": 2541,
+      "rd": 198
+    },
+    "classical": {
+      "games": 0,
+      "prog": 0,
+      "prov": true,
+      "rating": 2500,
+      "rd": 150
+    },
+    "correspondence": {
+      "games": 0,
+      "prog": 0,
+      "prov": true,
+      "rating": 1500,
+      "rd": 500
+    },
+    "rapid": {
+      "games": 0,
+      "prog": 0,
+      "prov": true,
+      "rating": 2500,
+      "rd": 150
+    },
+    "ultraBullet": {
+      "games": 92,
+      "prog": -7,
+      "prov": true,
+      "rating": 2406,
+      "rd": 240
+    }
+  },
+  "playTime": {
+    "total": 1171554,
+    "tv": 665594
+  },
+  "profile": {},
+  "seenAt": 1796748381801,
+  "streamer": {
+    "twitch": {
+      "channel": "https://www.twitch.tv/maskenissen"
+    }
+  },
+  "title": "GM",
+  "url": "https://lichess.org/@/DrNykterstein",
+  "username": "DrNykterstein"
+}

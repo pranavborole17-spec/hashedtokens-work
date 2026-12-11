@@ -1,0 +1,12 @@
+{
+  "request_headers": {},
+  "response_headers": {
+    "content-length": "126",
+    "content-type": "text/plain",
+    "server": "HAProxy",
+    "x-analytics": "",
+    "x-cache": "cp5017 int",
+    "x-cache-status": "int-tls",
+    "x-request-id": "1cedc9f1-1cf8-47ae-a043-185624c98a14"
+  }
+}

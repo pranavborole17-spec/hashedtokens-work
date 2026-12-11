@@ -1,0 +1,2727 @@
+{
+  "group_by": [],
+  "meta": {
+    "cost_usd": 0.001,
+    "count": 6102760,
+    "db_response_time_ms": 570,
+    "groups_count": null,
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "page": 1,
+    "per_page": 3,
+    "x_query": {
+      "oql": "get works with (climate change) in the title, abstract, or full text",
+      "oqo": {
+        "filter_rows": [
+          {
+            "column_id": "fulltext.search",
+            "operator": "has",
+            "value": "climate change"
+          }
+        ],
+        "get_rows": "works"
+      },
+      "order": "best matches first",
+      "order_default": true,
+      "url": "/works?filter=fulltext.search:climate change&per_page=3",
+      "x_new_oql": "get works with (climate change) in the title, abstract, or full text"
+    }
+  },
+  "results": [
+    {
+      "abstract_inverted_index": {
+        "(IPCC)": [
+          12
+        ],
+        "Assessment": [
+          3
+        ],
+        "Change": [
+          11
+        ],
+        "Climate": [
+          10
+        ],
+        "Fifth": [
+          2
+        ],
+        "Intergovernmental": [
+          7
+        ],
+        "Panel": [
+          8
+        ],
+        "Report": [
+          4
+        ],
+        "This": [
+          0
+        ],
+        "again": [
+          14
+        ],
+        "all": [
+          20
+        ],
+        "and": [
+          26,
+          32,
+          44
+        ],
+        "atmospheric": [
+          42
+        ],
+        "biology,": [
+          40
+        ],
+        "change": [
+          25
+        ],
+        "chemistry": [
+          43
+        ],
+        "climate": [
+          24
+        ],
+        "climatology,": [
+          39
+        ],
+        "concerned": [
+          22
+        ],
+        "consequences,": [
+          28
+        ],
+        "ecology,": [
+          41
+        ],
+        "environmental": [
+          36,
+          45
+        ],
+        "for": [
+          19
+        ],
+        "form": [
+          15
+        ],
+        "in": [
+          35
+        ],
+        "including": [
+          29
+        ],
+        "its": [
+          27
+        ],
+        "latest": [
+          1
+        ],
+        "makers": [
+          34
+        ],
+        "meteorology,": [
+          38
+        ],
+        "of": [
+          5
+        ],
+        "on": [
+          9
+        ],
+        "policy": [
+          33
+        ],
+        "policy.": [
+          46
+        ],
+        "reference": [
+          18
+        ],
+        "researchers": [
+          31
+        ],
+        "science,": [
+          37
+        ],
+        "standard": [
+          17
+        ],
+        "students,": [
+          30
+        ],
+        "the": [
+          6,
+          16
+        ],
+        "those": [
+          21
+        ],
+        "will": [
+          13
+        ],
+        "with": [
+          23
+        ]
+      },
+      "alternate_titles": [],
+      "apc_list": null,
+      "apc_paid": null,
+      "authorships": [
+        {
+          "acted_on_behalf_of": [],
+          "affiliations": [],
+          "author": {
+            "display_name": "Intergovernmental Panel on Climate Change",
+            "id": "https://openalex.org/A5110857717",
+            "observed_orcids": [],
+            "orcid": null,
+            "type": null
+          },
+          "author_position": "first",
+          "contributor_roles": [],
+          "countries": [
+            "CH"
+          ],
+          "institutions": [
+            {
+              "country_code": "CH",
+              "display_name": "Intergovernmental Panel on Climate Change",
+              "id": "https://openalex.org/I2801466140",
+              "lineage": [
+                "https://openalex.org/I2801466140"
+              ],
+              "ror": "https://ror.org/02x228738",
+              "type": "government"
+            }
+          ],
+          "is_corresponding": true,
+          "raw_affiliation_strings": [],
+          "raw_author_name": "Intergovernmental Panel on Climate Change",
+          "raw_orcid": null
+        }
+      ],
+      "awards": [],
+      "best_oa_location": null,
+      "biblio": {
+        "first_page": null,
+        "issue": null,
+        "last_page": null,
+        "volume": null
+      },
+      "child_works_count": 24,
+      "citation_normalized_percentile": {
+        "is_in_top_10_percent": true,
+        "is_in_top_1_percent": true,
+        "value": 1.0
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4246438352",
+      "cited_by_count": 4731,
+      "cited_by_percentile_year": {
+        "max": 100,
+        "min": 99
+      },
+      "concepts": [
+        {
+          "display_name": "Climate change",
+          "id": "https://openalex.org/C132651083",
+          "level": 2,
+          "score": 0.8306620121002197,
+          "wikidata": "https://www.wikidata.org/wiki/Q7942"
+        },
+        {
+          "display_name": "Environmental science",
+          "id": "https://openalex.org/C39432304",
+          "level": 0,
+          "score": 0.5143871903419495,
+          "wikidata": "https://www.wikidata.org/wiki/Q188847"
+        },
+        {
+          "display_name": "Climatology",
+          "id": "https://openalex.org/C49204034",
+          "level": 1,
+          "score": 0.4706520140171051,
+          "wikidata": "https://www.wikidata.org/wiki/Q52139"
+        },
+        {
+          "display_name": "Environmental policy",
+          "id": "https://openalex.org/C2989271921",
+          "level": 2,
+          "score": 0.4533899426460266,
+          "wikidata": "https://www.wikidata.org/wiki/Q919526"
+        },
+        {
+          "display_name": "Environmental resource management",
+          "id": "https://openalex.org/C107826830",
+          "level": 1,
+          "score": 0.44211000204086304,
+          "wikidata": "https://www.wikidata.org/wiki/Q929380"
+        },
+        {
+          "display_name": "Geography",
+          "id": "https://openalex.org/C205649164",
+          "level": 0,
+          "score": 0.3795742094516754,
+          "wikidata": "https://www.wikidata.org/wiki/Q1071"
+        },
+        {
+          "display_name": "Environmental planning",
+          "id": "https://openalex.org/C91375879",
+          "level": 1,
+          "score": 0.3451061248779297,
+          "wikidata": "https://www.wikidata.org/wiki/Q15473274"
+        },
+        {
+          "display_name": "Ecology",
+          "id": "https://openalex.org/C18903297",
+          "level": 1,
+          "score": 0.3449145555496216,
+          "wikidata": "https://www.wikidata.org/wiki/Q7150"
+        },
+        {
+          "display_name": "Political science",
+          "id": "https://openalex.org/C17744445",
+          "level": 0,
+          "score": 0.3240247964859009,
+          "wikidata": "https://www.wikidata.org/wiki/Q36442"
+        },
+        {
+          "display_name": "Biology",
+          "id": "https://openalex.org/C86803240",
+          "level": 0,
+          "score": 0.08490175008773804,
+          "wikidata": "https://www.wikidata.org/wiki/Q420"
+        },
+        {
+          "display_name": "Geology",
+          "id": "https://openalex.org/C127313418",
+          "level": 0,
+          "score": 0.0,
+          "wikidata": "https://www.wikidata.org/wiki/Q1069"
+        }
+      ],
+      "content_urls": null,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5110857717"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I2801466140"
+      ],
+      "countries_distinct_count": 1,
+      "counts_by_year": [
+        {
+          "cited_by_count": 218,
+          "year": 2026
+        },
+        {
+          "cited_by_count": 221,
+          "year": 2025
+        },
+        {
+          "cited_by_count": 233,
+          "year": 2024
+        },
+        {
+          "cited_by_count": 264,
+          "year": 2023
+        },
+        {
+          "cited_by_count": 381,
+          "year": 2022
+        },
+        {
+          "cited_by_count": 621,
+          "year": 2021
+        },
+        {
+          "cited_by_count": 572,
+          "year": 2020
+        },
+        {
+          "cited_by_count": 594,
+          "year": 2019
+        },
+        {
+          "cited_by_count": 552,
+          "year": 2018
+        },
+        {
+          "cited_by_count": 450,
+          "year": 2017
+        },
+        {
+          "cited_by_count": 335,
+          "year": 2016
+        },
+        {
+          "cited_by_count": 222,
+          "year": 2015
+        },
+        {
+          "cited_by_count": 58,
+          "year": 2014
+        },
+        {
+          "cited_by_count": 2,
+          "year": 2013
+        },
+        {
+          "cited_by_count": 1,
+          "year": 2012
+        }
+      ],
+      "created_date": "2022-05-12T00:00:00",
+      "display_name": "Climate Change 2014: Mitigation of Climate Change",
+      "doi": "https://doi.org/10.1017/cbo9781107415416",
+      "funders": [],
+      "fwci": 467.8878,
+      "has_content": {
+        "grobid_xml": false,
+        "pdf": false
+      },
+      "has_fulltext": false,
+      "id": "https://openalex.org/W4246438352",
+      "ids": {
+        "doi": "https://doi.org/10.1017/cbo9781107415416",
+        "isbn": [
+          "9781107058217",
+          "9781107415416",
+          "9781107654815"
+        ],
+        "openalex": "https://openalex.org/W4246438352"
+      },
+      "indexed_in": [
+        "crossref"
+      ],
+      "institutions": [],
+      "institutions_distinct_count": 1,
+      "is_authors_truncated": false,
+      "is_paratext": false,
+      "is_pulled": false,
+      "is_retracted": false,
+      "is_traditional": true,
+      "is_xpac": false,
+      "keywords": [
+        {
+          "display_name": "climate change mitigation",
+          "id": "https://openalex.org/keywords/climate-change-mitigation",
+          "score": 0.9980000257492064
+        },
+        {
+          "display_name": "climate change",
+          "id": "https://openalex.org/keywords/climate-change",
+          "score": 0.7200000286102295
+        },
+        {
+          "display_name": "IPCC Fifth Assessment Report",
+          "id": "https://openalex.org/keywords/ipcc-fifth-assessment-report",
+          "score": 0.9210000038146972
+        },
+        {
+          "display_name": "climate change impacts",
+          "id": "https://openalex.org/keywords/climate-change-impacts",
+          "score": 0.5400000214576721
+        },
+        {
+          "display_name": "environmental policy",
+          "id": "https://openalex.org/keywords/environmental-policy",
+          "score": 0.7039999961853027
+        }
+      ],
+      "language": "en",
+      "lineage": [
+        "https://openalex.org/W4246438352"
+      ],
+      "locations": [
+        {
+          "doi": "https://doi.org/10.1017/cbo9781107415416",
+          "id": "doi:10.1017/cbo9781107415416",
+          "is_accepted": true,
+          "is_oa": false,
+          "is_published": true,
+          "landing_page_url": "https://doi.org/10.1017/cbo9781107415416",
+          "license": null,
+          "license_id": null,
+          "pdf_url": null,
+          "raw_source_name": null,
+          "raw_type": "monograph",
+          "source": {
+            "display_name": "Cambridge University Press eBooks",
+            "host_organization": "https://openalex.org/P4310311721",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310311721",
+              "https://openalex.org/P4310311702"
+            ],
+            "host_organization_lineage_names": [
+              "Cambridge University Press",
+              "University of Cambridge"
+            ],
+            "host_organization_name": "Cambridge University Press",
+            "id": "https://openalex.org/S4306462995",
+            "is_core": false,
+            "is_in_doaj": false,
+            "is_oa": false,
+            "is_suspected_hijacked": false,
+            "issn": null,
+            "issn_l": null,
+            "listed_in": [],
+            "type": "ebook platform"
+          },
+          "version": "publishedVersion"
+        },
+        {
+          "doi": null,
+          "id": "pmh:oai:CiteSeerX.psu:10.1.1.257.4022",
+          "is_accepted": false,
+          "is_oa": false,
+          "is_published": false,
+          "landing_page_url": "http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.257.4022",
+          "license": null,
+          "license_id": null,
+          "pdf_url": null,
+          "raw_source_name": "http://www.ipcc.ch/pdf/assessment-report/ar4/wg2/ar4_wg2_full_report.pdf",
+          "raw_type": "text",
+          "source": null,
+          "version": "submittedVersion"
+        }
+      ],
+      "locations_count": 2,
+      "mesh": [],
+      "open_access": {
+        "any_repository_has_fulltext": false,
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null
+      },
+      "parent_works": [],
+      "primary_location": {
+        "doi": "https://doi.org/10.1017/cbo9781107415416",
+        "id": "doi:10.1017/cbo9781107415416",
+        "is_accepted": true,
+        "is_oa": false,
+        "is_published": true,
+        "landing_page_url": "https://doi.org/10.1017/cbo9781107415416",
+        "license": null,
+        "license_id": null,
+        "pdf_url": null,
+        "raw_source_name": null,
+        "raw_type": "monograph",
+        "source": {
+          "display_name": "Cambridge University Press eBooks",
+          "host_organization": "https://openalex.org/P4310311721",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310311721",
+            "https://openalex.org/P4310311702"
+          ],
+          "host_organization_lineage_names": [
+            "Cambridge University Press",
+            "University of Cambridge"
+          ],
+          "host_organization_name": "Cambridge University Press",
+          "id": "https://openalex.org/S4306462995",
+          "is_core": false,
+          "is_in_doaj": false,
+          "is_oa": false,
+          "is_suspected_hijacked": false,
+          "issn": null,
+          "issn_l": null,
+          "listed_in": [],
+          "type": "ebook platform"
+        },
+        "version": "publishedVersion"
+      },
+      "primary_topic": {
+        "display_name": "Climate Change Policy and Economics",
+        "domain": {
+          "display_name": "Social Sciences",
+          "id": "https://openalex.org/domains/2"
+        },
+        "field": {
+          "display_name": "Economics, Econometrics and Finance",
+          "id": "https://openalex.org/fields/20"
+        },
+        "id": "https://openalex.org/T10471",
+        "score": 0.9053000211715698,
+        "subfield": {
+          "display_name": "Economics and Econometrics",
+          "id": "https://openalex.org/subfields/2002"
+        }
+      },
+      "publication_date": "2015-01-26",
+      "publication_date_precision": "day",
+      "publication_year": 2015,
+      "pull_notice_works": [],
+      "referenced_works": [],
+      "referenced_works_count": 0,
+      "related_works": [
+        "https://openalex.org/W1588713494",
+        "https://openalex.org/W2150662014",
+        "https://openalex.org/W6999283897",
+        "https://openalex.org/W4388815771",
+        "https://openalex.org/W2887800849",
+        "https://openalex.org/W6989834933",
+        "https://openalex.org/W7064657673",
+        "https://openalex.org/W2956455553",
+        "https://openalex.org/W7055123591"
+      ],
+      "relevance_score": 178.99727,
+      "reviewed_by_count": 1,
+      "study_designs": [],
+      "sustainable_development_goals": [
+        {
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 1.0
+        }
+      ],
+      "title": "Climate Change 2014: Mitigation of Climate Change",
+      "topics": [
+        {
+          "display_name": "Climate Change Policy and Economics",
+          "domain": {
+            "display_name": "Social Sciences",
+            "id": "https://openalex.org/domains/2"
+          },
+          "field": {
+            "display_name": "Economics, Econometrics and Finance",
+            "id": "https://openalex.org/fields/20"
+          },
+          "id": "https://openalex.org/T10471",
+          "score": 0.9053000211715698,
+          "subfield": {
+            "display_name": "Economics and Econometrics",
+            "id": "https://openalex.org/subfields/2002"
+          }
+        },
+        {
+          "display_name": "Climate Change and Environmental Impact",
+          "domain": {
+            "display_name": "Physical Sciences",
+            "id": "https://openalex.org/domains/3"
+          },
+          "field": {
+            "display_name": "Environmental Science",
+            "id": "https://openalex.org/fields/23"
+          },
+          "id": "https://openalex.org/T13530",
+          "score": 0.07010000199079514,
+          "subfield": {
+            "display_name": "Global and Planetary Change",
+            "id": "https://openalex.org/subfields/2306"
+          }
+        },
+        {
+          "display_name": "Climate Change and Geoengineering",
+          "domain": {
+            "display_name": "Physical Sciences",
+            "id": "https://openalex.org/domains/3"
+          },
+          "field": {
+            "display_name": "Environmental Science",
+            "id": "https://openalex.org/fields/23"
+          },
+          "id": "https://openalex.org/T12615",
+          "score": 0.008200000040233135,
+          "subfield": {
+            "display_name": "Global and Planetary Change",
+            "id": "https://openalex.org/subfields/2306"
+          }
+        }
+      ],
+      "type": "book",
+      "updated_date": "2026-12-11T08:11:17.765722"
+    },
+    {
+      "abstract_inverted_index": {
+        "1995:": [
+          6
+        ],
+        "A": [
+          94
+        ],
+        "Also": [
+          111
+        ],
+        "Change": [
+          5
+        ],
+        "Change.": [
+          61
+        ],
+        "Change”": [
+          11
+        ],
+        "Climate": [
+          10,
+          60
+        ],
+        "Convention": [
+          58
+        ],
+        "Finally": [
+          213
+        ],
+        "Framework": [
+          57
+        ],
+        "Furthermore": [
+          167
+        ],
+        "Its": [
+          34
+        ],
+        "Science": [
+          8
+        ],
+        "The": [
+          7,
+          63,
+          139
+        ],
+        "This": [
+          0
+        ],
+        "UN": [
+          56
+        ],
+        "a": [
+          199,
+          214
+        ],
+        "activities": [
+          133
+        ],
+        "activities.": [
+          92
+        ],
+        "activity.": [
+          211
+        ],
+        "aim": [
+          35,
+          53
+        ],
+        "aimed": [
+          172
+        ],
+        "an": [
+          66,
+          114
+        ],
+        "and": [
+          16,
+          30,
+          73,
+          76,
+          86,
+          99,
+          141,
+          155,
+          158,
+          186,
+          194,
+          218
+        ],
+        "are": [
+          164
+        ],
+        "areas": [
+          228
+        ],
+        "arising": [
+          89
+        ],
+        "assessed.": [
+          165
+        ],
+        "assessment": [
+          18,
+          115
+        ],
+        "at": [
+          173
+        ],
+        "atmosphere": [
+          107
+        ],
+        "available": [
+          19
+        ],
+        "base": [
+          44
+        ],
+        "based": [
+          197
+        ],
+        "biological": [
+          100
+        ],
+        "by": [
+          149
+        ],
+        "calculating": [
+          160
+        ],
+        "century": [
+          185
+        ],
+        "change": [
+          47,
+          75,
+          189
+        ],
+        "chemical": [
+          98
+        ],
+        "climate": [
+          46,
+          72,
+          74,
+          120,
+          145,
+          157,
+          181,
+          193
+        ],
+        "climate.": [
+          32
+        ],
+        "climates": [
+          163
+        ],
+        "comprehensive": [
+          15
+        ],
+        "detection": [
+          175
+        ],
+        "discusses": [
+          170
+        ],
+        "due": [
+          208
+        ],
+        "during": [
+          121
+        ],
+        "emissions": [
+          205
+        ],
+        "entitled": [
+          3
+        ],
+        "environment.": [
+          137
+        ],
+        "era": [
+          124
+        ],
+        "ever-growing": [
+          129
+        ],
+        "extensive": [
+          1
+        ],
+        "factors": [
+          70
+        ],
+        "for": [
+          20,
+          151,
+          159
+        ],
+        "from": [
+          90,
+          105
+        ],
+        "future": [
+          31,
+          162,
+          188,
+          204
+        ],
+        "gases": [
+          85
+        ],
+        "global": [
+          45,
+          136,
+          192
+        ],
+        "globally": [
+          82
+        ],
+        "governing": [
+          71,
+          102
+        ],
+        "greenhouse": [
+          84
+        ],
+        "has": [
+          126
+        ],
+        "human": [
+          24,
+          91,
+          132,
+          177,
+          210
+        ],
+        "impact": [
+          130
+        ],
+        "important": [
+          83
+        ],
+        "improve": [
+          223
+        ],
+        "in": [
+          119,
+          191,
+          226
+        ],
+        "included": [
+          112
+        ],
+        "includes": [
+          65
+        ],
+        "industrial": [
+          123
+        ],
+        "influence": [
+          178
+        ],
+        "influences": [
+          25
+        ],
+        "information": [
+          40
+        ],
+        "is": [
+          12,
+          36,
+          108,
+          113,
+          229
+        ],
+        "key": [
+          227
+        ],
+        "last": [
+          184
+        ],
+        "level": [
+          196
+        ],
+        "list": [
+          215
+        ],
+        "mathematical": [
+          146
+        ],
+        "meet": [
+          51
+        ],
+        "models": [
+          147
+        ],
+        "most": [
+          14
+        ],
+        "needed": [
+          221
+        ],
+        "objective": [
+          39
+        ],
+        "observational": [
+          219
+        ],
+        "of": [
+          9,
+          23,
+          54,
+          68,
+          78,
+          81,
+          96,
+          116,
+          131,
+          143,
+          176,
+          182,
+          201,
+          203,
+          206,
+          216
+        ],
+        "on": [
+          26,
+          41,
+          59,
+          134,
+          179,
+          198
+        ],
+        "other": [
+          87
+        ],
+        "overview": [
+          67
+        ],
+        "past": [
+          28,
+          154
+        ],
+        "pollutants": [
+          88,
+          207
+        ],
+        "possible": [
+          161
+        ],
+        "present": [
+          29,
+          156
+        ],
+        "presented.": [
+          109,
+          230
+        ],
+        "presents": [
+          187
+        ],
+        "priorities": [
+          220
+        ],
+        "processes": [
+          101
+        ],
+        "projections": [
+          190
+        ],
+        "provide": [
+          38
+        ],
+        "quantification": [
+          77
+        ],
+        "range": [
+          200
+        ],
+        "recent": [
+          117
+        ],
+        "removal": [
+          104
+        ],
+        "report": [
+          2,
+          64,
+          169
+        ],
+        "research": [
+          171,
+          217
+        ],
+        "researchers": [
+          150
+        ],
+        "review": [
+          95
+        ],
+        "scenarios": [
+          202
+        ],
+        "scientific": [
+          21,
+          224
+        ],
+        "sea": [
+          195
+        ],
+        "sources": [
+          80
+        ],
+        "strengths": [
+          140
+        ],
+        "that": [
+          48
+        ],
+        "the": [
+          13,
+          27,
+          52,
+          55,
+          69,
+          79,
+          97,
+          106,
+          122,
+          128,
+          135,
+          153,
+          168,
+          174,
+          180,
+          183
+        ],
+        "their": [
+          103
+        ],
+        "to": [
+          37,
+          43,
+          209,
+          222
+        ],
+        "trends": [
+          118
+        ],
+        "ultimately": [
+          50
+        ],
+        "understanding": [
+          22,
+          152,
+          225
+        ],
+        "up-to-date": [
+          17
+        ],
+        "used": [
+          148
+        ],
+        "various": [
+          144
+        ],
+        "weaknesses": [
+          142
+        ],
+        "which": [
+          42,
+          125
+        ],
+        "will": [
+          49
+        ],
+        "witnessed": [
+          127
+        ],
+        "“Climate": [
+          4
+        ]
+      },
+      "alternate_titles": [],
+      "apc_list": null,
+      "apc_paid": null,
+      "authorships": [
+        {
+          "acted_on_behalf_of": [],
+          "affiliations": [],
+          "author": {
+            "display_name": "John Theodore Houghton",
+            "id": "https://openalex.org/A5016024634",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5802-4759"
+            ],
+            "orcid": "https://orcid.org/0000-0001-5802-4759",
+            "type": null
+          },
+          "author_position": "first",
+          "contributor_roles": [],
+          "countries": [],
+          "institutions": [],
+          "is_corresponding": false,
+          "raw_affiliation_strings": [],
+          "raw_author_name": "John Theodore Houghton",
+          "raw_orcid": null
+        },
+        {
+          "acted_on_behalf_of": [],
+          "affiliations": [],
+          "author": {
+            "display_name": "L. G. Meira Filho",
+            "id": "https://openalex.org/A5074147151",
+            "observed_orcids": [],
+            "orcid": null,
+            "type": null
+          },
+          "author_position": "middle",
+          "contributor_roles": [],
+          "countries": [],
+          "institutions": [],
+          "is_corresponding": false,
+          "raw_affiliation_strings": [],
+          "raw_author_name": "L. G. Meira Filho",
+          "raw_orcid": null
+        },
+        {
+          "acted_on_behalf_of": [],
+          "affiliations": [],
+          "author": {
+            "display_name": "Bruce A. Callander",
+            "id": "https://openalex.org/A5053837724",
+            "observed_orcids": [],
+            "orcid": null,
+            "type": null
+          },
+          "author_position": "middle",
+          "contributor_roles": [],
+          "countries": [],
+          "institutions": [],
+          "is_corresponding": false,
+          "raw_affiliation_strings": [],
+          "raw_author_name": "Callander",
+          "raw_orcid": null
+        },
+        {
+          "acted_on_behalf_of": [],
+          "affiliations": [],
+          "author": {
+            "display_name": "Neil Harris",
+            "id": "https://openalex.org/A5060394551",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1256-3006"
+            ],
+            "orcid": "https://orcid.org/0000-0003-1256-3006",
+            "type": null
+          },
+          "author_position": "middle",
+          "contributor_roles": [],
+          "countries": [],
+          "institutions": [],
+          "is_corresponding": false,
+          "raw_affiliation_strings": [],
+          "raw_author_name": "N. Harris",
+          "raw_orcid": null
+        },
+        {
+          "acted_on_behalf_of": [],
+          "affiliations": [],
+          "author": {
+            "display_name": "Arie Kattenberg",
+            "id": "https://openalex.org/A5050045194",
+            "observed_orcids": [],
+            "orcid": null,
+            "type": null
+          },
+          "author_position": "middle",
+          "contributor_roles": [],
+          "countries": [],
+          "institutions": [],
+          "is_corresponding": false,
+          "raw_affiliation_strings": [],
+          "raw_author_name": "A. Kattenberg",
+          "raw_orcid": null
+        },
+        {
+          "acted_on_behalf_of": [],
+          "affiliations": [],
+          "author": {
+            "display_name": "Kathy Maskell",
+            "id": "https://openalex.org/A5067791554",
+            "observed_orcids": [],
+            "orcid": null,
+            "type": null
+          },
+          "author_position": "last",
+          "contributor_roles": [],
+          "countries": [],
+          "institutions": [],
+          "is_corresponding": false,
+          "raw_affiliation_strings": [],
+          "raw_author_name": "K. Maskell",
+          "raw_orcid": null
+        }
+      ],
+      "awards": [],
+      "best_oa_location": null,
+      "biblio": {
+        "first_page": null,
+        "issue": null,
+        "last_page": null,
+        "volume": null
+      },
+      "child_works_count": 0,
+      "citation_normalized_percentile": {
+        "is_in_top_10_percent": true,
+        "is_in_top_1_percent": true,
+        "value": 1.0
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W1587057093",
+      "cited_by_count": 1776,
+      "cited_by_percentile_year": {
+        "max": 100,
+        "min": 99
+      },
+      "concepts": [
+        {
+          "display_name": "Climate change",
+          "id": "https://openalex.org/C132651083",
+          "level": 2,
+          "score": 0.8357134461402893,
+          "wikidata": "https://www.wikidata.org/wiki/Q7942"
+        },
+        {
+          "display_name": "Greenhouse gas",
+          "id": "https://openalex.org/C47737302",
+          "level": 2,
+          "score": 0.6200892925262451,
+          "wikidata": "https://www.wikidata.org/wiki/Q167336"
+        },
+        {
+          "display_name": "Environmental science",
+          "id": "https://openalex.org/C39432304",
+          "level": 0,
+          "score": 0.5083553194999695,
+          "wikidata": "https://www.wikidata.org/wiki/Q188847"
+        },
+        {
+          "display_name": "Environmental resource management",
+          "id": "https://openalex.org/C107826830",
+          "level": 1,
+          "score": 0.5057258605957031,
+          "wikidata": "https://www.wikidata.org/wiki/Q929380"
+        },
+        {
+          "display_name": "Climate model",
+          "id": "https://openalex.org/C168754636",
+          "level": 3,
+          "score": 0.4982461929321289,
+          "wikidata": "https://www.wikidata.org/wiki/Q620920"
+        },
+        {
+          "display_name": "Strengths and weaknesses",
+          "id": "https://openalex.org/C63882131",
+          "level": 2,
+          "score": 0.48767364025115967,
+          "wikidata": "https://www.wikidata.org/wiki/Q17122954"
+        },
+        {
+          "display_name": "Global warming",
+          "id": "https://openalex.org/C115343472",
+          "level": 3,
+          "score": 0.4772029817104339,
+          "wikidata": "https://www.wikidata.org/wiki/Q7942"
+        },
+        {
+          "display_name": "Environmental planning",
+          "id": "https://openalex.org/C91375879",
+          "level": 1,
+          "score": 0.4549415409564972,
+          "wikidata": "https://www.wikidata.org/wiki/Q15473274"
+        },
+        {
+          "display_name": "Climate sensitivity",
+          "id": "https://openalex.org/C54464151",
+          "level": 4,
+          "score": 0.4315989315509796,
+          "wikidata": "https://www.wikidata.org/wiki/Q521783"
+        },
+        {
+          "display_name": "United Nations Framework Convention on Climate Change",
+          "id": "https://openalex.org/C2778539042",
+          "level": 4,
+          "score": 0.42174533009529114,
+          "wikidata": "https://www.wikidata.org/wiki/Q208645"
+        },
+        {
+          "display_name": "Political economy of climate change",
+          "id": "https://openalex.org/C189123395",
+          "level": 3,
+          "score": 0.4119575619697571,
+          "wikidata": "https://www.wikidata.org/wiki/Q7210295"
+        },
+        {
+          "display_name": "Geography",
+          "id": "https://openalex.org/C205649164",
+          "level": 0,
+          "score": 0.37309280037879944,
+          "wikidata": "https://www.wikidata.org/wiki/Q1071"
+        },
+        {
+          "display_name": "Climatology",
+          "id": "https://openalex.org/C49204034",
+          "level": 1,
+          "score": 0.34644198417663574,
+          "wikidata": "https://www.wikidata.org/wiki/Q52139"
+        },
+        {
+          "display_name": "Ecology",
+          "id": "https://openalex.org/C18903297",
+          "level": 1,
+          "score": 0.15874281525611875,
+          "wikidata": "https://www.wikidata.org/wiki/Q7150"
+        },
+        {
+          "display_name": "Kyoto Protocol",
+          "id": "https://openalex.org/C99743013",
+          "level": 3,
+          "score": 0.08631688356399536,
+          "wikidata": "https://www.wikidata.org/wiki/Q47359"
+        },
+        {
+          "display_name": "Philosophy",
+          "id": "https://openalex.org/C138885662",
+          "level": 0,
+          "score": 0.0,
+          "wikidata": "https://www.wikidata.org/wiki/Q5891"
+        },
+        {
+          "display_name": "Epistemology",
+          "id": "https://openalex.org/C111472728",
+          "level": 1,
+          "score": 0.0,
+          "wikidata": "https://www.wikidata.org/wiki/Q9471"
+        },
+        {
+          "display_name": "Geology",
+          "id": "https://openalex.org/C127313418",
+          "level": 0,
+          "score": 0.0,
+          "wikidata": "https://www.wikidata.org/wiki/Q1069"
+        },
+        {
+          "display_name": "Biology",
+          "id": "https://openalex.org/C86803240",
+          "level": 0,
+          "score": 0.0,
+          "wikidata": "https://www.wikidata.org/wiki/Q420"
+        }
+      ],
+      "content_urls": null,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [],
+      "countries_distinct_count": 0,
+      "counts_by_year": [
+        {
+          "cited_by_count": 1,
+          "year": 2026
+        },
+        {
+          "cited_by_count": 9,
+          "year": 2025
+        },
+        {
+          "cited_by_count": 23,
+          "year": 2024
+        },
+        {
+          "cited_by_count": 17,
+          "year": 2023
+        },
+        {
+          "cited_by_count": 13,
+          "year": 2022
+        },
+        {
+          "cited_by_count": 26,
+          "year": 2021
+        },
+        {
+          "cited_by_count": 21,
+          "year": 2020
+        },
+        {
+          "cited_by_count": 27,
+          "year": 2019
+        },
+        {
+          "cited_by_count": 29,
+          "year": 2018
+        },
+        {
+          "cited_by_count": 27,
+          "year": 2017
+        },
+        {
+          "cited_by_count": 29,
+          "year": 2016
+        },
+        {
+          "cited_by_count": 39,
+          "year": 2015
+        },
+        {
+          "cited_by_count": 52,
+          "year": 2014
+        },
+        {
+          "cited_by_count": 30,
+          "year": 2013
+        },
+        {
+          "cited_by_count": 42,
+          "year": 2012
+        }
+      ],
+      "created_date": "2016-06-24T00:00:00",
+      "display_name": "Climate change 1995 : the science of climate change",
+      "doi": null,
+      "funders": [],
+      "fwci": 109.7308,
+      "has_content": {
+        "grobid_xml": false,
+        "pdf": false
+      },
+      "has_fulltext": false,
+      "id": "https://openalex.org/W1587057093",
+      "ids": {
+        "isbn": [
+          "9780521564335",
+          "9780521564366"
+        ],
+        "mag": "1587057093",
+        "openalex": "https://openalex.org/W1587057093"
+      },
+      "indexed_in": [],
+      "institutions": [],
+      "institutions_distinct_count": 0,
+      "is_authors_truncated": false,
+      "is_paratext": false,
+      "is_pulled": false,
+      "is_retracted": false,
+      "is_traditional": true,
+      "is_xpac": false,
+      "keywords": [
+        {
+          "display_name": "climate change",
+          "id": "https://openalex.org/keywords/climate-change",
+          "score": 0.9169999957084656
+        },
+        {
+          "display_name": "greenhouse gases",
+          "id": "https://openalex.org/keywords/greenhouse-gases",
+          "score": 0.7730000019073486
+        },
+        {
+          "display_name": "anthropogenic climate change",
+          "id": "https://openalex.org/keywords/anthropogenic-climate-change",
+          "score": 0.824999988079071
+        },
+        {
+          "display_name": "climate change detection",
+          "id": "https://openalex.org/keywords/climate-change-detection",
+          "score": 0.6660000085830688
+        },
+        {
+          "display_name": "climate change attribution",
+          "id": "https://openalex.org/keywords/climate-change-attribution",
+          "score": 0.6769999861717224
+        },
+        {
+          "display_name": "climate models",
+          "id": "https://openalex.org/keywords/climate-models",
+          "score": 0.6980000138282776
+        },
+        {
+          "display_name": "climate change projections",
+          "id": "https://openalex.org/keywords/climate-change-projections",
+          "score": 0.5950000286102295
+        },
+        {
+          "display_name": "sea level rise",
+          "id": "https://openalex.org/keywords/sea-level-rise",
+          "score": 0.906000018119812
+        },
+        {
+          "display_name": "emission scenarios",
+          "id": "https://openalex.org/keywords/emissions-scenarios",
+          "score": 0.7429999709129333
+        },
+        {
+          "display_name": "radiative forcing",
+          "id": "https://openalex.org/keywords/radiative-forcing",
+          "score": 0.3790000081062317
+        },
+        {
+          "display_name": "climate feedbacks",
+          "id": "https://openalex.org/keywords/climate-feedbacks",
+          "score": 0.4000000059604645
+        }
+      ],
+      "language": "en",
+      "lineage": [
+        "https://openalex.org/W1587057093"
+      ],
+      "locations": [
+        {
+          "doi": null,
+          "id": "pmh:ncid:BA27797439",
+          "is_accepted": false,
+          "is_oa": false,
+          "is_published": false,
+          "landing_page_url": "https://ci.nii.ac.jp/ncid/BA27797439",
+          "license": null,
+          "license_id": null,
+          "pdf_url": null,
+          "raw_source_name": null,
+          "raw_type": "book",
+          "source": {
+            "display_name": "Cambridge University Press eBooks",
+            "host_organization": "https://openalex.org/P4310311721",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310311721",
+              "https://openalex.org/P4310311702"
+            ],
+            "host_organization_lineage_names": [
+              "Cambridge University Press",
+              "University of Cambridge"
+            ],
+            "host_organization_name": "Cambridge University Press",
+            "id": "https://openalex.org/S4306462995",
+            "is_core": false,
+            "is_in_doaj": false,
+            "is_oa": false,
+            "is_suspected_hijacked": false,
+            "issn": null,
+            "issn_l": null,
+            "listed_in": [],
+            "type": "ebook platform"
+          },
+          "version": null
+        },
+        {
+          "doi": null,
+          "id": "mag:1587057093",
+          "is_accepted": false,
+          "is_oa": false,
+          "is_published": false,
+          "landing_page_url": "https://ci.nii.ac.jp/ncid/BA27797439",
+          "license": null,
+          "license_id": null,
+          "pdf_url": null,
+          "raw_source_name": null,
+          "raw_type": null,
+          "source": null,
+          "version": null
+        }
+      ],
+      "locations_count": 2,
+      "mesh": [],
+      "open_access": {
+        "any_repository_has_fulltext": false,
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null
+      },
+      "parent_works": [],
+      "primary_location": {
+        "doi": null,
+        "id": "pmh:ncid:BA27797439",
+        "is_accepted": false,
+        "is_oa": false,
+        "is_published": false,
+        "landing_page_url": "https://ci.nii.ac.jp/ncid/BA27797439",
+        "license": null,
+        "license_id": null,
+        "pdf_url": null,
+        "raw_source_name": null,
+        "raw_type": "book",
+        "source": {
+          "display_name": "Cambridge University Press eBooks",
+          "host_organization": "https://openalex.org/P4310311721",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310311721",
+            "https://openalex.org/P4310311702"
+          ],
+          "host_organization_lineage_names": [
+            "Cambridge University Press",
+            "University of Cambridge"
+          ],
+          "host_organization_name": "Cambridge University Press",
+          "id": "https://openalex.org/S4306462995",
+          "is_core": false,
+          "is_in_doaj": false,
+          "is_oa": false,
+          "is_suspected_hijacked": false,
+          "issn": null,
+          "issn_l": null,
+          "listed_in": [],
+          "type": "ebook platform"
+        },
+        "version": null
+      },
+      "primary_topic": {
+        "display_name": "Climate variability and models",
+        "domain": {
+          "display_name": "Physical Sciences",
+          "id": "https://openalex.org/domains/3"
+        },
+        "field": {
+          "display_name": "Environmental Science",
+          "id": "https://openalex.org/fields/23"
+        },
+        "id": "https://openalex.org/T10029",
+        "score": 0.8682000041007996,
+        "subfield": {
+          "display_name": "Global and Planetary Change",
+          "id": "https://openalex.org/subfields/2306"
+        }
+      },
+      "publication_date": "1996-01-01",
+      "publication_date_precision": null,
+      "publication_year": 1996,
+      "pull_notice_works": [],
+      "referenced_works": [],
+      "referenced_works_count": 0,
+      "related_works": [
+        "https://openalex.org/W3163695350",
+        "https://openalex.org/W7025074849",
+        "https://openalex.org/W4324045846",
+        "https://openalex.org/W3214829376",
+        "https://openalex.org/W2131482997",
+        "https://openalex.org/W7033846475",
+        "https://openalex.org/W2151252691",
+        "https://openalex.org/W561506581",
+        "https://openalex.org/W1971925455",
+        "https://openalex.org/W4318372786"
+      ],
+      "relevance_score": 177.7599,
+      "reviewed_by_count": 7,
+      "study_designs": [],
+      "sustainable_development_goals": [
+        {
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 1.0
+        }
+      ],
+      "title": "Climate change 1995 : the science of climate change",
+      "topics": [
+        {
+          "display_name": "Climate variability and models",
+          "domain": {
+            "display_name": "Physical Sciences",
+            "id": "https://openalex.org/domains/3"
+          },
+          "field": {
+            "display_name": "Environmental Science",
+            "id": "https://openalex.org/fields/23"
+          },
+          "id": "https://openalex.org/T10029",
+          "score": 0.8682000041007996,
+          "subfield": {
+            "display_name": "Global and Planetary Change",
+            "id": "https://openalex.org/subfields/2306"
+          }
+        },
+        {
+          "display_name": "Climate Change and Environmental Impact",
+          "domain": {
+            "display_name": "Physical Sciences",
+            "id": "https://openalex.org/domains/3"
+          },
+          "field": {
+            "display_name": "Environmental Science",
+            "id": "https://openalex.org/fields/23"
+          },
+          "id": "https://openalex.org/T13530",
+          "score": 0.1243000030517578,
+          "subfield": {
+            "display_name": "Global and Planetary Change",
+            "id": "https://openalex.org/subfields/2306"
+          }
+        },
+        {
+          "display_name": "Geology and Paleoclimatology Research",
+          "domain": {
+            "display_name": "Physical Sciences",
+            "id": "https://openalex.org/domains/3"
+          },
+          "field": {
+            "display_name": "Earth and Planetary Sciences",
+            "id": "https://openalex.org/fields/19"
+          },
+          "id": "https://openalex.org/T10017",
+          "score": 0.004900000058114529,
+          "subfield": {
+            "display_name": "Atmospheric Science",
+            "id": "https://openalex.org/subfields/1902"
+          }
+        }
+      ],
+      "type": "book",
+      "updated_date": "2026-12-11T08:11:17.765722"
+    },
+    {
+      "abstract_inverted_index": {
+        "(AR4)": [
+          7
+        ],
+        "(IPCC)": [
+          15
+        ],
+        "1.": [
+          97
+        ],
+        "10.": [
+          131
+        ],
+        "11.": [
+          134
+        ],
+        "12.": [
+          141
+        ],
+        "13.": [
+          146
+        ],
+        "2.": [
+          99
+        ],
+        "3": [
+          156
+        ],
+        "3.": [
+          102
+        ],
+        "300": [
+          152
+        ],
+        "4.": [
+          112
+        ],
+        "5.": [
+          115
+        ],
+        "50": [
+          154
+        ],
+        "6.": [
+          120
+        ],
+        "7.": [
+          125
+        ],
+        "8.": [
+          127
+        ],
+        "9.": [
+          129
+        ],
+        "Agriculture;": [
+          128
+        ],
+        "Assessment": [
+          5
+        ],
+        "Change": [
+          14
+        ],
+        "Climate": [
+          13
+        ],
+        "Contents:": [
+          89
+        ],
+        "Energy": [
+          113
+        ],
+        "Forestry;": [
+          130
+        ],
+        "Foreword;": [
+          90
+        ],
+        "Fourth": [
+          4
+        ],
+        "Framing": [
+          100
+        ],
+        "Industry;": [
+          126
+        ],
+        "Intergovernmental": [
+          10
+        ],
+        "Introduction;": [
+          98
+        ],
+        "Issues": [
+          103
+        ],
+        "It": [
+          33,
+          65
+        ],
+        "Mitigation": [
+          135
+        ],
+        "Panel": [
+          11
+        ],
+        "Policies,": [
+          147
+        ],
+        "Preface;": [
+          91
+        ],
+        "Report": [
+          6
+        ],
+        "Residential": [
+          121
+        ],
+        "Summary": [
+          92
+        ],
+        "Summary;": [
+          96
+        ],
+        "Sustainable": [
+          142
+        ],
+        "Technical": [
+          95
+        ],
+        "This": [
+          0,
+          74
+        ],
+        "Transport": [
+          116
+        ],
+        "Waste": [
+          132
+        ],
+        "a": [
+          17,
+          35,
+          137
+        ],
+        "again": [
+          77
+        ],
+        "agreements.": [
+          151
+        ],
+        "agriculture,": [
+          60
+        ],
+        "all": [
+          83
+        ],
+        "and": [
+          20,
+          40,
+          45,
+          49,
+          62,
+          117,
+          122,
+          144,
+          149
+        ],
+        "annexes.": [
+          157
+        ],
+        "assessment": [
+          37
+        ],
+        "barriers,": [
+          48
+        ],
+        "be": [
+          78
+        ],
+        "buildings,": [
+          58
+        ],
+        "buildings;": [
+          124
+        ],
+        "change": [
+          72
+        ],
+        "change.": [
+          32,
+          88
+        ],
+        "climate": [
+          31,
+          71,
+          87
+        ],
+        "co-operative": [
+          150
+        ],
+        "commercial": [
+          123
+        ],
+        "comprehensive,": [
+          18
+        ],
+        "concerned": [
+          85
+        ],
+        "context;": [
+          111
+        ],
+        "costs": [
+          39
+        ],
+        "cross": [
+          138
+        ],
+        "detailed": [
+          36
+        ],
+        "development": [
+          68,
+          143
+        ],
+        "energy": [
+          55
+        ],
+        "figs.,": [
+          153
+        ],
+        "for": [
+          52,
+          82,
+          93
+        ],
+        "forestry": [
+          61
+        ],
+        "from": [
+          136
+        ],
+        "implementation": [
+          47
+        ],
+        "in": [
+          107
+        ],
+        "includes": [
+          34
+        ],
+        "industry,": [
+          59
+        ],
+        "infrastructure;": [
+          119
+        ],
+        "instruments": [
+          148
+        ],
+        "issues;": [
+          101
+        ],
+        "its": [
+          118
+        ],
+        "knowledge": [
+          25
+        ],
+        "links": [
+          66
+        ],
+        "long": [
+          109
+        ],
+        "management.": [
+          64
+        ],
+        "management;": [
+          133
+        ],
+        "mitigation": [
+          29,
+          43,
+          106
+        ],
+        "mitigation;": [
+          145
+        ],
+        "of": [
+          2,
+          8,
+          23,
+          30,
+          38,
+          42
+        ],
+        "on": [
+          12
+        ],
+        "options": [
+          51
+        ],
+        "overview": [
+          22
+        ],
+        "perspective;": [
+          140
+        ],
+        "policies": [
+          69
+        ],
+        "policy": [
+          50
+        ],
+        "policymakers;": [
+          94
+        ],
+        "potentials": [
+          41
+        ],
+        "practices,": [
+          46
+        ],
+        "practices.": [
+          73
+        ],
+        "provides": [
+          16
+        ],
+        "reference": [
+          81
+        ],
+        "related": [
+          26,
+          104
+        ],
+        "scientific": [
+          24
+        ],
+        "sectoral": [
+          139
+        ],
+        "sectors:": [
+          54
+        ],
+        "standard": [
+          80
+        ],
+        "state-of-the-art": [
+          19
+        ],
+        "supply,": [
+          56
+        ],
+        "supply;": [
+          114
+        ],
+        "sustainable": [
+          67
+        ],
+        "tabs.,": [
+          155
+        ],
+        "technologies": [
+          44
+        ],
+        "term": [
+          110
+        ],
+        "the": [
+          3,
+          9,
+          28,
+          53,
+          79,
+          108
+        ],
+        "those": [
+          84
+        ],
+        "to": [
+          27,
+          105
+        ],
+        "transport,": [
+          57
+        ],
+        "volume": [
+          1,
+          75
+        ],
+        "waste": [
+          63
+        ],
+        "will": [
+          76
+        ],
+        "with": [
+          70,
+          86
+        ],
+        "worldwide": [
+          21
+        ]
+      },
+      "alternate_titles": [],
+      "apc_list": null,
+      "apc_paid": null,
+      "authorships": [
+        {
+          "acted_on_behalf_of": [],
+          "affiliations": [],
+          "author": {
+            "display_name": "Bert Metz",
+            "id": "https://openalex.org/A5110382351",
+            "observed_orcids": [],
+            "orcid": null,
+            "type": null
+          },
+          "author_position": "first",
+          "contributor_roles": [],
+          "countries": [],
+          "institutions": [],
+          "is_corresponding": false,
+          "raw_affiliation_strings": [],
+          "raw_author_name": "Bert Metz",
+          "raw_orcid": null
+        },
+        {
+          "acted_on_behalf_of": [],
+          "affiliations": [],
+          "author": {
+            "display_name": "Ogunlade R. Davidson",
+            "id": "https://openalex.org/A5042372975",
+            "observed_orcids": [],
+            "orcid": null,
+            "type": null
+          },
+          "author_position": "middle",
+          "contributor_roles": [],
+          "countries": [],
+          "institutions": [],
+          "is_corresponding": false,
+          "raw_affiliation_strings": [],
+          "raw_author_name": "Ogunlade Davidson",
+          "raw_orcid": null
+        },
+        {
+          "acted_on_behalf_of": [],
+          "affiliations": [],
+          "author": {
+            "display_name": "Peter Bösch",
+            "id": "https://openalex.org/A5103831787",
+            "observed_orcids": [],
+            "orcid": null,
+            "type": null
+          },
+          "author_position": "middle",
+          "contributor_roles": [],
+          "countries": [],
+          "institutions": [],
+          "is_corresponding": false,
+          "raw_affiliation_strings": [],
+          "raw_author_name": "Peter Bösch",
+          "raw_orcid": null
+        },
+        {
+          "acted_on_behalf_of": [],
+          "affiliations": [],
+          "author": {
+            "display_name": "Rutu Dave",
+            "id": "https://openalex.org/A5103815865",
+            "observed_orcids": [],
+            "orcid": null,
+            "type": null
+          },
+          "author_position": "middle",
+          "contributor_roles": [],
+          "countries": [],
+          "institutions": [],
+          "is_corresponding": false,
+          "raw_affiliation_strings": [],
+          "raw_author_name": "Rutu Dave",
+          "raw_orcid": null
+        },
+        {
+          "acted_on_behalf_of": [],
+          "affiliations": [],
+          "author": {
+            "display_name": "Leo Meyer",
+            "id": "https://openalex.org/A5112423022",
+            "observed_orcids": [],
+            "orcid": null,
+            "type": null
+          },
+          "author_position": "last",
+          "contributor_roles": [],
+          "countries": [],
+          "institutions": [],
+          "is_corresponding": false,
+          "raw_affiliation_strings": [],
+          "raw_author_name": "Leo Meyer",
+          "raw_orcid": null
+        }
+      ],
+      "awards": [],
+      "best_oa_location": null,
+      "biblio": {
+        "first_page": null,
+        "issue": null,
+        "last_page": null,
+        "volume": null
+      },
+      "child_works_count": 0,
+      "citation_normalized_percentile": {
+        "is_in_top_10_percent": true,
+        "is_in_top_1_percent": true,
+        "value": 0.99972763
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W1499256377",
+      "cited_by_count": 2966,
+      "cited_by_percentile_year": {
+        "max": 100,
+        "min": 99
+      },
+      "concepts": [
+        {
+          "display_name": "Climate change",
+          "id": "https://openalex.org/C132651083",
+          "level": 2,
+          "score": 0.7314455509185791,
+          "wikidata": "https://www.wikidata.org/wiki/Q7942"
+        },
+        {
+          "display_name": "Climate change mitigation",
+          "id": "https://openalex.org/C509746633",
+          "level": 3,
+          "score": 0.5838796496391296,
+          "wikidata": "https://www.wikidata.org/wiki/Q898653"
+        },
+        {
+          "display_name": "Business",
+          "id": "https://openalex.org/C144133560",
+          "level": 0,
+          "score": 0.5108165740966797,
+          "wikidata": "https://www.wikidata.org/wiki/Q4830453"
+        },
+        {
+          "display_name": "Environmental planning",
+          "id": "https://openalex.org/C91375879",
+          "level": 1,
+          "score": 0.5079179406166077,
+          "wikidata": "https://www.wikidata.org/wiki/Q15473274"
+        },
+        {
+          "display_name": "Agriculture",
+          "id": "https://openalex.org/C118518473",
+          "level": 2,
+          "score": 0.4963448643684387,
+          "wikidata": "https://www.wikidata.org/wiki/Q11451"
+        },
+        {
+          "display_name": "Framing (construction)",
+          "id": "https://openalex.org/C169087156",
+          "level": 2,
+          "score": 0.490098088979721,
+          "wikidata": "https://www.wikidata.org/wiki/Q2131593"
+        },
+        {
+          "display_name": "Context (archaeology)",
+          "id": "https://openalex.org/C2779343474",
+          "level": 2,
+          "score": 0.4735309779644013,
+          "wikidata": "https://www.wikidata.org/wiki/Q3109175"
+        },
+        {
+          "display_name": "Sustainable development",
+          "id": "https://openalex.org/C552854447",
+          "level": 2,
+          "score": 0.4724108278751374,
+          "wikidata": "https://www.wikidata.org/wiki/Q131201"
+        },
+        {
+          "display_name": "Environmental resource management",
+          "id": "https://openalex.org/C107826830",
+          "level": 1,
+          "score": 0.44485563039779663,
+          "wikidata": "https://www.wikidata.org/wiki/Q929380"
+        },
+        {
+          "display_name": "Natural resource economics",
+          "id": "https://openalex.org/C175605778",
+          "level": 1,
+          "score": 0.430287629365921,
+          "wikidata": "https://www.wikidata.org/wiki/Q3299701"
+        },
+        {
+          "display_name": "Environmental science",
+          "id": "https://openalex.org/C39432304",
+          "level": 0,
+          "score": 0.29004424810409546,
+          "wikidata": "https://www.wikidata.org/wiki/Q188847"
+        },
+        {
+          "display_name": "Engineering",
+          "id": "https://openalex.org/C127413603",
+          "level": 0,
+          "score": 0.19319045543670657,
+          "wikidata": "https://www.wikidata.org/wiki/Q11023"
+        },
+        {
+          "display_name": "Political science",
+          "id": "https://openalex.org/C17744445",
+          "level": 0,
+          "score": 0.14076027274131775,
+          "wikidata": "https://www.wikidata.org/wiki/Q36442"
+        },
+        {
+          "display_name": "Geography",
+          "id": "https://openalex.org/C205649164",
+          "level": 0,
+          "score": 0.1337011456489563,
+          "wikidata": "https://www.wikidata.org/wiki/Q1071"
+        },
+        {
+          "display_name": "Economics",
+          "id": "https://openalex.org/C162324750",
+          "level": 0,
+          "score": 0.116308331489563,
+          "wikidata": "https://www.wikidata.org/wiki/Q8134"
+        },
+        {
+          "display_name": "Civil engineering",
+          "id": "https://openalex.org/C147176958",
+          "level": 1,
+          "score": 0.11214157938957214,
+          "wikidata": "https://www.wikidata.org/wiki/Q77590"
+        },
+        {
+          "display_name": "Archaeology",
+          "id": "https://openalex.org/C166957645",
+          "level": 1,
+          "score": 0.0,
+          "wikidata": "https://www.wikidata.org/wiki/Q23498"
+        },
+        {
+          "display_name": "Law",
+          "id": "https://openalex.org/C199539241",
+          "level": 1,
+          "score": 0.0,
+          "wikidata": "https://www.wikidata.org/wiki/Q7748"
+        },
+        {
+          "display_name": "Biology",
+          "id": "https://openalex.org/C86803240",
+          "level": 0,
+          "score": 0.0,
+          "wikidata": "https://www.wikidata.org/wiki/Q420"
+        },
+        {
+          "display_name": "Ecology",
+          "id": "https://openalex.org/C18903297",
+          "level": 1,
+          "score": 0.0,
+          "wikidata": "https://www.wikidata.org/wiki/Q7150"
+        }
+      ],
+      "content_urls": null,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [],
+      "countries_distinct_count": 0,
+      "counts_by_year": [
+        {
+          "cited_by_count": 14,
+          "year": 2026
+        },
+        {
+          "cited_by_count": 252,
+          "year": 2025
+        },
+        {
+          "cited_by_count": 383,
+          "year": 2024
+        },
+        {
+          "cited_by_count": 368,
+          "year": 2023
+        },
+        {
+          "cited_by_count": 324,
+          "year": 2022
+        },
+        {
+          "cited_by_count": 189,
+          "year": 2021
+        },
+        {
+          "cited_by_count": 192,
+          "year": 2020
+        },
+        {
+          "cited_by_count": 188,
+          "year": 2019
+        },
+        {
+          "cited_by_count": 155,
+          "year": 2018
+        },
+        {
+          "cited_by_count": 173,
+          "year": 2017
+        },
+        {
+          "cited_by_count": 159,
+          "year": 2016
+        },
+        {
+          "cited_by_count": 152,
+          "year": 2015
+        },
+        {
+          "cited_by_count": 74,
+          "year": 2014
+        },
+        {
+          "cited_by_count": 75,
+          "year": 2013
+        },
+        {
+          "cited_by_count": 37,
+          "year": 2012
+        }
+      ],
+      "created_date": "2016-06-24T00:00:00",
+      "display_name": "Climate change 2007 - mitigation of climate change",
+      "doi": null,
+      "funders": [],
+      "fwci": 85.6083,
+      "has_content": {
+        "grobid_xml": false,
+        "pdf": false
+      },
+      "has_fulltext": false,
+      "id": "https://openalex.org/W1499256377",
+      "ids": {
+        "mag": "1499256377",
+        "openalex": "https://openalex.org/W1499256377"
+      },
+      "indexed_in": [],
+      "institutions": [],
+      "institutions_distinct_count": 0,
+      "is_authors_truncated": false,
+      "is_paratext": false,
+      "is_pulled": false,
+      "is_retracted": false,
+      "is_traditional": true,
+      "is_xpac": false,
+      "keywords": [
+        {
+          "display_name": "climate change mitigation",
+          "id": "https://openalex.org/keywords/climate-change-mitigation",
+          "score": 1.0
+        },
+        {
+          "display_name": "mitigation technologies",
+          "id": "https://openalex.org/keywords/mitigation-technologies",
+          "score": 0.6809999942779541
+        },
+        {
+          "display_name": "implementation barriers",
+          "id": "https://openalex.org/keywords/implementation-barriers",
+          "score": 0.8040000200271606
+        },
+        {
+          "display_name": "climate policy",
+          "id": "https://openalex.org/keywords/climate-policy",
+          "score": 0.7670000195503235
+        },
+        {
+          "display_name": "energy supply",
+          "id": "https://openalex.org/keywords/energy-supply",
+          "score": 0.890999972820282
+        },
+        {
+          "display_name": "transportation",
+          "id": "https://openalex.org/keywords/transportation",
+          "score": 0.7179999947547913
+        },
+        {
+          "display_name": "buildings",
+          "id": "https://openalex.org/keywords/buildings",
+          "score": 0.9430000185966492
+        },
+        {
+          "display_name": "industry",
+          "id": "https://openalex.org/keywords/industry",
+          "score": 0.9409999847412108
+        },
+        {
+          "display_name": "forestry",
+          "id": "https://openalex.org/keywords/forestry",
+          "score": 0.9959999918937684
+        },
+        {
+          "display_name": "waste management",
+          "id": "https://openalex.org/keywords/waste-management",
+          "score": 0.9990000128746032
+        },
+        {
+          "display_name": "sustainable development",
+          "id": "https://openalex.org/keywords/sustainable-development",
+          "score": 0.9549999833106996
+        },
+        {
+          "display_name": "greenhouse gas emissions reduction",
+          "id": "https://openalex.org/keywords/greenhouse-gas-emissions-reduction",
+          "score": 0.5099999904632568
+        }
+      ],
+      "language": "en",
+      "lineage": [
+        "https://openalex.org/W1499256377"
+      ],
+      "locations": [
+        {
+          "doi": null,
+          "id": "mag:1499256377",
+          "is_accepted": false,
+          "is_oa": false,
+          "is_published": false,
+          "landing_page_url": "https://agris.fao.org/agris-search/search.do?recordID=XF2008415344",
+          "license": null,
+          "license_id": null,
+          "pdf_url": null,
+          "raw_source_name": null,
+          "raw_type": null,
+          "source": null,
+          "version": null
+        }
+      ],
+      "locations_count": 1,
+      "mesh": [],
+      "open_access": {
+        "any_repository_has_fulltext": false,
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null
+      },
+      "parent_works": [],
+      "primary_location": {
+        "doi": null,
+        "id": "mag:1499256377",
+        "is_accepted": false,
+        "is_oa": false,
+        "is_published": false,
+        "landing_page_url": "https://agris.fao.org/agris-search/search.do?recordID=XF2008415344",
+        "license": null,
+        "license_id": null,
+        "pdf_url": null,
+        "raw_source_name": null,
+        "raw_type": null,
+        "source": null,
+        "version": null
+      },
+      "primary_topic": {
+        "display_name": "Climate Change Policy and Economics",
+        "domain": {
+          "display_name": "Social Sciences",
+          "id": "https://openalex.org/domains/2"
+        },
+        "field": {
+          "display_name": "Economics, Econometrics and Finance",
+          "id": "https://openalex.org/fields/20"
+        },
+        "id": "https://openalex.org/T10471",
+        "score": 0.9926999807357788,
+        "subfield": {
+          "display_name": "Economics and Econometrics",
+          "id": "https://openalex.org/subfields/2002"
+        }
+      },
+      "publication_date": "2007-07-01",
+      "publication_date_precision": null,
+      "publication_year": 2007,
+      "pull_notice_works": [],
+      "referenced_works": [],
+      "referenced_works_count": 0,
+      "related_works": [
+        "https://openalex.org/W7073743346",
+        "https://openalex.org/W3040871467",
+        "https://openalex.org/W3156803045",
+        "https://openalex.org/W4251763421",
+        "https://openalex.org/W157680103",
+        "https://openalex.org/W2274330233",
+        "https://openalex.org/W1593159739",
+        "https://openalex.org/W329034440",
+        "https://openalex.org/W3009769174",
+        "https://openalex.org/W7100787661"
+      ],
+      "relevance_score": 161.49713,
+      "reviewed_by_count": 0,
+      "study_designs": [],
+      "sustainable_development_goals": [
+        {
+          "display_name": "Climate action",
+          "id": "https://metadata.un.org/sdg/13",
+          "score": 1.0
+        },
+        {
+          "display_name": "Industry, innovation and infrastructure",
+          "id": "https://metadata.un.org/sdg/9",
+          "score": 0.4943999946117401
+        }
+      ],
+      "title": "Climate change 2007 - mitigation of climate change",
+      "topics": [
+        {
+          "display_name": "Climate Change Policy and Economics",
+          "domain": {
+            "display_name": "Social Sciences",
+            "id": "https://openalex.org/domains/2"
+          },
+          "field": {
+            "display_name": "Economics, Econometrics and Finance",
+            "id": "https://openalex.org/fields/20"
+          },
+          "id": "https://openalex.org/T10471",
+          "score": 0.9926999807357788,
+          "subfield": {
+            "display_name": "Economics and Econometrics",
+            "id": "https://openalex.org/subfields/2002"
+          }
+        },
+        {
+          "display_name": "Climate Change and Sustainable Development",
+          "domain": {
+            "display_name": "Physical Sciences",
+            "id": "https://openalex.org/domains/3"
+          },
+          "field": {
+            "display_name": "Environmental Science",
+            "id": "https://openalex.org/fields/23"
+          },
+          "id": "https://openalex.org/T14296",
+          "score": 0.004999999888241291,
+          "subfield": {
+            "display_name": "Global and Planetary Change",
+            "id": "https://openalex.org/subfields/2306"
+          }
+        },
+        {
+          "display_name": "Sustainability and Climate Change Governance",
+          "domain": {
+            "display_name": "Physical Sciences",
+            "id": "https://openalex.org/domains/3"
+          },
+          "field": {
+            "display_name": "Environmental Science",
+            "id": "https://openalex.org/fields/23"
+          },
+          "id": "https://openalex.org/T10119",
+          "score": 0.0007999999797903001,
+          "subfield": {
+            "display_name": "Global and Planetary Change",
+            "id": "https://openalex.org/subfields/2306"
+          }
+        }
+      ],
+      "type": "article",
+      "updated_date": "2026-12-11T08:11:17.765722"
+    }
+  ]
+}

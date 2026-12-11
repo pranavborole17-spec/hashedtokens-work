@@ -1,0 +1,26 @@
+{
+  "request_headers": {},
+  "response_headers": {
+    "access-control-allow-headers": "*",
+    "access-control-allow-methods": "GET, OPTIONS",
+    "access-control-allow-origin": "*",
+    "access-control-max-age": "86400",
+    "cache-control": "public, max-age=60",
+    "connection": "keep-alive",
+    "content-length": "2473",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Sat, 05 Dec 2026 18:34:45 GMT",
+    "expires": "Sat, 05 Dec 2026 18:35:45 GMT",
+    "last-modified": "Sat, 05 Dec 2026 18:34:45 GMT",
+    "server": "nginx",
+    "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+    "vary": "Accept-Encoding",
+    "via": "1.1 6be0cf45dd769e0a2f4c285fa867f216.cloudfront.net (CloudFront)",
+    "x-amz-cf-id": "nc77dHvGY21oXeDWSVPYAh0h7zQ64WV3Wog_ss8jxIyBD2dPBd0HLA==",
+    "x-amz-cf-pop": "MRS53-P3",
+    "x-cache": "Miss from cloudfront",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-xss-protection": "1; mode=block"
+  }
+}
