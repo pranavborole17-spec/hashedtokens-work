@@ -1,0 +1,19 @@
+{
+  "request_headers": {
+    "accept": "application/json",
+    "user-agent": "edms-testview-qp-capture/1.0"
+  },
+  "response_headers": {
+    "vary": "Origin,Accept-Encoding",
+    "content-type": "application/json; charset=UTF-8",
+    "date": "Tue, 15 Dec 2026 12:11:05 GMT",
+    "server": "ESF",
+    "x-xss-protection": "0",
+    "x-frame-options": "SAMEORIGIN",
+    "x-content-type-options": "nosniff",
+    "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+    "accept-ranges": "none",
+    "connection": "close",
+    "transfer-encoding": "chunked"
+  }
+}

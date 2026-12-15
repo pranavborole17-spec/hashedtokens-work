@@ -1,0 +1,49 @@
+{
+  "type": "standard",
+  "title": "Alan Turing",
+  "displaytitle": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Alan Turing</span></span>",
+  "namespace": {
+    "id": 0,
+    "text": ""
+  },
+  "wikibase_item": "Q7251",
+  "titles": {
+    "canonical": "Alan_Turing",
+    "normalized": "Alan Turing",
+    "display": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Alan Turing</span></span>"
+  },
+  "pageid": 1208,
+  "thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Alan_turing_header.jpg/330px-Alan_turing_header.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "width": 330,
+    "height": 440
+  },
+  "originalimage": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Alan_turing_header.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "width": 752,
+    "height": 1002
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "revision": "1389744657",
+  "tid": "a2144dc2-f09c-11f1-9f28-af463a048207",
+  "timestamp": "2026-12-05T11:11:35Z",
+  "description": "English computer scientist (1912–1954)",
+  "description_source": "local",
+  "content_urls": {
+    "desktop": {
+      "page": "https://en.wikipedia.org/wiki/Alan_Turing",
+      "revisions": "https://en.wikipedia.org/wiki/Alan_Turing?action=history",
+      "edit": "https://en.wikipedia.org/wiki/Alan_Turing?action=edit",
+      "talk": "https://en.wikipedia.org/wiki/Talk:Alan_Turing"
+    },
+    "mobile": {
+      "page": "https://en.wikipedia.org/wiki/Alan_Turing",
+      "revisions": "https://en.wikipedia.org/wiki/Special:History/Alan_Turing",
+      "edit": "https://en.wikipedia.org/wiki/Alan_Turing?action=edit",
+      "talk": "https://en.wikipedia.org/wiki/Talk:Alan_Turing"
+    }
+  },
+  "extract": "Alan Mathison Turing was an English mathematician and logician widely regarded as the father of theoretical computer science. He formalised the concepts of algorithm and computation with the Turing machine, a model of a general-purpose computer, and his contributions to cryptanalysis helped the Allies of World War II decipher messages encrypted by the German Enigma machine. He also contributed the Turing test to philosophy of artificial intelligence and the Turing pattern concept to mathematical and theoretical biology.",
+  "extract_html": "<p><b>Alan Mathison Turing</b> was an English mathematician and logician widely regarded as the father of theoretical computer science. He formalised the concepts of algorithm and computation with the Turing machine, a model of a general-purpose computer, and his contributions to cryptanalysis helped the Allies of World War II decipher messages encrypted by the German Enigma machine. He also contributed the Turing test to philosophy of artificial intelligence and the Turing pattern concept to mathematical and theoretical biology.</p>"
+}

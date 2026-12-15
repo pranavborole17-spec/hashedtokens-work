@@ -1,0 +1,23 @@
+{
+  "request_headers": {
+    "accept": "application/json",
+    "user-agent": "edms-testview-qp-capture/1.0"
+  },
+  "response_headers": {
+    "date": "Tue, 15 Dec 2026 12:11:47 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "close",
+    "cache-control": "public, max-age=30, s-maxage=30, stale-while-revalidate=10, stale-if-error=600",
+    "ratelimit-limit": "20000",
+    "ratelimit-remaining": "19993",
+    "ratelimit-reset": "1338599",
+    "vary": "Origin",
+    "h-hap": "01",
+    "cf-cache-status": "HIT",
+    "last-modified": "Tue, 15 Dec 2026 12:11:47 GMT",
+    "server": "cloudflare",
+    "cf-ray": "a6a55a56fa853a1e-BOM",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  }
+}

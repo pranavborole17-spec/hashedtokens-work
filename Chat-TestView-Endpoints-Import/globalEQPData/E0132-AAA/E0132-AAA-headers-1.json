@@ -1,0 +1,27 @@
+{
+  "request_headers": {
+    "accept": "application/json",
+    "user-agent": "edms-testview-qp-capture/1.0"
+  },
+  "response_headers": {
+    "content-type": "application/json",
+    "content-length": "124737",
+    "connection": "close",
+    "access-control-allow-headers": "Origin,Content-Type,Accept,Authorization,X-Requested-With",
+    "access-control-allow-methods": "GET",
+    "access-control-allow-origin": "*",
+    "cache-control": "public, max-age=300, s-maxage=600",
+    "date": "Tue, 15 Dec 2026 12:11:30 GMT",
+    "server": "nginx/1.31.10",
+    "x-xss-protection": "1; mode=block",
+    "content-security-policy-report-only": "default-src https:; report-uri /csp-violation-report/",
+    "strict-transport-security": "max-age=31536000",
+    "referrer-policy": "same-origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-cache": "Miss from cloudfront",
+    "via": "1.1 4560972c6489a38a7c71390784e8d106.cloudfront.net (CloudFront)",
+    "x-amz-cf-pop": "BOM78-P5",
+    "x-amz-cf-id": "2r5M3u0B-EXPMoW63gDpj4b9_cNicdatADJ7pvB51z2gmEWJQAvp8Q=="
+  }
+}

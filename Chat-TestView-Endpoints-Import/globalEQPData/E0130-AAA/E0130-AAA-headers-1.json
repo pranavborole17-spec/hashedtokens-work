@@ -1,0 +1,20 @@
+{
+  "request_headers": {
+    "accept": "application/json",
+    "user-agent": "edms-testview-qp-capture/1.0"
+  },
+  "response_headers": {
+    "date": "Tue, 15 Dec 2026 12:11:28 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "979",
+    "connection": "close",
+    "retry-after": "120",
+    "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
+    "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
+    "referrer-policy": "same-origin",
+    "x-frame-options": "SAMEORIGIN",
+    "server": "cloudflare",
+    "cf-ray": "a6a5595ec881b85f-BOM",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  }
+}

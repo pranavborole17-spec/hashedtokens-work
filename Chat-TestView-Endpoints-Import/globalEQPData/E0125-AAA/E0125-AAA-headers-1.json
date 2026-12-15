@@ -1,0 +1,18 @@
+{
+  "request_headers": {
+    "accept": "application/json",
+    "user-agent": "edms-testview-qp-capture/1.0"
+  },
+  "response_headers": {
+    "server": "nginx/1.30.9",
+    "date": "Tue, 15 Dec 2026 12:11:03 GMT",
+    "content-type": "application/json",
+    "content-length": "52330",
+    "connection": "close",
+    "vary": "Origin, Accept-Encoding",
+    "x-served-by": "FastAPI",
+    "content-security-policy-report-only": "script-src 'self' https://*.archive.org https://www.recaptcha.net https://www.gstatic.com; object-src 'none'; base-uri 'self'",
+    "server-timing": "total;dur=2138.5, solr;dur=1441.7;desc=\"1 call\"",
+    "referrer-policy": "no-referrer-when-downgrade"
+  }
+}

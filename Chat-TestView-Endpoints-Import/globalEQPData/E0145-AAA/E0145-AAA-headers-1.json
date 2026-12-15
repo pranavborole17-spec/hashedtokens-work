@@ -1,0 +1,16 @@
+{
+  "request_headers": {
+    "accept": "application/json",
+    "user-agent": "edms-testview-qp-capture/1.0"
+  },
+  "response_headers": {
+    "access-control-allow-headers": "Accept, Content-Type, Content-Length, Accept-Encoding, Authorization",
+    "access-control-allow-methods": "GET, POST, PUT, PATCH, DELETE, OPTIONS",
+    "access-control-allow-origin": "*",
+    "content-length": "299",
+    "content-type": "application/json; charset=UTF-8",
+    "date": "Tue, 15 Dec 2026 12:11:41 GMT",
+    "server": "nginx",
+    "connection": "close"
+  }
+}

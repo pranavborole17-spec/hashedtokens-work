@@ -1,0 +1,16 @@
+{
+  "results": {
+    "sunrise": "7:22:47 AM",
+    "sunset": "5:02:49 PM",
+    "solar_noon": "12:12:48 PM",
+    "day_length": "09:40:02",
+    "civil_twilight_begin": "6:54:02 AM",
+    "civil_twilight_end": "5:31:34 PM",
+    "nautical_twilight_begin": "6:21:38 AM",
+    "nautical_twilight_end": "6:03:58 PM",
+    "astronomical_twilight_begin": "5:50:07 AM",
+    "astronomical_twilight_end": "6:35:28 PM"
+  },
+  "status": "OK",
+  "tzid": "UTC"
+}

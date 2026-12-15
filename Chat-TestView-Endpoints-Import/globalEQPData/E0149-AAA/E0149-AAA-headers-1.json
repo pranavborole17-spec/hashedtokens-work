@@ -1,0 +1,17 @@
+{
+  "request_headers": {
+    "accept": "application/json",
+    "user-agent": "edms-testview-qp-capture/1.0"
+  },
+  "response_headers": {
+    "server": "nginx",
+    "date": "Tue, 15 Dec 2026 12:11:47 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "close",
+    "access-control-allow-origin": "*",
+    "cache-control": "public, max-age=3600",
+    "x-frame-options": "SAMEORIGIN",
+    "x-content-type-options": "NOSNIFF"
+  }
+}

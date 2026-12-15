@@ -1,0 +1,24 @@
+{
+  "request_headers": {
+    "accept": "application/json",
+    "user-agent": "edms-testview-qp-capture/1.0"
+  },
+  "response_headers": {
+    "server": "Apache",
+    "access-control-allow-headers": "X-Requested-With, Content-Type, Authorization, Origin, Accept, Accept-Encoding",
+    "access-control-allow-methods": "POST, GET, OPTIONS, DELETE, PUT",
+    "access-control-allow-credentials": "true",
+    "access-control-expose-headers": "Location",
+    "access-control-max-age": "86400",
+    "p3p": "policyref=\"/w3c/p3p.xml\" CP=\"IDC DSP COR CURa ADMa OUR IND PHY ONL COM STA\"",
+    "x-host": "dzr-web-169",
+    "x-content-type-options": "nosniff",
+    "content-type": "application/json; charset=utf-8",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "vary": "Accept-Encoding",
+    "date": "Tue, 15 Dec 2026 12:12:17 GMT",
+    "transfer-encoding": "chunked",
+    "connection": "Transfer-Encoding",
+    "x-org": "FR"
+  }
+}

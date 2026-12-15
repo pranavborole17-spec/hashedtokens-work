@@ -1,0 +1,22 @@
+{
+  "request_headers": {
+    "accept": "application/json",
+    "user-agent": "edms-testview-qp-capture/1.0"
+  },
+  "response_headers": {
+    "server": "nginx/1.16.1",
+    "date": "Tue, 15 Dec 2026 12:11:46 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "259",
+    "connection": "close",
+    "vary": "accept-encoding",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "x-request-id": "GPFsNjtjDkQ6nG8xpKZB",
+    "access-control-allow-credentials": "true",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "x-rate-limit-limit,x-rate-limit-remaining,x-rate-limit-reset,mcp-session-id",
+    "x-rate-limit-limit": "10",
+    "x-rate-limit-remaining": "4",
+    "x-rate-limit-reset": "42494"
+  }
+}

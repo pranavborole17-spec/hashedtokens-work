@@ -1,0 +1,32 @@
+{
+  "id": "btc-bitcoin",
+  "name": "Bitcoin",
+  "symbol": "BTC",
+  "rank": 1,
+  "total_supply": 20124391,
+  "max_supply": 21000000,
+  "beta_value": 1.11565,
+  "first_data_at": "2010-07-17T00:00:00Z",
+  "last_updated": "2026-12-15T12:09:05Z",
+  "quotes": {
+    "USD": {
+      "price": 45456.94914142966,
+      "volume_24h": 19170158817.520172,
+      "volume_24h_change_24h": 81.8499984741211,
+      "market_cap": 914793418189,
+      "market_cap_change_24h": -2.7899999618530273,
+      "percent_change_15m": 0.30000001192092896,
+      "percent_change_30m": 0.30000001192092896,
+      "percent_change_1h": 0.3100000023841858,
+      "percent_change_6h": 2.9200000762939453,
+      "percent_change_12h": -0.36000001430511475,
+      "percent_change_24h": -2.7899999618530273,
+      "percent_change_7d": -4.289999961853027,
+      "percent_change_30d": -29.65999984741211,
+      "percent_change_1y": -48.09000015258789,
+      "ath_price": 126173.1777846797,
+      "ath_date": "2025-10-06T19:00:40Z",
+      "percent_from_price_ath": -63.96
+    }
+  }
+}

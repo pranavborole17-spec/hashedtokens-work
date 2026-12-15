@@ -1,0 +1,24 @@
+{
+  "request_headers": {
+    "accept": "application/json",
+    "user-agent": "edms-testview-qp-capture/1.0"
+  },
+  "response_headers": {
+    "date": "Tue, 15 Dec 2026 12:11:34 GMT",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "close",
+    "server": "cloudflare",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cache-control": "private, max-age=1800, must-revalidate",
+    "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+    "x-nextjs-cache": "HIT",
+    "x-nextjs-prerender": "1",
+    "link": "</images/hamburger.svg>; rel=preload; as=\"image\", </images/icons/search.svg>; rel=preload; as=\"image\"",
+    "x-nextjs-stale-time": "300",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=wfA2dL6MSnI4S5fJ%2F%2FGvv7dEuzFoceBy2qJ2WBjUp3EV9pHgjvPzrjXAP4AI96OPozalFh1zojpSjpjrrhoggyhktH1phduv529Dp4RTOSVMMNLQiblPAanVJNk%3D\"}]}",
+    "age": "926302",
+    "cf-cache-status": "HIT",
+    "cf-ray": "a6a55a0638b9a9ef-BOM"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "request_headers": {
+    "accept": "application/json",
+    "user-agent": "edms-testview-qp-capture/1.0"
+  },
+  "response_headers": {
+    "date": "Tue, 15 Dec 2026 12:11:34 GMT",
+    "content-type": "text/html",
+    "transfer-encoding": "chunked",
+    "connection": "close",
+    "cache-control": "private",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,POST,OPTIONS",
+    "access-control-allow-headers": "Origin, X-Requested-With, Content-Type, Accept",
+    "referrer-policy": "same-origin",
+    "content-security-policy": "default-src 'self'; img-src 'self' data:; object-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; frame-ancestors 'none'; upgrade-insecure-requests; block-all-mixed-content",
+    "x-content-type-options": "nosniff",
+    "accept-ranges": "bytes",
+    "cf-cache-status": "DYNAMIC",
+    "last-modified": "Wed, 09 Dec 2026 12:10:29 GMT",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "server": "cloudflare",
+    "cf-ray": "a6a55a038f4d0f77-EWR"
+  }
+}

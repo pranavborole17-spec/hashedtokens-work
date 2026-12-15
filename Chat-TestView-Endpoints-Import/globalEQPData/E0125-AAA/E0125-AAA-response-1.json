@@ -1,0 +1,3188 @@
+{
+  "numFound": 3409,
+  "start": 0,
+  "numFoundExact": true,
+  "num_found": 3409,
+  "documentation_url": "https://openlibrary.org/dev/docs/api/search",
+  "q": "frankenstein",
+  "offset": null,
+  "docs": [
+    {
+      "author_key": [
+        "OL25342A"
+      ],
+      "author_name": [
+        "Mary Shelley"
+      ],
+      "cover_edition_key": "OL35649409M",
+      "cover_height": 500,
+      "cover_i": 12356249,
+      "cover_width": 343,
+      "ebook_access": "public",
+      "edition_count": 2187,
+      "first_publish_year": 1818,
+      "has_fulltext": true,
+      "ia": [
+        "frankensteinormo00shel_8",
+        "cu31924105428902",
+        "ghostseer01schiuoft",
+        "frankensteinormo00shel_9",
+        "frankensteinorm00shelgoog",
+        "frankensteinorm02shelgoog",
+        "frankensteinoelm0000shel",
+        "annotatedfranken00shel",
+        "frankensteinormo00newy",
+        "essentialfranken0000shel",
+        "frankensteinspan00mary",
+        "frankensteinormo0000shel_g7b4",
+        "frankenstein00mary",
+        "frankensteinormo00shel",
+        "frankensteinormo00shel_2",
+        "frankensteinormo0000shel_w2m7",
+        "frankensteinormo0000shel_p7p9",
+        "frankensteinormo0000shel_j7h8",
+        "frankensteinormo0000shel_f6i0",
+        "frankensteinoelm0000shel_z3p1",
+        "frankensteinoule0000shel",
+        "frankensteinoule0000mary",
+        "isbn_9783612271594_0",
+        "frankensteinoule0000shel_f1c3",
+        "frankensteinoule0000shel_z2r3",
+        "frankenstein0000sibl",
+        "frankensteinoule0000shel_g8i0",
+        "frankensteinormo0000shel_n0x1",
+        "frankensteinormo0000shel_d0c9",
+        "frankensteinormo0000shel",
+        "frankensteinormo00shel_1",
+        "frankensteinormo0000shel_b4k1",
+        "frankenstein0000carl",
+        "frankenstein0000gran",
+        "frankensteinormo0000mary_p0h5",
+        "frankensteinormo0000unse",
+        "frankensteinnote0000boyd",
+        "robertandrewpark0000shel",
+        "frankensteinormo00mary",
+        "frankensteinormo0000shel_i4s8",
+        "frankensteinormo0000shel_r3f7",
+        "isbn_9788491050896",
+        "frankensteinormo0000shel_o4k0",
+        "frankenstein0000unse_z0o9",
+        "frankensteinfran0000alat",
+        "frankenstein0000mary_o0s6_h4w5",
+        "frankensteinormo0000mary_c2t3",
+        "frankenstein0000shel_c7g0",
+        "frankensteinwith0000shel_l6r1",
+        "frankenstein0000shel_u8j4",
+        "frankenstein0000shel",
+        "frankenstein0000burg",
+        "frankenstein0000shel_f6n0",
+        "frankenstein00mary_1",
+        "frankensteinchil00mary",
+        "frankensteiniout0000shel",
+        "frankensteincomp0000shel_w9l1",
+        "frankensteinormo0000shel_b2j8",
+        "frankenstein0000shel_a2z7",
+        "bwb_P8-AEI-160",
+        "frankenstein00shel_1",
+        "frankensteinbarn00mary",
+        "frankensteinormo0000shel_w5i2",
+        "frankensteinmode00shel",
+        "frankenstein00shel_2",
+        "frankenstein00",
+        "frankenstein0000shel_y1i4",
+        "frankensteinjetd00mary",
+        "frankensteinormo0000shel_a7g4",
+        "frankenstein0000shel_q9r9",
+        "frankenstein0000shel_a0d1",
+        "frankenstein0000shel_b1p6",
+        "frankenstein0000shel_c7c0",
+        "frankensteinormo0000shel_z5s0",
+        "frankenstein0000tavn",
+        "frankensteinorm000shel",
+        "frankenstein00shel_3",
+        "frankenstein00mary_0",
+        "frankensteinormo0000mary_t9x2",
+        "frankenstein0000shel_u1h8",
+        "frankensteincomp00shel",
+        "frankensteinormo0000shel_m4e7",
+        "frankenstein00shel",
+        "frankenstein0000shel_x5t7",
+        "frankensteinormo0000shel_d5q4",
+        "frankenstein00shel_0",
+        "frankensteinbarn00mary_0",
+        "frankenstein0000shel_n4y6",
+        "frankensteinkapl00shel",
+        "frankenstein0000shel_e5x7",
+        "frankensteinormo00shel_0",
+        "frankensteinlynd00shel",
+        "aleph0000coel_t8v8",
+        "frankensteinormo0000shel_n5l3",
+        "frankenstein0000shel_l7b9",
+        "frankenstein0000shel_p1t5",
+        "frankenstein0000shel_s4u2",
+        "frankenstein0000shel_h4s7"
+      ],
+      "ia_collection": [
+        "americana",
+        "cornell",
+        "delawarecountydistrictlibrary",
+        "fedlink",
+        "inlibrary",
+        "internetarchivebooks",
+        "library_of_congress",
+        "marygrovecollege",
+        "printdisabled",
+        "robarts",
+        "sciencefiction",
+        "toronto",
+        "trent_university",
+        "university_of_toronto"
+      ],
+      "key": "/works/OL450063W",
+      "language": [
+        "fre",
+        "dut",
+        "chi",
+        "por",
+        "ger",
+        "ita",
+        "rus",
+        "spa",
+        "eng"
+      ],
+      "lending_edition_s": "OL26683337M",
+      "lending_identifier_s": "frankensteinormo00shel_8",
+      "public_scan_b": true,
+      "title": "Frankenstein; or, The Modern Prometheus",
+      "id_standard_ebooks": [
+        "mary-shelley/frankenstein",
+        "mary-shelley/frankenstein"
+      ]
+    },
+    {
+      "author_key": [
+        "OL25342A"
+      ],
+      "author_name": [
+        "Mary Shelley"
+      ],
+      "cover_edition_key": "OL6147070M",
+      "cover_height": 1295,
+      "cover_i": 7267770,
+      "cover_width": 749,
+      "ebook_access": "public",
+      "edition_count": 90,
+      "first_publish_year": 1818,
+      "has_fulltext": true,
+      "ia": [
+        "frankenstein00mary_6",
+        "frankensteinormo0000mary",
+        "isbn_9781475167542",
+        "isbn_9781484011775",
+        "frankensteinormo0000shel_t0c9",
+        "maryshelleyfrank00shel",
+        "frankensteinorig0000shel"
+      ],
+      "ia_collection": [
+        "inlibrary",
+        "internetarchivebooks",
+        "printdisabled"
+      ],
+      "key": "/works/OL25595002W",
+      "language": [
+        "fre",
+        "eng",
+        "rus"
+      ],
+      "lending_edition_s": "OL14448179M",
+      "lending_identifier_s": "frankenstein00mary_6",
+      "public_scan_b": true,
+      "title": "Mary Shelley's Frankenstein; or, the Modern Prometheus (1818 text)",
+      "id_project_gutenberg": [
+        "41445"
+      ]
+    },
+    {
+      "author_key": [
+        "OL33088A",
+        "OL36575A"
+      ],
+      "author_name": [
+        "Dean Koontz",
+        "Kevin J. Anderson"
+      ],
+      "cover_edition_key": "OL24943649M",
+      "cover_height": 4468,
+      "cover_i": 6956759,
+      "cover_width": 2755,
+      "ebook_access": "borrowable",
+      "edition_count": 21,
+      "first_publish_year": 2005,
+      "has_fulltext": true,
+      "ia": [
+        "synmarnotrawny0000koon",
+        "deankoontzsfrank0000koon_k0s4",
+        "prodigalson00koon",
+        "deankoontzsfrank00dean",
+        "prodigalsondeank00edwa"
+      ],
+      "ia_collection": [
+        "americana",
+        "delawarecountydistrictlibrary",
+        "friendsofthesanfranciscopubliclibrary",
+        "inlibrary",
+        "internetarchivebooks",
+        "printdisabled",
+        "spokanepubliclibrary-ol"
+      ],
+      "key": "/works/OL497167W",
+      "language": [
+        "pol",
+        "eng"
+      ],
+      "lending_edition_s": "OL32667096M",
+      "lending_identifier_s": "synmarnotrawny0000koon",
+      "public_scan_b": false,
+      "subtitle": "Prodigal Son",
+      "title": "Dean Koontz's Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL9587687A"
+      ],
+      "author_name": [
+        "Coco Mellors"
+      ],
+      "cover_edition_key": "OL38011301M",
+      "cover_height": 500,
+      "cover_i": 13308109,
+      "cover_width": 325,
+      "ebook_access": "no_ebook",
+      "edition_count": 8,
+      "first_publish_year": 2022,
+      "has_fulltext": false,
+      "key": "/works/OL25345096W",
+      "language": [
+        "eng",
+        "por"
+      ],
+      "public_scan_b": false,
+      "title": "Cleopatra and Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL33088A",
+        "OL26237A"
+      ],
+      "author_name": [
+        "Dean Koontz",
+        "Edward Gorman"
+      ],
+      "cover_edition_key": "OL20944742M",
+      "cover_height": 3355,
+      "cover_i": 6484615,
+      "cover_width": 1992,
+      "ebook_access": "borrowable",
+      "edition_count": 20,
+      "first_publish_year": 2005,
+      "has_fulltext": true,
+      "ia": [
+        "deankoontzsfrank0000koon_o6t3",
+        "deankoontzsfrank0000koon_i8c5",
+        "cityofnight00edwa",
+        "cityofnight0000koon",
+        "deankoontzsfrank02koon",
+        "cityofnightfrank00bant"
+      ],
+      "ia_collection": [
+        "americana",
+        "denverpubliclibrary-ol",
+        "friendsofthesanfranciscopubliclibrary",
+        "hamiltonpubliclibrary-ol",
+        "inlibrary",
+        "internetarchivebooks",
+        "openlibrary-d-ol",
+        "printdisabled",
+        "spokanepubliclibrary-ol",
+        "tulsacc-ol"
+      ],
+      "key": "/works/OL265317W",
+      "language": [
+        "eng"
+      ],
+      "lending_edition_s": "OL3424011M",
+      "lending_identifier_s": "deankoontzsfrank0000koon_o6t3",
+      "public_scan_b": false,
+      "subtitle": "Book Two: City of Night",
+      "title": "Dean Koontz's Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL25342A"
+      ],
+      "author_name": [
+        "Mary Shelley"
+      ],
+      "cover_edition_key": "OL62694929M",
+      "cover_height": 1500,
+      "cover_i": 15266215,
+      "cover_width": 1024,
+      "ebook_access": "no_ebook",
+      "edition_count": 85,
+      "first_publish_year": 2017,
+      "has_fulltext": false,
+      "key": "/works/OL26860869W",
+      "language": [
+        "por",
+        "spa",
+        "eng"
+      ],
+      "public_scan_b": false,
+      "subtitle": "ou O Prometeu Moderno",
+      "title": "Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL33088A"
+      ],
+      "author_name": [
+        "Dean Koontz"
+      ],
+      "cover_edition_key": "OL24204819M",
+      "cover_height": 916,
+      "cover_i": 12879748,
+      "cover_width": 504,
+      "ebook_access": "borrowable",
+      "edition_count": 12,
+      "first_publish_year": 2009,
+      "has_fulltext": true,
+      "ia": [
+        "isbn_9789751029706",
+        "deankoontzsfrank0000koon_u7g7",
+        "deankoontzsfrank0000koon_v1v4",
+        "deankoontzsfrank0000koon_m5m4",
+        "deadalive0000koon",
+        "deankoontzsfrank00koon"
+      ],
+      "ia_collection": [
+        "americana",
+        "delawarecountydistrictlibrary",
+        "inlibrary",
+        "internetarchivebooks",
+        "printdisabled"
+      ],
+      "key": "/works/OL15189442W",
+      "language": [
+        "eng"
+      ],
+      "lending_edition_s": "OL35433253M",
+      "lending_identifier_s": "isbn_9789751029706",
+      "public_scan_b": false,
+      "subtitle": "Book Three: Dead and Alive",
+      "title": "Dean Koontz's Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL25342A",
+        "OL26545A"
+      ],
+      "author_name": [
+        "Mary Shelley",
+        "Philip Pullman"
+      ],
+      "cover_edition_key": "OL10138712M",
+      "cover_height": 500,
+      "cover_i": 2331229,
+      "cover_width": 385,
+      "ebook_access": "no_ebook",
+      "edition_count": 3,
+      "first_publish_year": 1990,
+      "has_fulltext": false,
+      "key": "/works/OL450093W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein (Oxford Playscripts)"
+    },
+    {
+      "author_key": [
+        "OL35524A"
+      ],
+      "author_name": [
+        "Robert Lawrence Stine"
+      ],
+      "cover_edition_key": "OL27002682M",
+      "cover_height": 500,
+      "cover_i": 8595784,
+      "cover_width": 347,
+      "ebook_access": "printdisabled",
+      "edition_count": 3,
+      "first_publish_year": 2013,
+      "has_fulltext": true,
+      "ia": [
+        "frankensteinsdog0000stin"
+      ],
+      "ia_collection": [
+        "cnusd-ol",
+        "delawarecountydistrictlibrary-ol",
+        "denverpubliclibrary-ol",
+        "goffstownlibrary-ol",
+        "hamiltonpubliclibrary-ol",
+        "internetarchivebooks",
+        "openlibrary-d-ol",
+        "printdisabled",
+        "worthingtonlibraries-ol"
+      ],
+      "key": "/works/OL19791182W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "Goosebumps Most Wanted - Frankenstein's Dog"
+    },
+    {
+      "author_key": [
+        "OL33088A"
+      ],
+      "author_name": [
+        "Dean Koontz"
+      ],
+      "cover_edition_key": "OL37070880M",
+      "cover_height": 2424,
+      "cover_i": 12641348,
+      "cover_width": 1420,
+      "ebook_access": "printdisabled",
+      "edition_count": 6,
+      "first_publish_year": 2010,
+      "has_fulltext": true,
+      "ia": [
+        "frankensteinlost00koon",
+        "deankoontzsfrank0000koon_t5s2",
+        "lostsouls0000koon_y3k7",
+        "lostsouls0000koon"
+      ],
+      "ia_collection": [
+        "americana",
+        "delawarecountydistrictlibrary",
+        "internetarchivebooks",
+        "printdisabled"
+      ],
+      "key": "/works/OL15443537W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "subtitle": "Lost Souls",
+      "title": "Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL78952A"
+      ],
+      "author_name": [
+        "Brian W. Aldiss"
+      ],
+      "cover_edition_key": "OL5426074M",
+      "cover_height": 193,
+      "cover_i": 4510842,
+      "cover_width": 128,
+      "ebook_access": "borrowable",
+      "edition_count": 9,
+      "first_publish_year": 1973,
+      "has_fulltext": true,
+      "ia": [
+        "frankensteinunbo00aldi",
+        "frankensteinunbo00aldi_0"
+      ],
+      "ia_collection": [
+        "denverpubliclibrary-ol",
+        "inlibrary",
+        "internetarchivebooks",
+        "printdisabled",
+        "riceuniversity-ol",
+        "toronto",
+        "unb-ol",
+        "universityofarizona-ol",
+        "universityofcoloradoboulder-ol"
+      ],
+      "key": "/works/OL892505W",
+      "language": [
+        "eng"
+      ],
+      "lending_edition_s": "OL5426074M",
+      "lending_identifier_s": "frankensteinunbo00aldi",
+      "public_scan_b": false,
+      "title": "Frankenstein unbound"
+    },
+    {
+      "author_key": [
+        "OL25342A"
+      ],
+      "author_name": [
+        "Mary Shelley"
+      ],
+      "cover_edition_key": "OL9162898M",
+      "cover_i": 13667351,
+      "ebook_access": "borrowable",
+      "edition_count": 36,
+      "first_publish_year": 1963,
+      "has_fulltext": true,
+      "ia": [
+        "isbn_9788571643987"
+      ],
+      "ia_collection": [
+        "inlibrary",
+        "internetarchivebooks",
+        "printdisabled"
+      ],
+      "key": "/works/OL34872997W",
+      "language": [
+        "fre",
+        "spa",
+        "ita",
+        "ger",
+        "eng",
+        "por"
+      ],
+      "lending_edition_s": "OL9162898M",
+      "lending_identifier_s": "isbn_9788571643987",
+      "public_scan_b": false,
+      "title": "Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL25342A"
+      ],
+      "author_name": [
+        "Mary Shelley"
+      ],
+      "ebook_access": "no_ebook",
+      "edition_count": 62,
+      "first_publish_year": 2020,
+      "has_fulltext": false,
+      "key": "/works/OL26600526W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein Annotated"
+    },
+    {
+      "author_key": [
+        "OL33088A"
+      ],
+      "author_name": [
+        "Dean Koontz"
+      ],
+      "cover_edition_key": "OL26404601M",
+      "cover_height": 919,
+      "cover_i": 12881297,
+      "cover_width": 500,
+      "ebook_access": "printdisabled",
+      "edition_count": 8,
+      "first_publish_year": 2011,
+      "has_fulltext": true,
+      "ia": [
+        "deadtownnovel0000koon",
+        "deankoontzsfrank00",
+        "deankoontzsfrank0000koon"
+      ],
+      "ia_collection": [
+        "delawarecountydistrictlibrary-ol",
+        "denverpubliclibrary-ol",
+        "hamiltonpubliclibrary-ol",
+        "internetarchivebooks",
+        "openlibrary-d-ol",
+        "printdisabled",
+        "spokanepubliclibrary-ol",
+        "stmaryscountylibrary",
+        "tulsacc-ol",
+        "worthingtonlibraries-ol"
+      ],
+      "key": "/works/OL16755640W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "The Dead Town"
+    },
+    {
+      "author_key": [
+        "OL3065204A"
+      ],
+      "author_name": [
+        "Junji Itō"
+      ],
+      "cover_i": 9103351,
+      "ebook_access": "no_ebook",
+      "edition_count": 3,
+      "first_publish_year": 2013,
+      "has_fulltext": false,
+      "key": "/works/OL19765030W",
+      "language": [
+        "jpn",
+        "eng",
+        "por"
+      ],
+      "public_scan_b": false,
+      "subtitle": "Frankenstein",
+      "title": "Itou Junji Kyoufu Manga Collection 16"
+    },
+    {
+      "author_key": [
+        "OL7080743A",
+        "OL25342A"
+      ],
+      "author_name": [
+        "Jason Cobley",
+        "Mary Shelley"
+      ],
+      "cover_edition_key": "OL26091976M",
+      "cover_height": 294,
+      "cover_i": 9319226,
+      "cover_width": 200,
+      "ebook_access": "printdisabled",
+      "edition_count": 3,
+      "first_publish_year": 2008,
+      "has_fulltext": true,
+      "ia": [
+        "isbn_9781906332501",
+        "isbn_9781906332495"
+      ],
+      "ia_collection": [
+        "americana",
+        "delawarecountydistrictlibrary",
+        "delawarecountydistrictlibrary-ol",
+        "internetarchivebooks",
+        "library_of_atlantis",
+        "openlibrary-d-ol",
+        "printdisabled",
+        "stmaryscountylibrary"
+      ],
+      "key": "/works/OL17504079W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "subtitle": "the graphic novel",
+      "title": "Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL25342A"
+      ],
+      "author_name": [
+        "Mary Shelley"
+      ],
+      "cover_edition_key": "OL47085362M",
+      "cover_i": 13450222,
+      "ebook_access": "no_ebook",
+      "edition_count": 29,
+      "first_publish_year": 2007,
+      "has_fulltext": false,
+      "key": "/works/OL34412196W",
+      "language": [
+        "eng",
+        "spa"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL25342A"
+      ],
+      "author_name": [
+        "Mary Shelley"
+      ],
+      "ebook_access": "no_ebook",
+      "edition_count": 43,
+      "first_publish_year": 2007,
+      "has_fulltext": false,
+      "key": "/works/OL36141872W",
+      "language": [
+        "ger",
+        "por",
+        "fre",
+        "ita",
+        "eng",
+        "spa"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL6789194A"
+      ],
+      "author_name": [
+        "Kiersten White"
+      ],
+      "cover_edition_key": "OL27361486M",
+      "cover_height": 500,
+      "cover_i": 8824578,
+      "cover_width": 333,
+      "ebook_access": "no_ebook",
+      "edition_count": 4,
+      "first_publish_year": 2018,
+      "has_fulltext": false,
+      "key": "/works/OL19753038W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "The Dark Descent of Elizabeth Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL7953330A"
+      ],
+      "author_name": [
+        "Elia Barceló Esteve"
+      ],
+      "cover_edition_key": "OL28194149M",
+      "cover_i": 10130119,
+      "ebook_access": "no_ebook",
+      "edition_count": 1,
+      "first_publish_year": 2019,
+      "has_fulltext": false,
+      "key": "/works/OL20826169W",
+      "public_scan_b": false,
+      "title": "EL EFECTO FRANKENSTEIN"
+    },
+    {
+      "author_key": [
+        "OL6703934A"
+      ],
+      "author_name": [
+        "Aḥmad Saʻdāwī"
+      ],
+      "cover_edition_key": "OL26942080M",
+      "cover_height": 1500,
+      "cover_i": 15270490,
+      "cover_width": 939,
+      "ebook_access": "no_ebook",
+      "edition_count": 1,
+      "first_publish_year": 2018,
+      "has_fulltext": false,
+      "key": "/works/OL19728977W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein in Baghdad"
+    },
+    {
+      "author_key": [
+        "OL13677969A"
+      ],
+      "author_name": [
+        "Mary Shelley"
+      ],
+      "ebook_access": "public",
+      "edition_count": 8,
+      "first_publish_year": 1816,
+      "has_fulltext": true,
+      "ia": [
+        "frankenstein0000mary_m2b8",
+        "frankenstein0000mary",
+        "frankenstein0000shel_m4e6",
+        "bwb_O7-CAZ-063",
+        "bwb_O4-ATA-893",
+        "frankenstein0000mary_o5p4",
+        "bwb_O7-AGJ-097"
+      ],
+      "ia_collection": [
+        "internetarchivebooks",
+        "printdisabled"
+      ],
+      "key": "/works/OL41706747W",
+      "language": [
+        "eng",
+        "alb"
+      ],
+      "lending_edition_s": "OL58840668M",
+      "lending_identifier_s": "frankenstein0000mary_m2b8",
+      "public_scan_b": true,
+      "subtitle": "(Albanian Edition)",
+      "title": "Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL48516A"
+      ],
+      "author_name": [
+        "Chuck Dixon"
+      ],
+      "cover_edition_key": "OL23713605M",
+      "cover_i": 12899200,
+      "ebook_access": "borrowable",
+      "edition_count": 3,
+      "first_publish_year": 2008,
+      "has_fulltext": true,
+      "ia": [
+        "deankoontzsfrank0000dixo_j4c3"
+      ],
+      "ia_collection": [
+        "inlibrary",
+        "internetarchivebooks",
+        "printdisabled"
+      ],
+      "key": "/works/OL15301401W",
+      "language": [
+        "eng"
+      ],
+      "lending_edition_s": "OL23713605M",
+      "lending_identifier_s": "deankoontzsfrank0000dixo_j4c3",
+      "public_scan_b": false,
+      "subtitle": "prodigal son.",
+      "title": "Dean Koontz's Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL24396A"
+      ],
+      "author_name": [
+        "Kenneth Oppel"
+      ],
+      "cover_i": 8072708,
+      "ebook_access": "borrowable",
+      "edition_count": 11,
+      "first_publish_year": 2011,
+      "has_fulltext": true,
+      "ia": [
+        "unsombreprojet0000oppe",
+        "thisdarkendeavor00oppe",
+        "thisdarkendeavor0000oppe_j4b6",
+        "thisdarkendeavou0000oppe_r0r7",
+        "thisdarkendeavou0000oppe_v1g0",
+        "thisdarkendeavou0000oppe_o5x4",
+        "thisdarkendeavou0000oppe"
+      ],
+      "ia_collection": [
+        "hamiltonpubliclibrary-ol",
+        "inlibrary",
+        "internetarchivebooks",
+        "miltonpubliclibrary-ol",
+        "printdisabled"
+      ],
+      "key": "/works/OL15941999W",
+      "language": [
+        "fre",
+        "eng"
+      ],
+      "lending_edition_s": "OL28277881M",
+      "lending_identifier_s": "unsombreprojet0000oppe",
+      "public_scan_b": false,
+      "title": "This dark endeavor"
+    },
+    {
+      "author_key": [
+        "OL9949526A"
+      ],
+      "author_name": [
+        "Ahmed Saadawi"
+      ],
+      "cover_edition_key": "OL26669932M",
+      "cover_height": 160,
+      "cover_i": 8351858,
+      "cover_width": 104,
+      "ebook_access": "printdisabled",
+      "edition_count": 1,
+      "first_publish_year": 2018,
+      "has_fulltext": true,
+      "ia": [
+        "frankensteininba0000sada"
+      ],
+      "ia_collection": [
+        "internetarchivebooks",
+        "printdisabled"
+      ],
+      "key": "/works/OL18196861W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein in Baghdad"
+    },
+    {
+      "author_key": [
+        "OL4036422A",
+        "OL25342A"
+      ],
+      "author_name": [
+        "Deborah Tempest",
+        "Mary Shelley"
+      ],
+      "cover_edition_key": "OL22818550M",
+      "cover_height": 2767,
+      "cover_i": 12473997,
+      "cover_width": 1736,
+      "ebook_access": "borrowable",
+      "edition_count": 9,
+      "first_publish_year": 1972,
+      "has_fulltext": true,
+      "ia": [
+        "frankenstein0000temp"
+      ],
+      "ia_collection": [
+        "inlibrary",
+        "internetarchivebooks",
+        "printdisabled"
+      ],
+      "key": "/works/OL10055585W",
+      "language": [
+        "por",
+        "eng",
+        "fin"
+      ],
+      "lending_edition_s": "OL22818550M",
+      "lending_identifier_s": "frankenstein0000temp",
+      "public_scan_b": false,
+      "title": "Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL25342A"
+      ],
+      "author_name": [
+        "Mary Shelley"
+      ],
+      "cover_edition_key": "OL46492593M",
+      "cover_height": 500,
+      "cover_i": 13271949,
+      "cover_width": 313,
+      "ebook_access": "no_ebook",
+      "edition_count": 19,
+      "first_publish_year": 1718,
+      "has_fulltext": false,
+      "key": "/works/OL32513353W",
+      "language": [
+        "por",
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL19963A",
+        "OL1385424A"
+      ],
+      "author_name": [
+        "Debbie Dadey",
+        "Marcia Thornton Jones"
+      ],
+      "cover_edition_key": "OL3283196M",
+      "cover_height": 475,
+      "cover_i": 275515,
+      "cover_width": 329,
+      "ebook_access": "borrowable",
+      "edition_count": 5,
+      "first_publish_year": 2000,
+      "has_fulltext": true,
+      "ia": [
+        "brideoffrankenst0000marc",
+        "lafianceedefrank0000dade",
+        "brideoffrankenst00dade"
+      ],
+      "ia_collection": [
+        "cnusd-ol",
+        "delawarecountydistrictlibrary-ol",
+        "hamiltonpubliclibrary-ol",
+        "inlibrary",
+        "internetarchivebooks",
+        "printdisabled",
+        "stmaryscountylibrary"
+      ],
+      "key": "/works/OL14912799W",
+      "language": [
+        "eng",
+        "fre"
+      ],
+      "lending_edition_s": "OL44777688M",
+      "lending_identifier_s": "brideoffrankenst0000marc",
+      "public_scan_b": false,
+      "title": "The Bride of Frankenstein Doesn't Bake Cookies"
+    },
+    {
+      "author_key": [
+        "OL21220A"
+      ],
+      "author_name": [
+        "Peter Ackroyd"
+      ],
+      "cover_edition_key": "OL22853408M",
+      "cover_height": 500,
+      "cover_i": 6305901,
+      "cover_width": 338,
+      "ebook_access": "printdisabled",
+      "edition_count": 9,
+      "first_publish_year": 2008,
+      "has_fulltext": true,
+      "ia": [
+        "casebookofvictor0000ackr",
+        "casebookofvictor00ackr"
+      ],
+      "ia_collection": [
+        "americana",
+        "belmont-ol",
+        "binghamton-ol",
+        "delawarecountydistrictlibrary",
+        "denverpubliclibrary-ol",
+        "hamiltonpubliclibrary-ol",
+        "internetarchivebooks",
+        "johnshopkins-ol",
+        "library_of_atlantis",
+        "openlibrary-d-ol",
+        "printdisabled",
+        "randolph-macon-college-ol",
+        "rochester-ol",
+        "uni-ol",
+        "universityofarizona-ol"
+      ],
+      "key": "/works/OL14914924W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "subtitle": "A Novel",
+      "title": "The Casebook of Victor Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL1385424A",
+        "OL19963A"
+      ],
+      "author_name": [
+        "Marcia Thornton Jones",
+        "Debbie Dadey"
+      ],
+      "cover_edition_key": "OL9486372M",
+      "cover_height": 2687,
+      "cover_i": 11002079,
+      "cover_width": 1786,
+      "ebook_access": "borrowable",
+      "edition_count": 5,
+      "first_publish_year": 1993,
+      "has_fulltext": true,
+      "ia": [
+        "frankensteindoes0000debb",
+        "frankensteinnepl0000dade",
+        "frankensteindoes00dade",
+        "frankensteindoes00daderich"
+      ],
+      "ia_collection": [
+        "americana",
+        "bpljordan-ol",
+        "cnusd-ol",
+        "delawarecountydistrictlibrary",
+        "delawarecountydistrictlibrary-ol",
+        "denverpubliclibrary-ol",
+        "inlibrary",
+        "internetarchivebooks",
+        "library_of_atlantis",
+        "openlibrary-d-ol",
+        "printdisabled",
+        "spokanepubliclibrary-ol"
+      ],
+      "key": "/works/OL14906187W",
+      "language": [
+        "eng"
+      ],
+      "lending_edition_s": "OL8102280M",
+      "lending_identifier_s": "frankensteindoes0000debb",
+      "public_scan_b": false,
+      "title": "Frankenstein Doesn't Plant Petunias"
+    },
+    {
+      "author_key": [
+        "OL35302A"
+      ],
+      "author_name": [
+        "Larry Weinberg"
+      ],
+      "cover_edition_key": "OL4269598M",
+      "cover_height": 193,
+      "cover_i": 4616518,
+      "cover_width": 128,
+      "ebook_access": "printdisabled",
+      "edition_count": 9,
+      "first_publish_year": 1982,
+      "has_fulltext": true,
+      "ia": [
+        "frankenstein0000wein"
+      ],
+      "ia_collection": [
+        "cnusd-ol",
+        "internetarchivebooks",
+        "printdisabled"
+      ],
+      "key": "/works/OL71776W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL1651994A",
+        "OL1800107A",
+        "OL25342A"
+      ],
+      "author_name": [
+        "Alice Schick",
+        "Joel Schick",
+        "Mary Shelley"
+      ],
+      "cover_edition_key": "OL4092381M",
+      "cover_height": 3948,
+      "cover_i": 10272651,
+      "cover_width": 2770,
+      "ebook_access": "borrowable",
+      "edition_count": 4,
+      "first_publish_year": 1980,
+      "has_fulltext": true,
+      "ia": [
+        "maryshelleysfran0000schi"
+      ],
+      "ia_collection": [
+        "inlibrary",
+        "internetarchivebooks",
+        "printdisabled"
+      ],
+      "key": "/works/OL6320644W",
+      "language": [
+        "eng"
+      ],
+      "lending_edition_s": "OL4092381M",
+      "lending_identifier_s": "maryshelleysfran0000schi",
+      "public_scan_b": false,
+      "title": "Mary Shelley's Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL33434A"
+      ],
+      "author_name": [
+        "Christopher Bram"
+      ],
+      "cover_edition_key": "OL1089125M",
+      "cover_i": 3875774,
+      "ebook_access": "borrowable",
+      "edition_count": 4,
+      "first_publish_year": 1995,
+      "has_fulltext": true,
+      "ia": [
+        "fatheroffrankens0000chri",
+        "fatheroffrankens00bram"
+      ],
+      "ia_collection": [
+        "inlibrary",
+        "internetarchivebooks",
+        "printdisabled"
+      ],
+      "key": "/works/OL503317W",
+      "language": [
+        "eng"
+      ],
+      "lending_edition_s": "OL7590627M",
+      "lending_identifier_s": "fatheroffrankens0000chri",
+      "public_scan_b": false,
+      "title": "Father of Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL1395453A"
+      ],
+      "author_name": [
+        "Gris Grimly"
+      ],
+      "cover_edition_key": "OL25435447M",
+      "cover_height": 1458,
+      "cover_i": 7268160,
+      "cover_width": 948,
+      "ebook_access": "printdisabled",
+      "edition_count": 1,
+      "first_publish_year": 2013,
+      "has_fulltext": true,
+      "ia": [
+        "grisgrimlysfrank0000grim"
+      ],
+      "ia_collection": [
+        "dartmouthlibrary-ol",
+        "hamiltonpubliclibrary-ol",
+        "internetarchivebooks",
+        "printdisabled",
+        "universityofoklahoma-ol"
+      ],
+      "key": "/works/OL16810360W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "Gris Grimly's Frankenstein, or, The modern Prometheus"
+    },
+    {
+      "author_key": [
+        "OL452830A"
+      ],
+      "author_name": [
+        "Chris Baldick"
+      ],
+      "cover_edition_key": "OL2383765M",
+      "cover_height": 209,
+      "cover_i": 4604181,
+      "cover_width": 128,
+      "ebook_access": "no_ebook",
+      "edition_count": 3,
+      "first_publish_year": 1987,
+      "has_fulltext": false,
+      "key": "/works/OL2963658W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "In Frankenstein's shadow"
+    },
+    {
+      "author_key": [
+        "OL32261A"
+      ],
+      "author_name": [
+        "Fred Saberhagen"
+      ],
+      "cover_edition_key": "OL7661221M",
+      "cover_height": 3247,
+      "cover_i": 8326251,
+      "cover_width": 1882,
+      "ebook_access": "borrowable",
+      "edition_count": 2,
+      "first_publish_year": 1986,
+      "has_fulltext": true,
+      "ia": [
+        "frankensteinpape0000sabe_a7u2",
+        "frankensteinpape0000sabe"
+      ],
+      "ia_collection": [
+        "inlibrary",
+        "internetarchivebooks",
+        "printdisabled"
+      ],
+      "key": "/works/OL100091W",
+      "language": [
+        "eng"
+      ],
+      "lending_edition_s": "OL9554609M",
+      "lending_identifier_s": "frankensteinpape0000sabe_a7u2",
+      "public_scan_b": false,
+      "title": "The Frankenstein Papers"
+    },
+    {
+      "author_key": [
+        "OL25342A"
+      ],
+      "author_name": [
+        "Mary Shelley"
+      ],
+      "cover_edition_key": "OL47091976M",
+      "cover_i": 13461495,
+      "ebook_access": "no_ebook",
+      "edition_count": 20,
+      "first_publish_year": 2012,
+      "has_fulltext": false,
+      "key": "/works/OL34291266W",
+      "language": [
+        "eng",
+        "fre"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL13677969A"
+      ],
+      "author_name": [
+        "Mary Shelley"
+      ],
+      "cover_edition_key": "OL26215102M",
+      "cover_height": 400,
+      "cover_i": 7894156,
+      "cover_width": 245,
+      "ebook_access": "printdisabled",
+      "edition_count": 43,
+      "first_publish_year": 1960,
+      "has_fulltext": true,
+      "ia": [
+        "isbn_9789561317888",
+        "isbn_9788489691346",
+        "isbn_9786071411167",
+        "frankenstein0000mary_r0h0",
+        "frankenstein0000mary_i3o4",
+        "frankenstein0000mary_h4v3",
+        "bwb_Y0-AAK-769",
+        "bwb_C0-ACJ-105",
+        "isbn_9789706436122",
+        "bwb_P9-EDK-907"
+      ],
+      "ia_collection": [
+        "internetarchivebooks",
+        "printdisabled"
+      ],
+      "key": "/works/OL17610997W",
+      "language": [
+        "spa",
+        "wel",
+        "eng"
+      ],
+      "public_scan_b": false,
+      "subtitle": "a Kaplan SAT score=raising classic / by Mary Shelley.",
+      "title": "Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL501394A",
+        "OL25342A",
+        "OL1220786A",
+        "OL1207914A",
+        "OL29497A",
+        "OL2862012A",
+        "OL70343A",
+        "OL79126A",
+        "OL1181464A",
+        "OL2423557A",
+        "OL1756100A",
+        "OL6856513A",
+        "OL2120269A",
+        "OL6856514A",
+        "OL7838843A",
+        "OL2446075A",
+        "OL1658865A",
+        "OL161045A",
+        "OL2438760A",
+        "OL2677459A",
+        "OL29390A",
+        "OL406910A",
+        "OL22161A",
+        "OL561457A",
+        "OL1779101A",
+        "OL7838844A",
+        "OL24562A",
+        "OL4767073A",
+        "OL2623461A",
+        "OL1684660A",
+        "OL20187A",
+        "OL78952A",
+        "OL27278A"
+      ],
+      "author_name": [
+        "Peter Haining",
+        "Mary Shelley",
+        "Jane Webb",
+        "William Maginn",
+        "Herman Melville",
+        "Ronald Ross",
+        "Auguste comte de Villiers de L'Isle-Adam",
+        "Fred T. Jane",
+        "W. C. Morrow",
+        "J. E. Preston Muddock",
+        "E. E. Kellett",
+        "Harle Oren Cummins",
+        "Merrick, Leonard",
+        "Robert S. Carr",
+        "Theodore LeBerthon",
+        "Henry M. Milner",
+        "Francis Edwards Faragoh",
+        "John L. Balderston",
+        "William James Hurlbut",
+        "Robert Muller",
+        "Fritz Leiber",
+        "Jimmy Sangster",
+        "H.P. Lovecraft",
+        "Gustav Meyrink",
+        "Michael Hervey",
+        "Michael Hervey",
+        "Theodore Sturgeon",
+        "William Tenn",
+        "Arthur C. Clarke",
+        "Robert Bloch",
+        "Kurt Vonnegut",
+        "Brian W. Aldiss",
+        "Harry Harrison"
+      ],
+      "cover_edition_key": "OL17213406M",
+      "cover_i": 10166537,
+      "ebook_access": "borrowable",
+      "edition_count": 6,
+      "first_publish_year": 1994,
+      "has_fulltext": true,
+      "ia": [
+        "frankensteinomni0000unse"
+      ],
+      "ia_collection": [
+        "inlibrary",
+        "internetarchivebooks",
+        "printdisabled"
+      ],
+      "key": "/works/OL3151637W",
+      "language": [
+        "eng"
+      ],
+      "lending_edition_s": "OL17213406M",
+      "lending_identifier_s": "frankensteinomni0000unse",
+      "public_scan_b": false,
+      "title": "The Frankenstein Omnibus"
+    },
+    {
+      "author_key": [
+        "OL25342A"
+      ],
+      "author_name": [
+        "Mary Shelley"
+      ],
+      "ebook_access": "no_ebook",
+      "edition_count": 1,
+      "first_publish_year": 2022,
+      "has_fulltext": false,
+      "key": "/works/OL28730972W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein Mary Shelly"
+    },
+    {
+      "author_key": [
+        "OL1454805A"
+      ],
+      "author_name": [
+        "Ian Thorne"
+      ],
+      "cover_edition_key": "OL4904598M",
+      "cover_i": 6914563,
+      "ebook_access": "borrowable",
+      "edition_count": 2,
+      "first_publish_year": 1977,
+      "has_fulltext": true,
+      "ia": [
+        "frankenstein00thor"
+      ],
+      "ia_collection": [
+        "inlibrary",
+        "internetarchivebooks",
+        "printdisabled"
+      ],
+      "key": "/works/OL5896177W",
+      "language": [
+        "eng"
+      ],
+      "lending_edition_s": "OL4904598M",
+      "lending_identifier_s": "frankenstein00thor",
+      "public_scan_b": false,
+      "title": "Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL7609060A"
+      ],
+      "author_name": [
+        "Sally Thorne"
+      ],
+      "cover_edition_key": "OL35701824M",
+      "cover_i": 12394816,
+      "ebook_access": "no_ebook",
+      "edition_count": 7,
+      "first_publish_year": 2022,
+      "has_fulltext": false,
+      "key": "/works/OL26429188W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "Angelika Frankenstein Makes Her Match"
+    },
+    {
+      "author_key": [
+        "OL499287A"
+      ],
+      "author_name": [
+        "Hilary Bailey"
+      ],
+      "cover_edition_key": "OL9618412M",
+      "cover_height": 500,
+      "cover_i": 1737657,
+      "cover_width": 333,
+      "ebook_access": "borrowable",
+      "edition_count": 5,
+      "first_publish_year": 1995,
+      "has_fulltext": true,
+      "ia": [
+        "frankensteinsbri0000bail_c8r7",
+        "frankensteinsbri0000bail",
+        "frankensteinsbri00bail",
+        "frankensteinsbri00bail_644"
+      ],
+      "ia_collection": [
+        "inlibrary",
+        "internetarchivebooks",
+        "johnshopkins-ol",
+        "printdisabled",
+        "universityofarizona-ol"
+      ],
+      "key": "/works/OL3144394W",
+      "language": [
+        "eng"
+      ],
+      "lending_edition_s": "OL17352320M",
+      "lending_identifier_s": "frankensteinsbri0000bail_c8r7",
+      "public_scan_b": false,
+      "title": "Frankenstein's bride"
+    },
+    {
+      "author_key": [
+        "OL25342A"
+      ],
+      "author_name": [
+        "Mary Shelley"
+      ],
+      "ebook_access": "no_ebook",
+      "edition_count": 23,
+      "first_publish_year": 2020,
+      "has_fulltext": false,
+      "key": "/works/OL26643937W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein Illustrated"
+    },
+    {
+      "author_key": [
+        "OL1385424A",
+        "OL19963A"
+      ],
+      "author_name": [
+        "Marcia Thornton Jones",
+        "Debbie Dadey"
+      ],
+      "cover_edition_key": "OL7587641M",
+      "cover_height": 188,
+      "cover_i": 4636986,
+      "cover_width": 128,
+      "ebook_access": "borrowable",
+      "edition_count": 5,
+      "first_publish_year": 1989,
+      "has_fulltext": true,
+      "ia": [
+        "frankensteinnejo0000dade",
+        "frankensteindoes00debb"
+      ],
+      "ia_collection": [
+        "americana",
+        "bpljordan-ol",
+        "cnusd-ol",
+        "delawarecountydistrictlibrary",
+        "delawarecountydistrictlibrary-ol",
+        "inlibrary",
+        "internetarchivebooks",
+        "library_of_atlantis",
+        "printdisabled",
+        "stmaryscountylibrary"
+      ],
+      "key": "/works/OL9469881W",
+      "language": [
+        "fre",
+        "eng"
+      ],
+      "lending_edition_s": "OL35326384M",
+      "lending_identifier_s": "frankensteinnejo0000dade",
+      "public_scan_b": false,
+      "title": "Frankenstein Doesn't Slam Hockey Pucks"
+    },
+    {
+      "author_key": [
+        "OL5144826A"
+      ],
+      "author_name": [
+        "Emily Anthes"
+      ],
+      "cover_edition_key": "OL27141996M",
+      "cover_height": 3283,
+      "cover_i": 11634584,
+      "cover_width": 2135,
+      "ebook_access": "printdisabled",
+      "edition_count": 5,
+      "first_publish_year": 2013,
+      "has_fulltext": true,
+      "ia": [
+        "frankensteinscat0000anth_s0p1",
+        "frankensteinscat0000anth"
+      ],
+      "ia_collection": [
+        "barryuniversity-ol",
+        "dartmouthlibrary-ol",
+        "delawarecountydistrictlibrary-ol",
+        "drakeuniversity-ol",
+        "framingham-ol",
+        "georgetown-university-law-library-ol",
+        "hamiltonpubliclibrary-ol",
+        "internetarchivebooks",
+        "ithacacollege-ol",
+        "printdisabled",
+        "rochester-ol",
+        "the-claremont-colleges-ol",
+        "tulsacc-ol",
+        "uni-ol"
+      ],
+      "key": "/works/OL19961764W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein's cat"
+    },
+    {
+      "author_key": [
+        "OL31727A",
+        "OL25342A",
+        "OL25963A",
+        "OL8257797A",
+        "OL7991623A",
+        "OL3206344A",
+        "OL10316489A",
+        "OL9948859A",
+        "OL6575641A",
+        "OL540243A",
+        "OL9656800A",
+        "OL12537879A",
+        "OL12693789A",
+        "OL6561980A",
+        "OL10530997A",
+        "OL3906086A",
+        "OL233497A",
+        "OL11977244A",
+        "OL10144031A",
+        "OL7948793A",
+        "OL1429539A",
+        "OL638534A",
+        "OL9621314A",
+        "OL9621315A",
+        "OL10474355A",
+        "OL8165644A",
+        "OL11026692A",
+        "OL11796759A",
+        "OL12418083A",
+        "OL15293680A"
+      ],
+      "author_name": [
+        "Bram Stoker",
+        "Mary Shelley",
+        "Robert Louis Stevenson",
+        "Danide",
+        "Núria Pradas",
+        "Carmen Gil",
+        "Bram Stoker",
+        "Juan Antonio Molina Foix",
+        "Mario Montalbán",
+        "Leonard Wolf",
+        "ClassyBookRead",
+        "BRAM STOCKER",
+        "BRAM STOKER",
+        "Anna Gasol Trullols",
+        "Destinyalready Creative Writing Ink",
+        "Bram Stroker",
+        "Fay Weldon",
+        "Bram Stoker.",
+        "Bess Georges",
+        "Alba Pagán",
+        "David Stuart Davies",
+        "David Rogers",
+        "A. R. S. BEL",
+        "Ferdinand Du Chevalier",
+        "Abraham Stoker",
+        "Sarah Prescott",
+        "Alex Rouse",
+        "Bram Stoke",
+        "A. Nessi",
+        "Bram Stoker "
+      ],
+      "cover_edition_key": "OL21589306M",
+      "cover_height": 4397,
+      "cover_i": 8028797,
+      "cover_width": 2664,
+      "ebook_access": "borrowable",
+      "edition_count": 598,
+      "first_publish_year": 1897,
+      "has_fulltext": true,
+      "ia": [
+        "bwb_KU-314-467",
+        "essentialdracula0000stok",
+        "completedracula0000moor",
+        "bwb_T5-CUR-234",
+        "isbn_9781612933153",
+        "dkclassics00bram",
+        "bramstokersdracu00stok",
+        "liang.2963.dracula0000bram_w3j3",
+        "isbn_9781800601765"
+      ],
+      "ia_collection": [
+        "JaiGyan",
+        "ServantsOfKnowledge-Print",
+        "americana",
+        "delawarecountydistrictlibrary",
+        "inlibrary",
+        "internetarchivebooks",
+        "printdisabled"
+      ],
+      "key": "/works/OL85875W",
+      "language": [
+        "fre",
+        "gle",
+        "por",
+        "ger",
+        "ita",
+        "rum",
+        "spa",
+        "eng"
+      ],
+      "lending_edition_s": "OL58635020M",
+      "lending_identifier_s": "bwb_KU-314-467",
+      "public_scan_b": false,
+      "subtitle": "Dracula, The lair of the white worm, Dracula's guest",
+      "title": "Bram Stoker's Dracula omnibus"
+    },
+    {
+      "author_key": [
+        "OL36423A"
+      ],
+      "author_name": [
+        "Colin McNaughton"
+      ],
+      "cover_edition_key": "OL1411235M",
+      "cover_height": 475,
+      "cover_i": 799350,
+      "cover_width": 386,
+      "ebook_access": "borrowable",
+      "edition_count": 10,
+      "first_publish_year": 1993,
+      "has_fulltext": true,
+      "ia": [
+        "makingfriendswit0000mcna_n3b1",
+        "makingfriendswit0000mcna",
+        "makingfriendswit0000mcna_z9k2",
+        "makingfriendswit0000mcna_a2p1"
+      ],
+      "ia_collection": [
+        "inlibrary",
+        "internetarchivebooks",
+        "openlibrary-d-ol",
+        "printdisabled"
+      ],
+      "key": "/works/OL520950W",
+      "language": [
+        "eng"
+      ],
+      "lending_edition_s": "OL22032441M",
+      "lending_identifier_s": "makingfriendswit0000mcna_n3b1",
+      "public_scan_b": false,
+      "subtitle": "a book of monstrous poems and pictures",
+      "title": "Making friends with Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL1394706A"
+      ],
+      "author_name": [
+        "Malvina G. Vogel"
+      ],
+      "cover_edition_key": "OL24207645M",
+      "cover_height": 3167,
+      "cover_i": 6503257,
+      "cover_width": 2039,
+      "ebook_access": "borrowable",
+      "edition_count": 6,
+      "first_publish_year": 1993,
+      "has_fulltext": true,
+      "ia": [
+        "greatillustrated0000mary",
+        "frankensteinvoge",
+        "frankenstein00voge",
+        "frankensteingrea00mary"
+      ],
+      "ia_collection": [
+        "americana",
+        "inlibrary",
+        "internetarchivebooks",
+        "printdisabled"
+      ],
+      "key": "/works/OL15140165W",
+      "language": [
+        "eng"
+      ],
+      "lending_edition_s": "OL58858179M",
+      "lending_identifier_s": "greatillustrated0000mary",
+      "public_scan_b": false,
+      "title": "Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL8515883A",
+        "OL25342A"
+      ],
+      "author_name": [
+        "Mars Starship PUBLISHING",
+        "Mary Shelley"
+      ],
+      "cover_edition_key": "OL43182345M",
+      "cover_height": 1643,
+      "cover_i": 15408559,
+      "cover_width": 1080,
+      "ebook_access": "printdisabled",
+      "edition_count": 14,
+      "first_publish_year": 2008,
+      "has_fulltext": true,
+      "ia": [
+        "frankensteinoule0000shel_u5t5"
+      ],
+      "ia_collection": [
+        "internetarchivebooks",
+        "printdisabled"
+      ],
+      "key": "/works/OL30844066W",
+      "language": [
+        "eng",
+        "fre"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL24396A"
+      ],
+      "author_name": [
+        "Kenneth Oppel"
+      ],
+      "cover_edition_key": "OL25150106M",
+      "cover_height": 3699,
+      "cover_i": 8220832,
+      "cover_width": 2275,
+      "ebook_access": "printdisabled",
+      "edition_count": 13,
+      "first_publish_year": 2012,
+      "has_fulltext": true,
+      "ia": [
+        "suchwickedintent0000oppe_e6e2",
+        "suchwickedintent0000oppe_h4b1",
+        "suchwickedintent0000oppe"
+      ],
+      "ia_collection": [
+        "cnusd-ol",
+        "delawarecountydistrictlibrary-ol",
+        "denverpubliclibrary-ol",
+        "gwulibraries-ol",
+        "hamiltonpubliclibrary-ol",
+        "internetarchivebooks",
+        "miltonpubliclibrary-ol",
+        "openlibrary-d-ol",
+        "printdisabled",
+        "uni-ol",
+        "worthingtonlibraries-ol"
+      ],
+      "key": "/works/OL16415283W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "Such wicked intent"
+    },
+    {
+      "author_key": [
+        "OL8175548A",
+        "OL7897338A",
+        "OL25342A"
+      ],
+      "author_name": [
+        "Nick Pierce",
+        "Isobel Lundie",
+        "Mary Shelley"
+      ],
+      "ebook_access": "printdisabled",
+      "edition_count": 16,
+      "first_publish_year": 1973,
+      "has_fulltext": true,
+      "ia": [
+        "isbn_2900321399532",
+        "frankenstein0000mary_w3v7"
+      ],
+      "ia_collection": [
+        "internetarchivebooks",
+        "printdisabled"
+      ],
+      "key": "/works/OL38122906W",
+      "language": [
+        "eng",
+        "fin",
+        "por"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL25342A"
+      ],
+      "author_name": [
+        "Mary Shelley"
+      ],
+      "ebook_access": "no_ebook",
+      "edition_count": 12,
+      "first_publish_year": 2017,
+      "has_fulltext": false,
+      "key": "/works/OL29565268W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL25342A"
+      ],
+      "author_name": [
+        "Mary Shelley"
+      ],
+      "ebook_access": "no_ebook",
+      "edition_count": 35,
+      "first_publish_year": 2020,
+      "has_fulltext": false,
+      "key": "/works/OL35779577W",
+      "language": [
+        "fre",
+        "ger",
+        "spa",
+        "eng",
+        "ita"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL1385424A",
+        "OL19963A"
+      ],
+      "author_name": [
+        "Marcia Thornton Jones",
+        "Debbie Dadey"
+      ],
+      "cover_edition_key": "OL7513848M",
+      "cover_height": 475,
+      "cover_i": 278439,
+      "cover_width": 327,
+      "ebook_access": "borrowable",
+      "edition_count": 4,
+      "first_publish_year": 2003,
+      "has_fulltext": true,
+      "ia": [
+        "frankensteindoes0000dade",
+        "baileyschoolkids0000dade"
+      ],
+      "ia_collection": [
+        "cnusd-ol",
+        "inlibrary",
+        "internetarchivebooks",
+        "printdisabled"
+      ],
+      "key": "/works/OL14906188W",
+      "language": [
+        "eng"
+      ],
+      "lending_edition_s": "OL7513848M",
+      "lending_identifier_s": "frankensteindoes0000dade",
+      "public_scan_b": false,
+      "title": "Frankenstein Doesn't Start Food Fights (Balley School Kids)"
+    },
+    {
+      "author_key": [
+        "OL25342A",
+        "OL872145A"
+      ],
+      "author_name": [
+        "Mary Shelley",
+        "Manuel Serrat Crespo"
+      ],
+      "cover_edition_key": "OL47237161M",
+      "cover_i": 13678546,
+      "ebook_access": "no_ebook",
+      "edition_count": 2,
+      "first_publish_year": 2018,
+      "has_fulltext": false,
+      "key": "/works/OL34881089W",
+      "public_scan_b": false,
+      "title": "Frankenstein o el moderno prometeo"
+    },
+    {
+      "author_key": [
+        "OL13677969A"
+      ],
+      "author_name": [
+        "Mary Shelley"
+      ],
+      "ebook_access": "no_ebook",
+      "edition_count": 6,
+      "first_publish_year": 2017,
+      "has_fulltext": false,
+      "key": "/works/OL38079157W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL68997A"
+      ],
+      "author_name": [
+        "James Gelsey"
+      ],
+      "cover_edition_key": "OL24953092M",
+      "cover_height": 3801,
+      "cover_i": 6996467,
+      "cover_width": 2611,
+      "ebook_access": "borrowable",
+      "edition_count": 1,
+      "first_publish_year": 2000,
+      "has_fulltext": true,
+      "ia": [
+        "scoobydoofranken00gels"
+      ],
+      "ia_collection": [
+        "cnusd-ol",
+        "denverpubliclibrary-ol",
+        "goffstownlibrary-ol",
+        "inlibrary",
+        "internetarchivebooks",
+        "printdisabled",
+        "stmaryscountylibrary"
+      ],
+      "key": "/works/OL16053120W",
+      "language": [
+        "eng"
+      ],
+      "lending_edition_s": "OL24953092M",
+      "lending_identifier_s": "scoobydoofranken00gels",
+      "public_scan_b": false,
+      "title": "Scooby-doo! and the Frankenstein monster"
+    },
+    {
+      "author_key": [
+        "OL25342A",
+        "OL1395453A"
+      ],
+      "author_name": [
+        "Mary Shelley",
+        "Gris Grimly"
+      ],
+      "ebook_access": "no_ebook",
+      "edition_count": 2,
+      "first_publish_year": 2013,
+      "has_fulltext": false,
+      "key": "/works/OL21088614W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "Gris Grimly's Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL25342A"
+      ],
+      "author_name": [
+        "Mary Shelley"
+      ],
+      "cover_edition_key": "OL47496265M",
+      "cover_i": 14106970,
+      "ebook_access": "no_ebook",
+      "edition_count": 20,
+      "first_publish_year": 1934,
+      "has_fulltext": false,
+      "key": "/works/OL35117517W",
+      "language": [
+        "fre",
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL453387A",
+        "OL2864649A",
+        "OL25342A"
+      ],
+      "author_name": [
+        "Gary Reed",
+        "Frazier Irving",
+        "Mary Shelley"
+      ],
+      "cover_edition_key": "OL3469494M",
+      "cover_i": 110285,
+      "ebook_access": "borrowable",
+      "edition_count": 3,
+      "first_publish_year": 2005,
+      "has_fulltext": true,
+      "ia": [
+        "maryshelleysfran0000reed"
+      ],
+      "ia_collection": [
+        "inlibrary",
+        "internetarchivebooks",
+        "printdisabled"
+      ],
+      "key": "/works/OL2966370W",
+      "language": [
+        "eng"
+      ],
+      "lending_edition_s": "OL3469494M",
+      "lending_identifier_s": "maryshelleysfran0000reed",
+      "public_scan_b": false,
+      "subtitle": "The Graphic Novel",
+      "title": "Mary Shelley's Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL25342A"
+      ],
+      "author_name": [
+        "Mary Shelley"
+      ],
+      "ebook_access": "no_ebook",
+      "edition_count": 8,
+      "first_publish_year": 2021,
+      "has_fulltext": false,
+      "key": "/works/OL32550087W",
+      "language": [
+        "eng",
+        "spa"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL1389531A"
+      ],
+      "author_name": [
+        "Deanna McFadden"
+      ],
+      "cover_edition_key": "OL3400982M",
+      "cover_height": 500,
+      "cover_i": 752208,
+      "cover_width": 366,
+      "ebook_access": "printdisabled",
+      "edition_count": 1,
+      "first_publish_year": 2006,
+      "has_fulltext": true,
+      "ia": [
+        "frankenstein00mcfa"
+      ],
+      "ia_collection": [
+        "cnusd-ol",
+        "denverpubliclibrary-ol",
+        "internetarchivebooks",
+        "printdisabled",
+        "worthingtonlibraries-ol"
+      ],
+      "key": "/works/OL5712880W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL25342A",
+        "OL6599560A",
+        "OL3946423A"
+      ],
+      "author_name": [
+        "Mary Shelley",
+        "Elizabeth Genco",
+        "Jason Ho"
+      ],
+      "cover_edition_key": "OL12556334M",
+      "cover_height": 500,
+      "cover_i": 2980223,
+      "cover_width": 391,
+      "ebook_access": "borrowable",
+      "edition_count": 4,
+      "first_publish_year": 2007,
+      "has_fulltext": true,
+      "ia": [
+        "frankenstein0000genc_g8n4",
+        "frankenstein0000genc"
+      ],
+      "ia_collection": [
+        "inlibrary",
+        "internetarchivebooks",
+        "printdisabled"
+      ],
+      "key": "/works/OL450002W",
+      "language": [
+        "eng"
+      ],
+      "lending_edition_s": "OL27686375M",
+      "lending_identifier_s": "frankenstein0000genc_g8n4",
+      "public_scan_b": false,
+      "title": "Frankenstein (Graphic Horror) (Graphic Horror)"
+    },
+    {
+      "author_key": [
+        "OL25342A"
+      ],
+      "author_name": [
+        "Mary Shelley"
+      ],
+      "ebook_access": "no_ebook",
+      "edition_count": 16,
+      "first_publish_year": 2021,
+      "has_fulltext": false,
+      "key": "/works/OL27874305W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein Illustrated"
+    },
+    {
+      "author_key": [
+        "OL3065204A"
+      ],
+      "author_name": [
+        "Junji Itō"
+      ],
+      "ebook_access": "no_ebook",
+      "edition_count": 1,
+      "first_publish_year": 2022,
+      "has_fulltext": false,
+      "key": "/works/OL28215253W",
+      "public_scan_b": false,
+      "title": "Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL25342A"
+      ],
+      "author_name": [
+        "Mary Shelley"
+      ],
+      "ebook_access": "no_ebook",
+      "edition_count": 8,
+      "first_publish_year": 2015,
+      "has_fulltext": false,
+      "key": "/works/OL40725314W",
+      "language": [
+        "eng",
+        "spa"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL13677969A"
+      ],
+      "author_name": [
+        "Mary Shelley"
+      ],
+      "ebook_access": "no_ebook",
+      "edition_count": 12,
+      "first_publish_year": 2015,
+      "has_fulltext": false,
+      "key": "/works/OL40173383W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL1050717A"
+      ],
+      "author_name": [
+        "Roszak, Theodore"
+      ],
+      "cover_edition_key": "OL1117802M",
+      "cover_height": 3765,
+      "cover_i": 10074039,
+      "cover_width": 2694,
+      "ebook_access": "borrowable",
+      "edition_count": 2,
+      "first_publish_year": 1995,
+      "has_fulltext": true,
+      "ia": [
+        "memoirsofelizabe00roszrich"
+      ],
+      "ia_collection": [
+        "americana",
+        "americanuniversity-ol",
+        "binghamton-ol",
+        "dartmouthlibrary-ol",
+        "inlibrary",
+        "internetarchivebooks",
+        "johnshopkins-ol",
+        "printdisabled",
+        "riceuniversity-ol",
+        "the-claremont-colleges-ol",
+        "unb-ol",
+        "universityofarizona-ol",
+        "universityofcoloradoboulder-ol",
+        "universityofoklahoma-ol",
+        "wilsoncollege-ol"
+      ],
+      "key": "/works/OL4906231W",
+      "language": [
+        "eng"
+      ],
+      "lending_edition_s": "OL1117802M",
+      "lending_identifier_s": "memoirsofelizabe00roszrich",
+      "public_scan_b": false,
+      "title": "The memoirs of Elizabeth Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL237088A"
+      ],
+      "author_name": [
+        "Susan Heyboer O'Keefe"
+      ],
+      "cover_edition_key": "OL24451990M",
+      "cover_i": 9458894,
+      "ebook_access": "printdisabled",
+      "edition_count": 1,
+      "first_publish_year": 2010,
+      "has_fulltext": true,
+      "ia": [
+        "frankensteinsmon00okee"
+      ],
+      "ia_collection": [
+        "americana",
+        "delawarecountydistrictlibrary",
+        "internetarchivebooks",
+        "printdisabled"
+      ],
+      "key": "/works/OL15488023W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein's monster"
+    },
+    {
+      "author_key": [
+        "OL13677969A",
+        "OL14501698A"
+      ],
+      "author_name": [
+        "Mary Shelley",
+        "Red Skull Publishing"
+      ],
+      "ebook_access": "no_ebook",
+      "edition_count": 13,
+      "first_publish_year": 2014,
+      "has_fulltext": false,
+      "key": "/works/OL41537835W",
+      "language": [
+        "ger",
+        "spa",
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL19989A"
+      ],
+      "author_name": [
+        "Jan Wahl"
+      ],
+      "cover_edition_key": "OL20947201M",
+      "cover_i": 13421423,
+      "ebook_access": "borrowable",
+      "edition_count": 8,
+      "first_publish_year": 1978,
+      "has_fulltext": true,
+      "ia": [
+        "draculascat0000wahl",
+        "draculascatandfr0000wahl"
+      ],
+      "ia_collection": [
+        "inlibrary",
+        "internetarchivebooks",
+        "printdisabled"
+      ],
+      "key": "/works/OL81678W",
+      "language": [
+        "eng"
+      ],
+      "lending_edition_s": "OL4556850M",
+      "lending_identifier_s": "draculascat0000wahl",
+      "public_scan_b": false,
+      "title": "Dracula's cat ; and Frankenstein's dog"
+    },
+    {
+      "author_key": [
+        "OL1389833A"
+      ],
+      "author_name": [
+        "Adam Rex"
+      ],
+      "cover_edition_key": "OL17095456M",
+      "cover_i": 14548522,
+      "ebook_access": "borrowable",
+      "edition_count": 5,
+      "first_publish_year": 2008,
+      "has_fulltext": true,
+      "ia": [
+        "frankensteintake00rexa_0"
+      ],
+      "ia_collection": [
+        "americana",
+        "bostonpubliclibrary",
+        "bplhoughton",
+        "inlibrary",
+        "printdisabled"
+      ],
+      "key": "/works/OL5714120W",
+      "language": [
+        "eng",
+        "spa"
+      ],
+      "lending_edition_s": "OL17095456M",
+      "lending_identifier_s": "frankensteintake00rexa_0",
+      "public_scan_b": false,
+      "title": "Frankenstein takes the cake"
+    },
+    {
+      "author_key": [
+        "OL81117A"
+      ],
+      "author_name": [
+        "Liz Lochhead"
+      ],
+      "cover_edition_key": "OL3770182M",
+      "cover_i": 723865,
+      "ebook_access": "borrowable",
+      "edition_count": 6,
+      "first_publish_year": 1984,
+      "has_fulltext": true,
+      "ia": [
+        "dreamingfrankens0000loch"
+      ],
+      "ia_collection": [
+        "gwulibraries-ol",
+        "inlibrary",
+        "internetarchivebooks",
+        "printdisabled",
+        "universityofarizona-ol"
+      ],
+      "key": "/works/OL918389W",
+      "language": [
+        "eng"
+      ],
+      "lending_edition_s": "OL11368952M",
+      "lending_identifier_s": "dreamingfrankens0000loch",
+      "public_scan_b": false,
+      "title": "Dreaming Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL28357A"
+      ],
+      "author_name": [
+        "Carl R. Green"
+      ],
+      "cover_edition_key": "OL2855057M",
+      "cover_height": 4600,
+      "cover_i": 6912071,
+      "cover_width": 3108,
+      "ebook_access": "borrowable",
+      "edition_count": 1,
+      "first_publish_year": 1985,
+      "has_fulltext": true,
+      "ia": [
+        "brideoffrankenst00gree"
+      ],
+      "ia_collection": [
+        "inlibrary",
+        "internetarchivebooks",
+        "printdisabled",
+        "rochester-ol"
+      ],
+      "key": "/works/OL15846592W",
+      "language": [
+        "eng"
+      ],
+      "lending_edition_s": "OL2855057M",
+      "lending_identifier_s": "brideoffrankenst00gree",
+      "public_scan_b": false,
+      "title": "Bride of Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL340785A"
+      ],
+      "author_name": [
+        "Almudena Grandes"
+      ],
+      "cover_edition_key": "OL27986458M",
+      "cover_i": 9374361,
+      "ebook_access": "no_ebook",
+      "edition_count": 1,
+      "first_publish_year": 2020,
+      "has_fulltext": false,
+      "key": "/works/OL20698292W",
+      "language": [
+        "spa"
+      ],
+      "public_scan_b": false,
+      "title": "La madre de Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL13677969A"
+      ],
+      "author_name": [
+        "Mary Shelley"
+      ],
+      "ebook_access": "no_ebook",
+      "edition_count": 12,
+      "first_publish_year": 2015,
+      "has_fulltext": false,
+      "key": "/works/OL41735452W",
+      "language": [
+        "eng",
+        "spa"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL13677969A"
+      ],
+      "author_name": [
+        "Mary Shelley"
+      ],
+      "ebook_access": "no_ebook",
+      "edition_count": 15,
+      "first_publish_year": 1818,
+      "has_fulltext": false,
+      "key": "/works/OL40444063W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL1517029A"
+      ],
+      "author_name": [
+        "Jeff Coghill"
+      ],
+      "cover_edition_key": "OL6784679M",
+      "cover_height": 475,
+      "cover_i": 523001,
+      "cover_width": 304,
+      "ebook_access": "borrowable",
+      "edition_count": 2,
+      "first_publish_year": 2000,
+      "has_fulltext": true,
+      "ia": [
+        "cliffsnotesshell00cogh"
+      ],
+      "ia_collection": [
+        "inlibrary",
+        "internetarchivebooks",
+        "printdisabled",
+        "spokanepubliclibrary-ol",
+        "stmaryscountylibrary"
+      ],
+      "key": "/works/OL6034461W",
+      "language": [
+        "eng"
+      ],
+      "lending_edition_s": "OL23247846M",
+      "lending_identifier_s": "cliffsnotesshell00cogh",
+      "public_scan_b": false,
+      "title": "CliffsNotes Shelley's Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL596770A"
+      ],
+      "author_name": [
+        "Leanne Banks"
+      ],
+      "cover_edition_key": "OL9854319M",
+      "cover_i": 6613845,
+      "ebook_access": "printdisabled",
+      "edition_count": 1,
+      "first_publish_year": 1995,
+      "has_fulltext": true,
+      "ia": [
+        "datewithdrfranke00bank"
+      ],
+      "ia_collection": [
+        "americana",
+        "internetarchivebooks",
+        "printdisabled"
+      ],
+      "key": "/works/OL3548668W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "Date With Dr. Frankenstein  (Congratulations!)"
+    },
+    {
+      "author_key": [
+        "OL1011045A"
+      ],
+      "author_name": [
+        "Martin Tropp"
+      ],
+      "cover_edition_key": "OL5214148M",
+      "cover_height": 4469,
+      "cover_i": 7146552,
+      "cover_width": 2891,
+      "ebook_access": "borrowable",
+      "edition_count": 3,
+      "first_publish_year": 1973,
+      "has_fulltext": true,
+      "ia": [
+        "maryshelleysmons00trop"
+      ],
+      "ia_collection": [
+        "inlibrary",
+        "internetarchivebooks",
+        "printdisabled"
+      ],
+      "key": "/works/OL4803257W",
+      "language": [
+        "eng"
+      ],
+      "lending_edition_s": "OL5214148M",
+      "lending_identifier_s": "maryshelleysmons00trop",
+      "public_scan_b": false,
+      "title": "Mary Shelley's Monster"
+    },
+    {
+      "author_key": [
+        "OL19098A"
+      ],
+      "author_name": [
+        "Stephen Krensky"
+      ],
+      "cover_edition_key": "OL3408561M",
+      "cover_height": 500,
+      "cover_i": 2655205,
+      "cover_width": 397,
+      "ebook_access": "borrowable",
+      "edition_count": 3,
+      "first_publish_year": 2006,
+      "has_fulltext": true,
+      "ia": [
+        "frankenstein0000kren",
+        "frankenstein0000unse"
+      ],
+      "ia_collection": [
+        "inlibrary",
+        "internetarchivebooks",
+        "printdisabled"
+      ],
+      "key": "/works/OL448343W",
+      "language": [
+        "eng"
+      ],
+      "lending_edition_s": "OL28455543M",
+      "lending_identifier_s": "frankenstein0000kren",
+      "public_scan_b": false,
+      "title": "Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL13677969A"
+      ],
+      "author_name": [
+        "Mary Shelley"
+      ],
+      "ebook_access": "no_ebook",
+      "edition_count": 6,
+      "first_publish_year": 2014,
+      "has_fulltext": false,
+      "key": "/works/OL40779959W",
+      "language": [
+        "spa",
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL2703408A",
+        "OL8445249A"
+      ],
+      "author_name": [
+        "Elisabetta Dami",
+        "Mercè Ubach Dorca"
+      ],
+      "cover_edition_key": "OL25637955M",
+      "cover_i": 7310874,
+      "ebook_access": "no_ebook",
+      "edition_count": 6,
+      "first_publish_year": 2013,
+      "has_fulltext": false,
+      "key": "/works/OL17061715W",
+      "language": [
+        "spa"
+      ],
+      "public_scan_b": false,
+      "title": "El misterio de Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL60060A"
+      ],
+      "author_name": [
+        "Bob Curran"
+      ],
+      "cover_edition_key": "OL30663042M",
+      "cover_i": 11687106,
+      "ebook_access": "borrowable",
+      "edition_count": 3,
+      "first_publish_year": 2013,
+      "has_fulltext": true,
+      "ia": [
+        "frankensteinothe0000curr"
+      ],
+      "ia_collection": [
+        "inlibrary",
+        "internetarchivebooks",
+        "printdisabled"
+      ],
+      "key": "/works/OL22643479W",
+      "language": [
+        "eng"
+      ],
+      "lending_edition_s": "OL30663042M",
+      "lending_identifier_s": "frankensteinothe0000curr",
+      "public_scan_b": false,
+      "title": "Frankenstein & other man-made monsters"
+    },
+    {
+      "author_key": [
+        "OL13677969A"
+      ],
+      "author_name": [
+        "Mary Shelley"
+      ],
+      "ebook_access": "no_ebook",
+      "edition_count": 10,
+      "first_publish_year": 2016,
+      "has_fulltext": false,
+      "key": "/works/OL40893279W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein; or, the Modern Prometheus"
+    },
+    {
+      "author_key": [
+        "OL29809A"
+      ],
+      "author_name": [
+        "Harold Bloom"
+      ],
+      "cover_i": 5385131,
+      "ebook_access": "borrowable",
+      "edition_count": 2,
+      "first_publish_year": 2007,
+      "has_fulltext": true,
+      "ia": [
+        "maryshelleysfran0000unse"
+      ],
+      "ia_collection": [
+        "inlibrary",
+        "internetarchivebooks",
+        "printdisabled",
+        "rochester-ol"
+      ],
+      "key": "/works/OL14942131W",
+      "language": [
+        "eng"
+      ],
+      "lending_edition_s": "OL17854182M",
+      "lending_identifier_s": "maryshelleysfran0000unse",
+      "public_scan_b": false,
+      "title": "Bloom's Guides - Mary Shelley's Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL1454805A",
+        "OL2907425A",
+        "OL409427A"
+      ],
+      "author_name": [
+        "Ian Thorne",
+        "Howard Schroeder",
+        "Curt Siodmak"
+      ],
+      "cover_edition_key": "OL4264036M",
+      "cover_height": 3141,
+      "cover_i": 7119732,
+      "cover_width": 2699,
+      "ebook_access": "borrowable",
+      "edition_count": 2,
+      "first_publish_year": 1981,
+      "has_fulltext": true,
+      "ia": [
+        "frankensteinmeet00thor"
+      ],
+      "ia_collection": [
+        "bpljordan-ol",
+        "cnusd-ol",
+        "inlibrary",
+        "internetarchivebooks",
+        "printdisabled"
+      ],
+      "key": "/works/OL5896152W",
+      "language": [
+        "eng"
+      ],
+      "lending_edition_s": "OL4264036M",
+      "lending_identifier_s": "frankensteinmeet00thor",
+      "public_scan_b": false,
+      "title": "Frankenstein meets Wolfman"
+    },
+    {
+      "author_key": [
+        "OL25342A"
+      ],
+      "author_name": [
+        "Mary Shelley"
+      ],
+      "ebook_access": "no_ebook",
+      "edition_count": 19,
+      "first_publish_year": 2020,
+      "has_fulltext": false,
+      "key": "/works/OL32530859W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein by Mary Shelley"
+    },
+    {
+      "author_key": [
+        "OL25342A"
+      ],
+      "author_name": [
+        "Mary Shelley"
+      ],
+      "ebook_access": "no_ebook",
+      "edition_count": 13,
+      "first_publish_year": 2020,
+      "has_fulltext": false,
+      "key": "/works/OL28101044W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein Illustrated"
+    },
+    {
+      "author_key": [
+        "OL33088A",
+        "OL48516A",
+        "OL7548522A",
+        "OL3096033A"
+      ],
+      "author_name": [
+        "Dean Koontz",
+        "Chuck Dixon",
+        "Rik Hoskin",
+        "Andres Ponce"
+      ],
+      "cover_edition_key": "OL28840297M",
+      "cover_i": 13003702,
+      "ebook_access": "no_ebook",
+      "edition_count": 2,
+      "first_publish_year": 2016,
+      "has_fulltext": false,
+      "key": "/works/OL21299016W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "subtitle": "Storm Surge",
+      "title": "Dean Koontz's Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL10972970A",
+        "OL25342A"
+      ],
+      "author_name": [
+        "Germain D'Hangest",
+        "Mary Shelley"
+      ],
+      "cover_edition_key": "OL41146131M",
+      "cover_i": 13904622,
+      "ebook_access": "no_ebook",
+      "edition_count": 16,
+      "first_publish_year": 2018,
+      "has_fulltext": false,
+      "key": "/works/OL29684683W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein, or the Modern Prometheus"
+    },
+    {
+      "author_key": [
+        "OL22987A"
+      ],
+      "author_name": [
+        "Michael Burgan"
+      ],
+      "cover_edition_key": "OL734557M",
+      "cover_height": 475,
+      "cover_i": 44572,
+      "cover_width": 325,
+      "ebook_access": "printdisabled",
+      "edition_count": 3,
+      "first_publish_year": 1996,
+      "has_fulltext": true,
+      "ia": [
+        "frankenstein00burg"
+      ],
+      "ia_collection": [
+        "americana",
+        "bpljordan-ol",
+        "internetarchivebooks",
+        "printdisabled"
+      ],
+      "key": "/works/OL14573W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL13677969A",
+        "OL12475950A"
+      ],
+      "author_name": [
+        "Mary Shelley",
+        "Heinz Widtmann"
+      ],
+      "ebook_access": "no_ebook",
+      "edition_count": 10,
+      "first_publish_year": 2015,
+      "has_fulltext": false,
+      "key": "/works/OL41048840W",
+      "language": [
+        "ger",
+        "spa",
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL25342A",
+        "OL4000604A"
+      ],
+      "author_name": [
+        "Mary Shelley",
+        "Maud Jackson"
+      ],
+      "cover_i": 7584990,
+      "ebook_access": "no_ebook",
+      "edition_count": 1,
+      "first_publish_year": 2008,
+      "has_fulltext": false,
+      "key": "/works/OL17441350W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL3485377A",
+        "OL1394292A",
+        "OL392310A"
+      ],
+      "author_name": [
+        "Gilbert Pearlman",
+        "Gene Wilder",
+        "Mel Brooks"
+      ],
+      "cover_edition_key": "OL9426425M",
+      "cover_height": 1033,
+      "cover_i": 7909371,
+      "cover_width": 605,
+      "ebook_access": "printdisabled",
+      "edition_count": 1,
+      "first_publish_year": 1974,
+      "has_fulltext": true,
+      "ia": [
+        "youngfrankenstei00gilb"
+      ],
+      "ia_collection": [
+        "internetarchivebooks",
+        "printdisabled"
+      ],
+      "key": "/works/OL17635832W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "Young Frankenstein"
+    },
+    {
+      "author_key": [
+        "OL3371799A",
+        "OL8080379A",
+        "OL1480873A"
+      ],
+      "author_name": [
+        "Timothy Knapman",
+        "Andrea Castellani",
+        "Nikki Gamble"
+      ],
+      "cover_edition_key": "OL28577246M",
+      "cover_i": 12663757,
+      "ebook_access": "printdisabled",
+      "edition_count": 2,
+      "first_publish_year": 2015,
+      "has_fulltext": true,
+      "ia": [
+        "frankensteinssof0000knap"
+      ],
+      "ia_collection": [
+        "internetarchivebooks",
+        "printdisabled"
+      ],
+      "key": "/works/OL21111612W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein's Sofa, Level 10"
+    },
+    {
+      "author_key": [
+        "OL1386497A"
+      ],
+      "author_name": [
+        "Larry Mike Garmon"
+      ],
+      "cover_edition_key": "OL3284921M",
+      "cover_height": 475,
+      "cover_i": 1228918,
+      "cover_width": 289,
+      "ebook_access": "borrowable",
+      "edition_count": 1,
+      "first_publish_year": 2002,
+      "has_fulltext": true,
+      "ia": [
+        "vowofvengeancebr0000garm"
+      ],
+      "ia_collection": [
+        "inlibrary",
+        "internetarchivebooks",
+        "printdisabled"
+      ],
+      "key": "/works/OL5698202W",
+      "language": [
+        "eng"
+      ],
+      "lending_edition_s": "OL3284921M",
+      "lending_identifier_s": "vowofvengeancebr0000garm",
+      "public_scan_b": false,
+      "title": "Vow of vengeance"
+    },
+    {
+      "author_key": [
+        "OL25342A"
+      ],
+      "author_name": [
+        "Mary Shelley"
+      ],
+      "ebook_access": "no_ebook",
+      "edition_count": 11,
+      "first_publish_year": 2020,
+      "has_fulltext": false,
+      "key": "/works/OL28124723W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "Frankenstein Illustrated"
+    },
+    {
+      "author_key": [
+        "OL2710787A"
+      ],
+      "author_name": [
+        "Shaun Hutson"
+      ],
+      "cover_height": 400,
+      "cover_i": 7771421,
+      "cover_width": 259,
+      "ebook_access": "borrowable",
+      "edition_count": 2,
+      "first_publish_year": 2013,
+      "has_fulltext": true,
+      "ia": [
+        "revengeoffranken0000huts_u3k2",
+        "revengeoffranken0000huts"
+      ],
+      "ia_collection": [
+        "inlibrary",
+        "internetarchivebooks",
+        "printdisabled"
+      ],
+      "key": "/works/OL17534893W",
+      "language": [
+        "eng"
+      ],
+      "lending_edition_s": "OL37752454M",
+      "lending_identifier_s": "revengeoffranken0000huts_u3k2",
+      "public_scan_b": false,
+      "title": "The Revenge of Frankenstein"
+    }
+  ]
+}

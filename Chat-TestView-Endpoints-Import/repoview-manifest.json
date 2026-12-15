@@ -1166,6 +1166,766 @@
       ],
       "tags": [],
       "updated_at": "2026-12-11 18:10:03"
+    },
+    {
+      "annotation": "Get a Pokemon's details and abilities.",
+      "created_at": "2026-12-15 17:40:36",
+      "eid": "E0120-AAA",
+      "endpoint_str": "https://pokeapi.co/api/v2/pokemon/ditto",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 161,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "games"
+      ],
+      "updated_at": "2026-12-15 17:40:36"
+    },
+    {
+      "annotation": "Get a Star Wars character record.",
+      "created_at": "2026-12-15 17:40:36",
+      "eid": "E0121-AAA",
+      "endpoint_str": "https://swapi.dev/api/people/1/",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 512,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "movies"
+      ],
+      "updated_at": "2026-12-15 17:40:36"
+    },
+    {
+      "annotation": "Get details for a Dungeons & Dragons monster.",
+      "created_at": "2026-12-15 17:40:38",
+      "eid": "E0122-AAA",
+      "endpoint_str": "https://www.dnd5eapi.co/api/2014/monsters/aboleth",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 1073,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "games"
+      ],
+      "updated_at": "2026-12-15 17:40:38"
+    },
+    {
+      "endpoint_str": "https://api.jikan.moe/v4/anime/1",
+      "eid": "E0123-AAA",
+      "annotation": "Get information about an anime title.",
+      "created_at": "2026-12-15 17:45:55",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": null,
+          "status_code": null
+        }
+      ],
+      "tags": [
+        "anime"
+      ],
+      "updated_at": "2026-12-15 17:45:55"
+    },
+    {
+      "annotation": "Search anime by title.",
+      "created_at": "2026-12-15 17:40:59",
+      "eid": "E0124-AAA",
+      "endpoint_str": "https://kitsu.io/api/edge/anime?filter%5Btext%5D=Cowboy%20Bebop",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 449,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "anime"
+      ],
+      "updated_at": "2026-12-15 17:40:59"
+    },
+    {
+      "annotation": "Search book records by title.",
+      "created_at": "2026-12-15 17:41:04",
+      "eid": "E0125-AAA",
+      "endpoint_str": "https://openlibrary.org/search.json?q=frankenstein",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 4074,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "books"
+      ],
+      "updated_at": "2026-12-15 17:41:04"
+    },
+    {
+      "annotation": "Look up a book using its ISBN.",
+      "created_at": "2026-12-15 17:41:05",
+      "eid": "E0126-AAA",
+      "endpoint_str": "https://www.googleapis.com/books/v1/volumes?q=isbn:9780747532699",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 1134,
+          "status_code": 429
+        }
+      ],
+      "tags": [
+        "books"
+      ],
+      "updated_at": "2026-12-15 17:41:05"
+    },
+    {
+      "annotation": "Get recently active Stack Overflow questions.",
+      "created_at": "2026-12-15 17:41:06",
+      "eid": "E0127-AAA",
+      "endpoint_str": "https://api.stackexchange.com/2.3/questions?site=stackoverflow&pagesize=5&order=desc&sort=activity",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 993,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "developer-tools"
+      ],
+      "updated_at": "2026-12-15 17:41:06"
+    },
+    {
+      "annotation": "Search for a recipe by name.",
+      "created_at": "2026-12-15 17:41:07",
+      "eid": "E0128-AAA",
+      "endpoint_str": "https://www.themealdb.com/api/json/v1/1/search.php?s=Arrabiata",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 484,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "food"
+      ],
+      "updated_at": "2026-12-15 17:41:07"
+    },
+    {
+      "annotation": "Find teams in a league.",
+      "created_at": "2026-12-15 17:41:07",
+      "eid": "E0129-AAA",
+      "endpoint_str": "https://www.thesportsdb.com/api/v1/json/123/search_all_teams.php?l=English%20Premier%20League",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 285,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "sports"
+      ],
+      "updated_at": "2026-12-15 17:41:07"
+    },
+    {
+      "annotation": "Get the latest SpaceX launch record.",
+      "created_at": "2026-12-15 17:41:28",
+      "eid": "E0130-AAA",
+      "endpoint_str": "https://api.spacexdata.com/v4/launches/latest",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 20421,
+          "status_code": 522
+        }
+      ],
+      "tags": [
+        "space"
+      ],
+      "updated_at": "2026-12-15 17:41:28"
+    },
+    {
+      "annotation": "Get recent spaceflight news articles.",
+      "created_at": "2026-12-15 17:41:29",
+      "eid": "E0131-AAA",
+      "endpoint_str": "https://api.spaceflightnewsapi.net/v4/articles/?limit=5",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 946,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "space"
+      ],
+      "updated_at": "2026-12-15 17:41:29"
+    },
+    {
+      "annotation": "Search NASA's public image collection.",
+      "created_at": "2026-12-15 17:41:31",
+      "eid": "E0132-AAA",
+      "endpoint_str": "https://images-api.nasa.gov/search?q=mars&media_type=image",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 1810,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "space"
+      ],
+      "updated_at": "2026-12-15 17:41:31"
+    },
+    {
+      "annotation": "Get a single Art Institute of Chicago artwork.",
+      "created_at": "2026-12-15 17:41:32",
+      "eid": "E0133-AAA",
+      "endpoint_str": "https://api.artic.edu/api/v1/artworks/129884",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 639,
+          "status_code": 403
+        }
+      ],
+      "tags": [
+        "art"
+      ],
+      "updated_at": "2026-12-15 17:41:32"
+    },
+    {
+      "annotation": "Get a short Wikipedia page summary.",
+      "created_at": "2026-12-15 17:41:32",
+      "eid": "E0134-AAA",
+      "endpoint_str": "https://en.wikipedia.org/api/rest_v1/page/summary/Alan_Turing",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 369,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "reference"
+      ],
+      "updated_at": "2026-12-15 17:41:32"
+    },
+    {
+      "annotation": "Get California's 2020 census population data.",
+      "created_at": "2026-12-15 17:41:34",
+      "eid": "E0135-AAA",
+      "endpoint_str": "https://api.census.gov/data/2020/dec/pl?get=NAME,P1_001N&for=state:06",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 1425,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "statistics"
+      ],
+      "updated_at": "2026-12-15 17:41:34"
+    },
+    {
+      "annotation": "Get population data for the United States.",
+      "created_at": "2026-12-15 17:41:34",
+      "eid": "E0136-AAA",
+      "endpoint_str": "https://datausa.io/api/data?drilldowns=Nation&measures=Population",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 130,
+          "status_code": 404
+        }
+      ],
+      "tags": [
+        "statistics"
+      ],
+      "updated_at": "2026-12-15 17:41:34"
+    },
+    {
+      "annotation": "Get basic information about Nepal.",
+      "created_at": "2026-12-15 17:41:35",
+      "eid": "E0137-AAA",
+      "endpoint_str": "https://restcountries.com/v3.1/name/nepal?fields=name,capital,population,region",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 278,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "geography"
+      ],
+      "updated_at": "2026-12-15 17:41:35"
+    },
+    {
+      "annotation": "Look up location details by US ZIP code.",
+      "created_at": "2026-12-15 17:41:35",
+      "eid": "E0138-AAA",
+      "endpoint_str": "https://api.zippopotam.us/us/33162",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 165,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "geography"
+      ],
+      "updated_at": "2026-12-15 17:41:35"
+    },
+    {
+      "annotation": "Get sunrise and sunset times for coordinates.",
+      "created_at": "2026-12-15 17:41:36",
+      "eid": "E0139-AAA",
+      "endpoint_str": "https://api.sunrise-sunset.org/json?lat=36.72&lng=-4.42&date=today",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 366,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "time"
+      ],
+      "updated_at": "2026-12-15 17:41:36"
+    },
+    {
+      "annotation": "Get a list of cat breeds.",
+      "created_at": "2026-12-15 17:41:37",
+      "eid": "E0140-AAA",
+      "endpoint_str": "https://api.thecatapi.com/v1/breeds",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 600,
+          "status_code": 403
+        }
+      ],
+      "tags": [
+        "animals"
+      ],
+      "updated_at": "2026-12-15 17:41:37"
+    },
+    {
+      "annotation": "Get a list of dog breeds.",
+      "created_at": "2026-12-15 17:41:37",
+      "eid": "E0141-AAA",
+      "endpoint_str": "https://dog.ceo/api/breeds/list/all",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 391,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "animals"
+      ],
+      "updated_at": "2026-12-15 17:41:37"
+    },
+    {
+      "annotation": "Get a random joke.",
+      "created_at": "2026-12-15 17:41:38",
+      "eid": "E0142-AAA",
+      "endpoint_str": "https://api.chucknorris.io/jokes/random",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 1027,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "entertainment"
+      ],
+      "updated_at": "2026-12-15 17:41:38"
+    },
+    {
+      "annotation": "Get a setup and punchline response.",
+      "created_at": "2026-12-15 17:41:39",
+      "eid": "E0143-AAA",
+      "endpoint_str": "https://official-joke-api.appspot.com/random_joke",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 554,
+          "status_code": 503
+        }
+      ],
+      "tags": [
+        "entertainment"
+      ],
+      "updated_at": "2026-12-15 17:41:39"
+    },
+    {
+      "annotation": "Get a random fox image URL.",
+      "created_at": "2026-12-15 17:41:41",
+      "eid": "E0144-AAA",
+      "endpoint_str": "https://randomfox.ca/floof/",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 1276,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "animals"
+      ],
+      "updated_at": "2026-12-15 17:41:41"
+    },
+    {
+      "annotation": "Get a random fact.",
+      "created_at": "2026-12-15 17:41:41",
+      "eid": "E0145-AAA",
+      "endpoint_str": "https://uselessfacts.jsph.pl/api/v2/facts/random?language=en",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 637,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "entertainment"
+      ],
+      "updated_at": "2026-12-15 17:41:41"
+    },
+    {
+      "annotation": "Get an age estimate for a name.",
+      "created_at": "2026-12-15 17:41:43",
+      "eid": "E0146-AAA",
+      "endpoint_str": "https://api.agify.io/?name=michael",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 1639,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "demo-data"
+      ],
+      "updated_at": "2026-12-15 17:41:43"
+    },
+    {
+      "annotation": "Get a gender estimate for a name.",
+      "created_at": "2026-12-15 17:41:44",
+      "eid": "E0147-AAA",
+      "endpoint_str": "https://api.genderize.io/?name=luc",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 904,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "demo-data"
+      ],
+      "updated_at": "2026-12-15 17:41:44"
+    },
+    {
+      "annotation": "Get country estimates for a name.",
+      "created_at": "2026-12-15 17:41:46",
+      "eid": "E0148-AAA",
+      "endpoint_str": "https://api.nationalize.io/?name=nathan",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 1578,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "demo-data"
+      ],
+      "updated_at": "2026-12-15 17:41:46"
+    },
+    {
+      "annotation": "Get exchange rates with USD as the base currency.",
+      "created_at": "2026-12-15 17:41:47",
+      "eid": "E0149-AAA",
+      "endpoint_str": "https://open.er-api.com/v6/latest/USD",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 612,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "finance"
+      ],
+      "updated_at": "2026-12-15 17:41:47"
+    },
+    {
+      "annotation": "Get Bitcoin market information.",
+      "created_at": "2026-12-15 17:41:47",
+      "eid": "E0150-AAA",
+      "endpoint_str": "https://api.coinpaprika.com/v1/tickers/btc-bitcoin",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 280,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "finance"
+      ],
+      "updated_at": "2026-12-15 17:41:47"
+    },
+    {
+      "annotation": "Get library details from cdnjs.",
+      "created_at": "2026-12-15 17:41:48",
+      "eid": "E0151-AAA",
+      "endpoint_str": "https://api.cdnjs.com/libraries/jquery?fields=version,description",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 145,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "developer-tools"
+      ],
+      "updated_at": "2026-12-15 17:41:48"
+    },
+    {
+      "endpoint_str": "https://search.maven.org/solrsearch/select?q=g:org.apache.commons&rows=5&wt=json",
+      "eid": "E0152-AAA",
+      "annotation": "Search Maven Central packages.",
+      "created_at": "2026-12-15 17:45:55",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": null,
+          "status_code": null
+        }
+      ],
+      "tags": [
+        "developer-tools"
+      ],
+      "updated_at": "2026-12-15 17:45:55"
+    },
+    {
+      "annotation": "Get Rust crate metadata.",
+      "created_at": "2026-12-15 17:42:15",
+      "eid": "E0153-AAA",
+      "endpoint_str": "https://crates.io/api/v1/crates/serde",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 1917,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "developer-tools"
+      ],
+      "updated_at": "2026-12-15 17:42:15"
+    },
+    {
+      "annotation": "Get Ruby gem metadata.",
+      "created_at": "2026-12-15 17:42:16",
+      "eid": "E0154-AAA",
+      "endpoint_str": "https://rubygems.org/api/v1/gems/rails.json",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 103,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "developer-tools"
+      ],
+      "updated_at": "2026-12-15 17:42:16"
+    },
+    {
+      "annotation": "Get available NuGet package versions.",
+      "created_at": "2026-12-15 17:42:16",
+      "eid": "E0155-AAA",
+      "endpoint_str": "https://api.nuget.org/v3-flatcontainer/newtonsoft.json/index.json",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 103,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "developer-tools"
+      ],
+      "updated_at": "2026-12-15 17:42:16"
+    },
+    {
+      "annotation": "Get recent public Docker image tags.",
+      "created_at": "2026-12-15 17:42:17",
+      "eid": "E0156-AAA",
+      "endpoint_str": "https://hub.docker.com/v2/repositories/library/nginx/tags?page_size=5",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 394,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "developer-tools"
+      ],
+      "updated_at": "2026-12-15 17:42:17"
+    },
+    {
+      "annotation": "Search for music artists.",
+      "created_at": "2026-12-15 17:42:17",
+      "eid": "E0157-AAA",
+      "endpoint_str": "https://api.deezer.com/search/artist?q=radiohead",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 262,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "music"
+      ],
+      "updated_at": "2026-12-15 17:42:17"
+    },
+    {
+      "endpoint_str": "https://api.open-notify.org/iss-now.json",
+      "eid": "E0158-AAA",
+      "annotation": "Get the International Space Station current position.",
+      "created_at": "2026-12-15 17:45:55",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": null,
+          "status_code": null
+        }
+      ],
+      "tags": [
+        "space"
+      ],
+      "updated_at": "2026-12-15 17:45:55"
+    },
+    {
+      "annotation": "Get details about Earth from a solar-system data API.",
+      "created_at": "2026-12-15 17:42:29",
+      "eid": "E0159-AAA",
+      "endpoint_str": "https://api.le-systeme-solaire.net/rest/bodies/earth",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 711,
+          "status_code": 401
+        }
+      ],
+      "tags": [
+        "space"
+      ],
+      "updated_at": "2026-12-15 17:42:29"
     }
   ],
   "format": "edms-repoview",

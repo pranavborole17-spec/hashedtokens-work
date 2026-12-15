@@ -1,0 +1,7 @@
+{
+  "statusCode": 403,
+  "timestamp": "2026-12-15T12:11:36.821Z",
+  "path": "/v1/breeds",
+  "message": "Authentication required. Please provide a valid API key.",
+  "error": "Forbidden"
+}

@@ -1,0 +1,35 @@
+{
+  "request_headers": {
+    "accept": "application/json",
+    "user-agent": "edms-testview-qp-capture/1.0"
+  },
+  "response_headers": {
+    "date": "Tue, 15 Dec 2026 12:10:36 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "close",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "X-PokeAPI-Hash,X-PokeAPI-Deploy-Date",
+    "cache-control": "public, max-age=86400, s-maxage=86400",
+    "age": "12892",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=09Bi%2FaRg%2FiEMvxKj5zivVwZ7nQhFlRR7nh1046Zt3jsvQNzskf9504R9KV8aTDWFRG%2BIMFbcbe1IzH%2BX45S7OEF8qywyadjrH1ssrcf%2FRpiGDY0SE7gWAJwC7E1i\"}]}",
+    "etag": "W/\"9d45-HS72CMABE9Uvm/4vSUGbMoqE910\"",
+    "function-execution-id": "hn0tzzfdv1rg",
+    "server": "cloudflare",
+    "strict-transport-security": "max-age=31556926",
+    "x-cloud-trace-context": "f2a3358839120f0af77e8aa27cdbb1cc",
+    "x-country-code": "US",
+    "x-pokeapi-deploy-date": "1797135913",
+    "x-pokeapi-hash": "8ad646541e6b13fd4a51734ea7444bfd4da224be",
+    "x-powered-by": "Express",
+    "x-served-by": "cache-chi-klot8100122-CHI",
+    "x-cache": "HIT",
+    "x-cache-hits": "1",
+    "x-timer": "S1797323743.114787,VS0,VE2",
+    "vary": "Accept-Encoding,cookie,authorization, x-fh-requested-host, accept-encoding",
+    "alt-svc": "h3=\":443\"; ma=86400",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "HIT",
+    "cf-ray": "a6a558979d8eff7a-BOM"
+  }
+}

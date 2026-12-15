@@ -1,0 +1,28 @@
+{
+  "request_headers": {
+    "accept": "application/json",
+    "user-agent": "edms-testview-qp-capture/1.0"
+  },
+  "response_headers": {
+    "content-length": "1462",
+    "content-type": "application/json",
+    "content-md5": "8kxhZj/MCAhoEZ1Yegn47Q==",
+    "last-modified": "Mon, 21 Sep 2026 10:18:57 GMT",
+    "etag": "0x8DF17C9BF21E79D",
+    "x-ms-request-id": "60e1df5e-b01e-0017-7db2-4914fc000000",
+    "x-ms-version": "2009-09-19",
+    "x-ms-lease-status": "unlocked",
+    "x-ms-blob-type": "BlockBlob",
+    "access-control-expose-headers": "x-ms-request-id,Server,x-ms-version,Content-Type,Cache-Control,ETag,Last-Modified,Content-MD5,x-ms-lease-status,x-ms-blob-type,Content-Length,Date,Transfer-Encoding",
+    "access-control-allow-origin": "*",
+    "expires": "Tue, 15 Dec 2026 12:12:16 GMT",
+    "cache-control": "max-age=0, no-cache",
+    "pragma": "no-cache",
+    "date": "Tue, 15 Dec 2026 12:12:16 GMT",
+    "connection": "close",
+    "x-content-type-options": "nosniff",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "x-cdn-rewrite": "Lowercase blobs in v3-flatcontainer",
+    "akamai-grn": "0.2e3b5b68.1797336736.72c8ac0"
+  }
+}

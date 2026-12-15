@@ -1,0 +1,22 @@
+{
+  "request_headers": {
+    "accept": "application/json",
+    "user-agent": "edms-testview-qp-capture/1.0"
+  },
+  "response_headers": {
+    "date": "Tue, 15 Dec 2026 12:11:36 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "close",
+    "server": "cloudflare",
+    "vary": "Accept-Encoding",
+    "access-control-allow-origin": "*",
+    "link": "<https://api.sunrise-sunset.org/v2>; rel=\"successor-version\"",
+    "x-content-type-options": "nosniff",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=r5Ov2pM%2FXR4NuJGDNsEGpqDdRljhlxQsw%2FMcIGcYLs0D1f4fLRpPW%2F%2B%2F%2F86HHUkhgTCeqr5MzZTt3xbU3XRlS%2Fe8u9H9NAIpe2dFBOe1iA8SU2mUpkDUDMzrlOWwguKpXxvZGETipzsB\"}]}",
+    "cf-ray": "a6a55a0d6e1a1394-BOM",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  }
+}

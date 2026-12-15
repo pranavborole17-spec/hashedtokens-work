@@ -1,0 +1,27 @@
+{
+  "request_headers": {
+    "accept": "application/json",
+    "user-agent": "edms-testview-qp-capture/1.0"
+  },
+  "response_headers": {
+    "date": "Tue, 15 Dec 2026 12:11:06 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "close",
+    "cf-ray": "a6a559514c6d32a3-BOM",
+    "cf-cache-status": "DYNAMIC",
+    "access-control-allow-origin": "*",
+    "cache-control": "private",
+    "x-request-guid": "96504518-019b-42c1-af84-62df926da536",
+    "server": "cloudflare",
+    "x-worker-origin-response-time": "868000000",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "vary": "accept-encoding",
+    "access-control-allow-credentials": "false",
+    "access-control-allow-methods": "GET, POST",
+    "content-security-policy": "upgrade-insecure-requests; frame-ancestors 'self' https://stackexchange.com",
+    "x-clacks-overhead": "GNU Terry Pratchett",
+    "x-content-type-options": "nosniff",
+    "x-providence-cookie": "3482adf8-a53b-4507-a8f7-8db8e14ba08f"
+  }
+}

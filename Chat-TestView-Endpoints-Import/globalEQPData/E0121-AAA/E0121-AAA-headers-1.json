@@ -1,0 +1,22 @@
+{
+  "request_headers": {
+    "accept": "application/json",
+    "user-agent": "edms-testview-qp-capture/1.0"
+  },
+  "response_headers": {
+    "content-type": "application/json",
+    "content-length": "647",
+    "connection": "close",
+    "date": "Tue, 15 Dec 2026 02:59:06 GMT",
+    "x-amzn-trace-id": "Root=1-6b20acfa-191d2d1e5b3755ad65631d80;Parent=19e20c5d1d23fa23;Sampled=0;Lineage=1:a92a9227:0",
+    "x-amzn-requestid": "d9b97c68-e973-4aba-a094-a48aeb977da6",
+    "x-cache": "Hit from cloudfront",
+    "via": "1.1 0b0f38f2d36e8d8d64e111855bc5576e.cloudfront.net (CloudFront)",
+    "x-amz-cf-pop": "MRS52-P5",
+    "x-amz-cf-id": "1AQv1kfe5xahRJzj_3v0-NcZTun8OXuTUXOoaPCoXtfLYOj4aNdaOw==",
+    "age": "33090",
+    "x-frame-options": "SAMEORIGIN",
+    "strict-transport-security": "max-age=15768000",
+    "vary": "Origin"
+  }
+}

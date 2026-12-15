@@ -1,0 +1,161 @@
+{
+  "count": 37242,
+  "next": "https://api.spaceflightnewsapi.net/v4/articles/?limit=5&offset=5",
+  "previous": null,
+  "results": [
+    {
+      "id": 41441,
+      "title": "Inaugural Flight of Callisto Reusable Rocket Demonstrator Slips to 2028",
+      "authors": [
+        {
+          "name": "European Spaceflight",
+          "socials": null
+        }
+      ],
+      "url": "https://europeanspaceflight.com/inaugural-flight-of-callisto-reusable-rocket-demonstrator-slips-to-2028/",
+      "image_url": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Inaugural-Flight-of-Callisto-Reusable-Rocket-Demonstrator-Slips-to-2028.webp",
+      "news_site": "European Spaceflight",
+      "summary": "The Japan Aerospace Exploration Agency (JAXA) has revealed that it is working with its French and German counterparts to push back the inaugural flight test of the Callisto reusable rocket demonstrator to the second quarter of 2028. In a 26 November presentation to Japan’s Space Development and Utilisation Subcommittee, JAXA revealed that additional development work […]\r\nThe post Inaugural Flight of Callisto Reusable Rocket Demonstrator Slips to 2028 appeared first on European Spaceflight.",
+      "published_at": "2026-12-15T06:00:49Z",
+      "updated_at": "2026-12-15T07:01:52.788214Z",
+      "featured": false,
+      "launches": [
+        {
+          "launch_id": "241e01b2-c9ff-4185-ad78-f48d441ff919",
+          "provider": "Launch Library 2"
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": 41440,
+      "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
+      "authors": [
+        {
+          "name": "NASA",
+          "socials": null
+        }
+      ],
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2026-05-16-28_Sequence.jpgHighRes_low1.jpg",
+      "news_site": "NASA",
+      "summary": "APOD Science APOD APOD: 2026 December 15 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Filaments on the […]",
+      "published_at": "2026-12-15T05:05:00Z",
+      "updated_at": "2026-12-15T05:50:10.212329Z",
+      "featured": false,
+      "launches": [],
+      "events": []
+    },
+    {
+      "id": 41439,
+      "title": "Many Shades of Lake Magadi",
+      "authors": [
+        {
+          "name": "NASA",
+          "socials": null
+        }
+      ],
+      "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/many-shades-of-lake-magadi/lakemagadi_oli_20261119.jpg",
+      "news_site": "NASA",
+      "summary": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
+      "published_at": "2026-12-15T05:01:00Z",
+      "updated_at": "2026-12-15T07:02:46.808946Z",
+      "featured": false,
+      "launches": [
+        {
+          "launch_id": "f9b109c7-494a-4dd4-a4ef-daca7ddeb763",
+          "provider": "Launch Library 2"
+        },
+        {
+          "launch_id": "f8a96988-9ba4-4480-84c4-496492e67e23",
+          "provider": "Launch Library 2"
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": 41438,
+      "title": "Kazakhstan Joins the Artemis Accords",
+      "authors": [
+        {
+          "name": "Marcia Smith",
+          "socials": null
+        }
+      ],
+      "url": "https://spacepolicyonline.com/news/kazakhstan-joins-the-artemis-accords/",
+      "image_url": "https://spacepolicyonline.com/wp-content/uploads/2026/12/Kazakhstan-Isaacman-Dec-13-26-300x182.jpg",
+      "news_site": "SpacePolicyOnline.com",
+      "summary": "Kazakhstan joined the Artemis Accords yesterday in Miami on the sidelines of the G-20 summit. Home to the historic Baikonur Cosmodrome where Yuri Gagarin became the first human to orbit […]",
+      "published_at": "2026-12-14T23:41:13Z",
+      "updated_at": "2026-12-15T00:00:49.391107Z",
+      "featured": false,
+      "launches": [],
+      "events": []
+    },
+    {
+      "id": 41437,
+      "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+      "authors": [
+        {
+          "name": "Joe Kangas",
+          "socials": null
+        }
+      ],
+      "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+      "image_url": "https://www.nasaspaceflight.com/wp-content/uploads/2025/05/julia-streak-2.jpeg",
+      "news_site": "NASASpaceflight",
+      "summary": "Ten orbital launches and one suborbital launch are scheduled for the week of Dec. 14,…\r\nThe post Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week appeared first on NASASpaceFlight.com.",
+      "published_at": "2026-12-14T22:58:33Z",
+      "updated_at": "2026-12-15T07:07:39.804453Z",
+      "featured": false,
+      "launches": [
+        {
+          "launch_id": "22e117bf-041c-49d5-9d09-7b180036e143",
+          "provider": "Launch Library 2"
+        },
+        {
+          "launch_id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
+          "provider": "Launch Library 2"
+        },
+        {
+          "launch_id": "548df42c-ae26-4cc9-921a-f0042941911a",
+          "provider": "Launch Library 2"
+        },
+        {
+          "launch_id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
+          "provider": "Launch Library 2"
+        },
+        {
+          "launch_id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+          "provider": "Launch Library 2"
+        },
+        {
+          "launch_id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
+          "provider": "Launch Library 2"
+        },
+        {
+          "launch_id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+          "provider": "Launch Library 2"
+        },
+        {
+          "launch_id": "05ffd064-8ad7-417e-a36c-905f046c602f",
+          "provider": "Launch Library 2"
+        },
+        {
+          "launch_id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
+          "provider": "Launch Library 2"
+        },
+        {
+          "launch_id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
+          "provider": "Launch Library 2"
+        },
+        {
+          "launch_id": "71b49ac5-941f-4804-9943-e9346877914a",
+          "provider": "Launch Library 2"
+        }
+      ],
+      "events": []
+    }
+  ]
+}
