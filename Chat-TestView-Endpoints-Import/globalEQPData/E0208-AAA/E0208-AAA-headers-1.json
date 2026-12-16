@@ -1,0 +1,17 @@
+{
+  "request_headers": {
+    "user-agent": "EDMS-TestView-Capture/1.0",
+    "accept": "application/json"
+  },
+  "response_headers": {
+    "date": "Wed, 16 Dec 2026 16:53:19 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "close",
+    "x-ratelimit-cost": "1.0",
+    "x-ratelimit-limit": "600.0",
+    "x-ratelimit-remaining": "599.0",
+    "x-ratelimit-reset": "1797440007",
+    "x-ratelimit-window": "60"
+  }
+}

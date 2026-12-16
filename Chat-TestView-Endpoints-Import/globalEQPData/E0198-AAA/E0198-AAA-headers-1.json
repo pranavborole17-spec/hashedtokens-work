@@ -1,0 +1,35 @@
+{
+  "request_headers": {
+    "user-agent": "EDMS-TestView-Capture/1.0",
+    "accept": "application/vnd.github+json"
+  },
+  "response_headers": {
+    "date": "Wed, 16 Dec 2026 16:53:16 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "cache-control": "public, max-age=60, s-maxage=60",
+    "vary": "Accept,Accept-Encoding, Accept, X-Requested-With",
+    "etag": "W/\"88bd0c3ce643e52bfba3c7824a48b1ea0b1dceb9b9e85cd6072b9b9e160aaa2a\"",
+    "last-modified": "Wed, 16 Dec 2026 16:38:24 GMT",
+    "x-github-media-type": "github.v3; format=json",
+    "x-github-api-version-selected": "2022-11-28",
+    "access-control-expose-headers": "ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning",
+    "access-control-allow-origin": "*",
+    "strict-transport-security": "max-age=31536000; includeSubdomains; preload",
+    "x-frame-options": "deny",
+    "x-content-type-options": "nosniff",
+    "x-xss-protection": "0",
+    "referrer-policy": "origin-when-cross-origin, strict-origin-when-cross-origin",
+    "content-security-policy": "default-src 'none'",
+    "server": "github.com",
+    "accept-ranges": "bytes",
+    "x-ratelimit-limit": "60",
+    "x-ratelimit-remaining": "49",
+    "x-ratelimit-used": "11",
+    "x-ratelimit-resource": "core",
+    "x-ratelimit-reset": "1797442100",
+    "content-length": "5945",
+    "x-github-request-id": "D263:343B0F:140D82:1F56D6:6B22C1FB",
+    "x-github-edge-region": "centralindia",
+    "connection": "close"
+  }
+}

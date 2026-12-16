@@ -1,0 +1,226 @@
+{
+  "//": "READ CONTRIBUTING.md to understand what to put under deps vs. devDeps!",
+  "bin": {
+    "vite": "bin/vite.js"
+  },
+  "bugs": {
+    "url": "https://github.com/vitejs/vite/issues"
+  },
+  "dist": {
+    "shasum": "564234216fb68763569f0bc1eec964194d7bc96b",
+    "tarball": "https://registry.npmjs.org/vite/-/vite-8.4.4.tgz",
+    "fileCount": 39,
+    "integrity": "sha512-UTXAyqEBRcwJNo562rfFirbxBDHRJg7RbYGBdSDsBp+UyZQqc3aOX39Mi0ga4gPT8T0/9w8lMTaDC/RTaJO+RQ==",
+    "signatures": [
+      {
+        "sig": "MEQCIGpMAs4Eo4ikHp+bS1NtBgFYY2T1W5qCzAiQPKfNuJCRAiBCQaSRBuRxdvhCMKd1g1dERctSB0wUuiFYWcffuBTosQ==",
+        "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+      },
+      {
+        "sig": "MEUCIQD5jMbtmrJchgdddnz5XaSFMgqknABtksD4oyyGL3V3pgIgaoDwT8RXZkfLnXUIzjf2dBhizR3FmlPuDfVHMw2AOIM=",
+        "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+      }
+    ],
+    "attestations": {
+      "url": "https://registry.npmjs.org/-/npm/v1/attestations/vite@8.4.4",
+      "provenance": {
+        "predicateType": "https://slsa.dev/provenance/v1"
+      }
+    },
+    "unpackedSize": 2612406
+  },
+  "name": "vite",
+  "type": "module",
+  "author": "Evan You",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "exports": {
+    ".": "./dist/node/index.js",
+    "./client": {
+      "types": "./client.d.ts"
+    },
+    "./types/*": {
+      "types": "./types/*"
+    },
+    "./internal": "./dist/node/internal.js",
+    "./package.json": "./package.json",
+    "./dist/client/*": "./dist/client/*",
+    "./module-runner": "./dist/node/module-runner.js",
+    "./types/internal/*": null
+  },
+  "funding": "https://github.com/vitejs/vite?sponsor=1",
+  "imports": {
+    "#types/*": "./types/*.d.ts",
+    "#dep-types/*": "./src/types/*.d.ts",
+    "#module-sync-enabled": {
+      "default": "./misc/false.js",
+      "module-sync": "./misc/true.js"
+    }
+  },
+  "license": "MIT",
+  "scripts": {
+    "dev": "premove dist && pnpm build-bundle -w",
+    "lint": "oxlint src",
+    "build": "premove dist && pnpm build-bundle && pnpm build-types",
+    "format": "oxfmt",
+    "typecheck": "tsc && tsc -p src/node && tsc -p src/client && tsc -p src/module-runner && tsc -p src/shared && tsc -p src/node/__tests_dts__ && tsc -p src/module-runner/__tests_dts__",
+    "build-types": "pnpm build-types-roll && pnpm build-types-check",
+    "build-bundle": "rolldown --config rolldown.config.ts",
+    "generate-target": "tsx scripts/generateTarget.ts",
+    "build-types-roll": "rolldown --config rolldown.dts.config.ts",
+    "build-types-check": "tsc --project tsconfig.check.json"
+  },
+  "_npmUser": {
+    "name": "GitHub Actions",
+    "trustedPublisher": {
+      "id": "github",
+      "oidcConfigId": "a2e674b1-239b-4e35-a07f-7b43debc0a8c"
+    }
+  },
+  "homepage": "https://vite.dev",
+  "keywords": [
+    "build-tool",
+    "dev-server",
+    "framework",
+    "frontend",
+    "hmr",
+    "vite"
+  ],
+  "repository": {
+    "url": "git+https://github.com/vitejs/vite.git",
+    "type": "git",
+    "directory": "packages/vite"
+  },
+  "description": "Native-ESM powered web dev build tool",
+  "directories": {},
+  "dependencies": {
+    "postcss": "^8.5.35",
+    "rolldown": "~1.5.0",
+    "picomatch": "^4.0.7",
+    "tinyglobby": "^0.2.17",
+    "lightningcss": "^1.33.0"
+  },
+  "_hasShrinkwrap": false,
+  "devDependencies": {
+    "ws": "^8.23.2",
+    "cac": "^7.1.1",
+    "ufo": "^1.6.4",
+    "cors": "^2.8.6",
+    "mlly": "^1.8.2",
+    "obug": "^1.0.2",
+    "open": "^10.2.0",
+    "sass": "^1.109.0",
+    "sirv": "^3.0.2",
+    "pathe": "^2.0.3",
+    "mrmime": "^2.0.1",
+    "nanoid": "^5.1.16",
+    "parse5": "^8.1.1",
+    "rollup": "^4.59.0",
+    "terser": "^5.51.4",
+    "connect": "^3.7.0",
+    "esbuild": "^0.28.2",
+    "premove": "^4.0.0",
+    "std-env": "^4.3.0",
+    "chokidar": "^3.6.0",
+    "tinyexec": "^1.5.1",
+    "artichokie": "^0.4.6",
+    "periscopic": "^4.0.3",
+    "picocolors": "^1.1.1",
+    "escape-html": "^1.0.3",
+    "fresh-import": "^0.2.1",
+    "http-proxy-3": "^1.23.3",
+    "magic-string": "^1.4.5",
+    "@babel/parser": "^7.29.19",
+    "@types/pnpapi": "^0.0.5",
+    "@vitest/utils": "^4.1.12",
+    "dotenv-expand": "^13.0.0",
+    "estree-walker": "^3.0.3",
+    "sass-embedded": "^1.109.0",
+    "strip-literal": "^4.0.0",
+    "postcss-import": "^16.2.0",
+    "es-module-lexer": "^3.0.5",
+    "postcss-modules": "^9.1.4",
+    "resolve.exports": "^2.0.4",
+    "@vitejs/devtools": "^0.9.2",
+    "@polka/compression": "^1.0.0-next.28",
+    "@types/escape-html": "^1.0.4",
+    "convert-source-map": "^2.0.0",
+    "@rollup/pluginutils": "^5.6.1",
+    "postcss-load-config": "^6.0.1",
+    "rolldown-plugin-dts": "^0.31.0",
+    "wasm-feature-detect": "^1.10.1",
+    "@rollup/plugin-alias": "^6.1.0",
+    "@jridgewell/remapping": "^2.3.5",
+    "rollup-plugin-license": "^3.7.2",
+    "baseline-browser-mapping": "^2.11.44",
+    "launch-editor-middleware": "^2.14.2",
+    "@jridgewell/trace-mapping": "^0.3.31",
+    "host-validation-middleware": "^0.1.4",
+    "@jridgewell/sourcemap-codec": "^1.6.0",
+    "@voidzero-dev/vite-task-client": "^0.2.0",
+    "@rollup/plugin-dynamic-import-vars": "2.1.4"
+  },
+  "peerDependencies": {
+    "tsx": "^4.8.1",
+    "jiti": ">=1.21.0",
+    "less": "^4.0.0",
+    "sass": "^1.70.0",
+    "yaml": "^2.4.2",
+    "stylus": ">=0.54.8",
+    "terser": "^5.16.0",
+    "esbuild": "^0.27.0 || ^0.28.0",
+    "sugarss": "^5.0.0",
+    "@types/node": "^20.19.0 || >=22.12.0",
+    "sass-embedded": "^1.70.0",
+    "@vitejs/devtools": "^0.7.1 || ^0.8.0 || ^0.9.0"
+  },
+  "optionalDependencies": {
+    "fsevents": "~2.3.3",
+    "napi-windows-process-start-time": "^0.1.0"
+  },
+  "peerDependenciesMeta": {
+    "tsx": {
+      "optional": true
+    },
+    "jiti": {
+      "optional": true
+    },
+    "less": {
+      "optional": true
+    },
+    "sass": {
+      "optional": true
+    },
+    "yaml": {
+      "optional": true
+    },
+    "stylus": {
+      "optional": true
+    },
+    "terser": {
+      "optional": true
+    },
+    "esbuild": {
+      "optional": true
+    },
+    "sugarss": {
+      "optional": true
+    },
+    "@types/node": {
+      "optional": true
+    },
+    "sass-embedded": {
+      "optional": true
+    },
+    "@vitejs/devtools": {
+      "optional": true
+    }
+  },
+  "_npmOperationalInternal": {
+    "tmp": "tmp/vite_8.4.4_1797334358205_0.4499923611065436",
+    "host": "s3://npm-registry-packages-npm-production"
+  },
+  "_id": "vite@8.4.4",
+  "version": "8.4.4"
+}

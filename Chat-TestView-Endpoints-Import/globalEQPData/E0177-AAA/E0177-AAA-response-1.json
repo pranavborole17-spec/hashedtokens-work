@@ -1,0 +1,60 @@
+{
+  "name": "devise",
+  "downloads": 311231371,
+  "version": "5.0.4",
+  "version_created_at": "2026-05-08T14:37:13.570Z",
+  "version_downloads": 17078084,
+  "platform": "ruby",
+  "ruby_abi": null,
+  "authors": "José Valim, Carlos Antônio",
+  "info": "Flexible authentication solution for Rails with Warden",
+  "licenses": [
+    "MIT"
+  ],
+  "metadata": {
+    "wiki_uri": "https://github.com/heartcombo/devise/wiki",
+    "homepage_uri": "https://github.com/heartcombo/devise",
+    "changelog_uri": "https://github.com/heartcombo/devise/blob/main/CHANGELOG.md",
+    "bug_tracker_uri": "https://github.com/heartcombo/devise/issues",
+    "source_code_uri": "https://github.com/heartcombo/devise",
+    "documentation_uri": "https://rubydoc.info/github/heartcombo/devise"
+  },
+  "yanked": false,
+  "sha": "d605f2b85854e74e56ee789e2d398702bc2d06e6bcd894717a670a3199c74cc1",
+  "spec_sha": "363d30ca61cda5944578654006e128ca0b53b7f30994fcb45ec36de282c4d2f0",
+  "project_uri": "https://rubygems.org/gems/devise",
+  "gem_uri": "https://rubygems.org/gems/devise-5.0.4.gem",
+  "homepage_uri": "https://github.com/heartcombo/devise",
+  "wiki_uri": "https://github.com/heartcombo/devise/wiki",
+  "documentation_uri": "https://rubydoc.info/github/heartcombo/devise",
+  "mailing_list_uri": null,
+  "source_code_uri": "https://github.com/heartcombo/devise",
+  "bug_tracker_uri": "https://github.com/heartcombo/devise/issues",
+  "changelog_uri": "https://github.com/heartcombo/devise/blob/main/CHANGELOG.md",
+  "funding_uri": null,
+  "dependencies": {
+    "development": [],
+    "runtime": [
+      {
+        "name": "bcrypt",
+        "requirements": "~> 3.0"
+      },
+      {
+        "name": "orm_adapter",
+        "requirements": "~> 0.1"
+      },
+      {
+        "name": "railties",
+        "requirements": ">= 7.0"
+      },
+      {
+        "name": "responders",
+        "requirements": ">= 0"
+      },
+      {
+        "name": "warden",
+        "requirements": "~> 1.2.3"
+      }
+    ]
+  }
+}

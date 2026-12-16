@@ -1,0 +1,36 @@
+{
+  "request_headers": {
+    "user-agent": "EDMS-TestView-Capture/1.0",
+    "accept": "application/json"
+  },
+  "response_headers": {
+    "connection": "close",
+    "content-length": "1740",
+    "content-type": "application/json; charset=utf-8",
+    "x-frame-options": "SAMEORIGIN",
+    "x-xss-protection": "0",
+    "x-content-type-options": "nosniff",
+    "x-permitted-cross-domain-policies": "none",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "cross-origin-opener-policy": "same-origin",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET",
+    "access-control-max-age": "1728000",
+    "cache-control": "max-age=60, public",
+    "x-request-id": "5c7d5f3c-3fc4-4198-9638-e940a24cd8d6",
+    "x-runtime": "0.028520",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "x-backend": "F_Rails 32.188.115.124:443",
+    "accept-ranges": "bytes",
+    "age": "0",
+    "date": "Wed, 16 Dec 2026 16:53:12 GMT",
+    "via": "1.1 varnish",
+    "x-served-by": "cache-bom-vanm7210037-BOM",
+    "x-cache": "MISS",
+    "x-cache-hits": "0",
+    "x-timer": "S1797439992.513527,VS0,VE1094",
+    "vary": "Accept-Encoding",
+    "etag": "\"d66adbb7293f149c655fdbf944d6f654\"",
+    "server": "RubyGems.org"
+  }
+}

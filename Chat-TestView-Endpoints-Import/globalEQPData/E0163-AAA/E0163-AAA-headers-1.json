@@ -1,0 +1,18 @@
+{
+  "request_headers": {
+    "user-agent": "EDMS-TestView-Capture/1.0",
+    "accept": "application/json"
+  },
+  "response_headers": {
+    "date": "Wed, 16 Dec 2026 16:53:06 GMT",
+    "content-type": "application/json",
+    "content-length": "5326",
+    "connection": "close",
+    "cf-ray": "a6af33cb487ed8ea-BOM",
+    "cf-cache-status": "DYNAMIC",
+    "access-control-allow-origin": "*",
+    "cache-control": "max-age=300",
+    "server": "cloudflare",
+    "vary": "accept-encoding, accept"
+  }
+}

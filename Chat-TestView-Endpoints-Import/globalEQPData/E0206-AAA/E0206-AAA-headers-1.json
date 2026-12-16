@@ -1,0 +1,20 @@
+{
+  "request_headers": {
+    "accept": "application/json",
+    "user-agent": "edms-testview-capture/1.0"
+  },
+  "response_headers": {
+    "server": "nginx/1.30.9",
+    "date": "Wed, 16 Dec 2026 16:53:50 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "close",
+    "content-security-policy-report-only": "script-src 'self' https://*.archive.org https://www.recaptcha.net https://www.gstatic.com; object-src 'none'; base-uri 'self'",
+    "access-control-allow-origin": "*",
+    "access-control-allow-method": "GET, OPTIONS",
+    "access-control-max-age": "86400",
+    "x-ol-stats": "\"MC 2 0.008 TT 0 0.011\"",
+    "vary": "Accept-Encoding",
+    "referrer-policy": "no-referrer-when-downgrade"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "works": [
+    {
+      "key": "/works/OL1168083W"
+    }
+  ],
+  "title": "1984",
+  "publishers": [
+    "New American Library"
+  ],
+  "publish_date": "1961",
+  "key": "/books/OL63235753M",
+  "type": {
+    "key": "/type/edition"
+  },
+  "copyright_date": "1961",
+  "series": [
+    "Signet Classic"
+  ],
+  "description": "One of the most celebrated classics of the twentieth century, this cautionary tale of a man trapped under the gaze of an authoritarian state is more relevant now than ever before. Winston Smith works in the Ministry of Truth-or Minitrue as it is called in Newspeak-where he alters newspapers and reports to follow the arbitrary dictates of Big Brother's propaganda. Beneath his outward conformity, however, Winston dreams of sharing his treasonable thoughts and breaking through the loneliness in which he lives. Thus, he takes his first dangerous steps, writing a diary of his doubts and then falling in love with a woman of the Party, the beautiful and brave Julia. They know their love is doomed, but Julia says, \"They can make you say anything-anything-but they can't make you believe it.\" But in Oceania, there is no possibility of solidarity, rebellion, or love-and the Party can reach anywhere. \r\n\r\n1984 is one of the greatest political novels of the last century, capable of shaking our conscience with its visionary nature. It is both a denunciation of totalitarianism and a strenuous defense of individual integrity. The entire novel focuses on the contradictions of power, the conflict between the individual and society, and the deceptions of utopia. Never before, in the age of the Internet, has it been so surprisingly relevant.",
+  "covers": [
+    15286255
+  ],
+  "languages": [
+    {
+      "key": "/languages/eng"
+    }
+  ],
+  "isbn_13": [
+    "9780451524935"
+  ],
+  "isbn_10": [
+    "0451524934"
+  ],
+  "latest_revision": 5,
+  "revision": 5,
+  "created": {
+    "type": "/type/datetime",
+    "value": "2026-11-29T00:19:02.499061"
+  },
+  "last_modified": {
+    "type": "/type/datetime",
+    "value": "2026-11-29T00:27:24.499361"
+  }
+}

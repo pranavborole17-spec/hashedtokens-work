@@ -1,0 +1,27 @@
+{
+  "request_headers": {
+    "user-agent": "EDMS-TestView-Capture/1.0",
+    "accept": "application/json"
+  },
+  "response_headers": {
+    "connection": "close",
+    "content-length": "463810",
+    "access-control-allow-origin": "*",
+    "content-type": "application/json",
+    "nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
+    "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=lwvWOj6ApamK3HtqzPtI82ZO1XAX9juQct72ROu%2FAM8%3D\\u0026sid=af571f24-03ee-46d1-9f90-ab9030c2c74c\\u0026ts=1797439988\"}],\"max_age\":3600}",
+    "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=lwvWOj6ApamK3HtqzPtI82ZO1XAX9juQct72ROu%2FAM8%3D&sid=af571f24-03ee-46d1-9f90-ab9030c2c74c&ts=1797439988\"",
+    "server": "Heroku",
+    "via": "1.1 heroku-router, 1.1 varnish",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-xss-protection": "0",
+    "accept-ranges": "bytes",
+    "date": "Wed, 16 Dec 2026 16:53:08 GMT",
+    "x-served-by": "cache-bom-vanm7210037-BOM",
+    "x-cache": "MISS",
+    "x-cache-hits": "0",
+    "vary": "accept-encoding",
+    "strict-transport-security": "max-age=31536000; includeSubDomains"
+  }
+}

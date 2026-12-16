@@ -1926,19 +1926,956 @@
         "space"
       ],
       "updated_at": "2026-12-15 17:42:29"
+    },
+    {
+      "annotation": "Get the latest react npm package metadata.",
+      "created_at": "2026-12-16 22:23:05",
+      "eid": "E0160-AAA",
+      "endpoint_str": "https://registry.npmjs.org/react/latest",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 717,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "packages"
+      ],
+      "updated_at": "2026-12-16 22:23:05"
+    },
+    {
+      "annotation": "Get the latest express npm package metadata.",
+      "created_at": "2026-12-16 22:23:05",
+      "eid": "E0161-AAA",
+      "endpoint_str": "https://registry.npmjs.org/express/latest",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 721,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "packages"
+      ],
+      "updated_at": "2026-12-16 22:23:05"
+    },
+    {
+      "annotation": "Get the latest typescript npm package metadata.",
+      "created_at": "2026-12-16 22:23:05",
+      "eid": "E0162-AAA",
+      "endpoint_str": "https://registry.npmjs.org/typescript/latest",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 221,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "packages"
+      ],
+      "updated_at": "2026-12-16 22:23:05"
+    },
+    {
+      "annotation": "Get the latest vite npm package metadata.",
+      "created_at": "2026-12-16 22:23:07",
+      "eid": "E0163-AAA",
+      "endpoint_str": "https://registry.npmjs.org/vite/latest",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 2576,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "packages"
+      ],
+      "updated_at": "2026-12-16 22:23:07"
+    },
+    {
+      "annotation": "Get the latest axios npm package metadata.",
+      "created_at": "2026-12-16 22:23:05",
+      "eid": "E0164-AAA",
+      "endpoint_str": "https://registry.npmjs.org/axios/latest",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 368,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "packages"
+      ],
+      "updated_at": "2026-12-16 22:23:05"
+    },
+    {
+      "annotation": "Get PyPI metadata for flask.",
+      "created_at": "2026-12-16 22:23:10",
+      "eid": "E0165-AAA",
+      "endpoint_str": "https://pypi.org/pypi/flask/json",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 5113,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "packages"
+      ],
+      "updated_at": "2026-12-16 22:23:10"
+    },
+    {
+      "annotation": "Get PyPI metadata for django.",
+      "created_at": "2026-12-16 22:23:28",
+      "eid": "E0166-AAA",
+      "endpoint_str": "https://pypi.org/pypi/django/json",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 102,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "packages"
+      ],
+      "updated_at": "2026-12-16 22:23:28"
+    },
+    {
+      "annotation": "Get PyPI metadata for numpy.",
+      "created_at": "2026-12-16 22:23:10",
+      "eid": "E0167-AAA",
+      "endpoint_str": "https://pypi.org/pypi/numpy/json",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 4489,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "packages"
+      ],
+      "updated_at": "2026-12-16 22:23:10"
+    },
+    {
+      "annotation": "Get PyPI metadata for pandas.",
+      "created_at": "2026-12-16 22:23:08",
+      "eid": "E0168-AAA",
+      "endpoint_str": "https://pypi.org/pypi/pandas/json",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 772,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "packages"
+      ],
+      "updated_at": "2026-12-16 22:23:08"
+    },
+    {
+      "annotation": "Get PyPI metadata for fastapi.",
+      "created_at": "2026-12-16 22:23:08",
+      "eid": "E0169-AAA",
+      "endpoint_str": "https://pypi.org/pypi/fastapi/json",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 363,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "packages"
+      ],
+      "updated_at": "2026-12-16 22:23:08"
+    },
+    {
+      "annotation": "Get crates.io metadata for the tokio Rust crate.",
+      "created_at": "2026-12-16 22:23:10",
+      "eid": "E0170-AAA",
+      "endpoint_str": "https://crates.io/api/v1/crates/tokio",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 1796,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "packages"
+      ],
+      "updated_at": "2026-12-16 22:23:10"
+    },
+    {
+      "annotation": "Get crates.io metadata for the clap Rust crate.",
+      "created_at": "2026-12-16 22:23:12",
+      "eid": "E0171-AAA",
+      "endpoint_str": "https://crates.io/api/v1/crates/clap",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 1862,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "packages"
+      ],
+      "updated_at": "2026-12-16 22:23:12"
+    },
+    {
+      "annotation": "Get crates.io metadata for the rand Rust crate.",
+      "created_at": "2026-12-16 22:23:12",
+      "eid": "E0172-AAA",
+      "endpoint_str": "https://crates.io/api/v1/crates/rand",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 1454,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "packages"
+      ],
+      "updated_at": "2026-12-16 22:23:12"
+    },
+    {
+      "annotation": "Get crates.io metadata for the reqwest Rust crate.",
+      "created_at": "2026-12-16 22:23:12",
+      "eid": "E0173-AAA",
+      "endpoint_str": "https://crates.io/api/v1/crates/reqwest",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 1570,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "packages"
+      ],
+      "updated_at": "2026-12-16 22:23:12"
+    },
+    {
+      "annotation": "Get crates.io metadata for the anyhow Rust crate.",
+      "created_at": "2026-12-16 22:23:13",
+      "eid": "E0174-AAA",
+      "endpoint_str": "https://crates.io/api/v1/crates/anyhow",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 1354,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "packages"
+      ],
+      "updated_at": "2026-12-16 22:23:13"
+    },
+    {
+      "annotation": "Get RubyGems metadata for sinatra.",
+      "created_at": "2026-12-16 22:23:13",
+      "eid": "E0175-AAA",
+      "endpoint_str": "https://rubygems.org/api/v1/gems/sinatra.json",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 1137,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "packages"
+      ],
+      "updated_at": "2026-12-16 22:23:13"
+    },
+    {
+      "annotation": "Get RubyGems metadata for rack.",
+      "created_at": "2026-12-16 22:23:13",
+      "eid": "E0176-AAA",
+      "endpoint_str": "https://rubygems.org/api/v1/gems/rack.json",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 1137,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "packages"
+      ],
+      "updated_at": "2026-12-16 22:23:13"
+    },
+    {
+      "annotation": "Get RubyGems metadata for devise.",
+      "created_at": "2026-12-16 22:23:14",
+      "eid": "E0177-AAA",
+      "endpoint_str": "https://rubygems.org/api/v1/gems/devise.json",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 1553,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "packages"
+      ],
+      "updated_at": "2026-12-16 22:23:14"
+    },
+    {
+      "annotation": "Get RubyGems metadata for nokogiri.",
+      "created_at": "2026-12-16 22:23:14",
+      "eid": "E0178-AAA",
+      "endpoint_str": "https://rubygems.org/api/v1/gems/nokogiri.json",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 928,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "packages"
+      ],
+      "updated_at": "2026-12-16 22:23:14"
+    },
+    {
+      "annotation": "Get RubyGems metadata for rspec.",
+      "created_at": "2026-12-16 22:23:14",
+      "eid": "E0179-AAA",
+      "endpoint_str": "https://rubygems.org/api/v1/gems/rspec.json",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 865,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "packages"
+      ],
+      "updated_at": "2026-12-16 22:23:14"
+    },
+    {
+      "annotation": "List published NuGet versions for microsoft.extensions.logging.",
+      "created_at": "2026-12-16 22:23:14",
+      "eid": "E0180-AAA",
+      "endpoint_str": "https://api.nuget.org/v3-flatcontainer/microsoft.extensions.logging/index.json",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 72,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "packages"
+      ],
+      "updated_at": "2026-12-16 22:23:14"
+    },
+    {
+      "annotation": "List published NuGet versions for serilog.",
+      "created_at": "2026-12-16 22:23:14",
+      "eid": "E0181-AAA",
+      "endpoint_str": "https://api.nuget.org/v3-flatcontainer/serilog/index.json",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 56,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "packages"
+      ],
+      "updated_at": "2026-12-16 22:23:14"
+    },
+    {
+      "annotation": "List published NuGet versions for nunit.",
+      "created_at": "2026-12-16 22:23:14",
+      "eid": "E0182-AAA",
+      "endpoint_str": "https://api.nuget.org/v3-flatcontainer/nunit/index.json",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 48,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "packages"
+      ],
+      "updated_at": "2026-12-16 22:23:14"
+    },
+    {
+      "annotation": "List published NuGet versions for xunit.",
+      "created_at": "2026-12-16 22:23:14",
+      "eid": "E0183-AAA",
+      "endpoint_str": "https://api.nuget.org/v3-flatcontainer/xunit/index.json",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 58,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "packages"
+      ],
+      "updated_at": "2026-12-16 22:23:14"
+    },
+    {
+      "annotation": "List published NuGet versions for dapper.",
+      "created_at": "2026-12-16 22:23:14",
+      "eid": "E0184-AAA",
+      "endpoint_str": "https://api.nuget.org/v3-flatcontainer/dapper/index.json",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 54,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "packages"
+      ],
+      "updated_at": "2026-12-16 22:23:14"
+    },
+    {
+      "annotation": "List recent public Docker tags for redis.",
+      "created_at": "2026-12-16 22:23:14",
+      "eid": "E0185-AAA",
+      "endpoint_str": "https://hub.docker.com/v2/repositories/library/redis/tags?page_size=3",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 358,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "containers"
+      ],
+      "updated_at": "2026-12-16 22:23:14"
+    },
+    {
+      "annotation": "List recent public Docker tags for ubuntu.",
+      "created_at": "2026-12-16 22:23:14",
+      "eid": "E0186-AAA",
+      "endpoint_str": "https://hub.docker.com/v2/repositories/library/ubuntu/tags?page_size=3",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 271,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "containers"
+      ],
+      "updated_at": "2026-12-16 22:23:14"
+    },
+    {
+      "annotation": "List recent public Docker tags for node.",
+      "created_at": "2026-12-16 22:23:15",
+      "eid": "E0187-AAA",
+      "endpoint_str": "https://hub.docker.com/v2/repositories/library/node/tags?page_size=3",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 332,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "containers"
+      ],
+      "updated_at": "2026-12-16 22:23:15"
+    },
+    {
+      "annotation": "List recent public Docker tags for python.",
+      "created_at": "2026-12-16 22:23:15",
+      "eid": "E0188-AAA",
+      "endpoint_str": "https://hub.docker.com/v2/repositories/library/python/tags?page_size=3",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 324,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "containers"
+      ],
+      "updated_at": "2026-12-16 22:23:15"
+    },
+    {
+      "annotation": "List recent public Docker tags for alpine.",
+      "created_at": "2026-12-16 22:23:15",
+      "eid": "E0189-AAA",
+      "endpoint_str": "https://hub.docker.com/v2/repositories/library/alpine/tags?page_size=3",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 326,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "containers"
+      ],
+      "updated_at": "2026-12-16 22:23:15"
+    },
+    {
+      "annotation": "Get public GitHub repository metadata for psf/requests.",
+      "created_at": "2026-12-16 22:23:15",
+      "eid": "E0190-AAA",
+      "endpoint_str": "https://api.github.com/repos/psf/requests",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 568,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "source-control"
+      ],
+      "updated_at": "2026-12-16 22:23:15"
+    },
+    {
+      "annotation": "Get public GitHub repository metadata for microsoft/vscode.",
+      "created_at": "2026-12-16 22:23:15",
+      "eid": "E0191-AAA",
+      "endpoint_str": "https://api.github.com/repos/microsoft/vscode",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 574,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "source-control"
+      ],
+      "updated_at": "2026-12-16 22:23:15"
+    },
+    {
+      "annotation": "Get public GitHub repository metadata for nodejs/node.",
+      "created_at": "2026-12-16 22:23:15",
+      "eid": "E0192-AAA",
+      "endpoint_str": "https://api.github.com/repos/nodejs/node",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 446,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "source-control"
+      ],
+      "updated_at": "2026-12-16 22:23:15"
+    },
+    {
+      "annotation": "Get public GitHub repository metadata for rust-lang/rust.",
+      "created_at": "2026-12-16 22:23:16",
+      "eid": "E0193-AAA",
+      "endpoint_str": "https://api.github.com/repos/rust-lang/rust",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 403,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "source-control"
+      ],
+      "updated_at": "2026-12-16 22:23:16"
+    },
+    {
+      "annotation": "Get public GitHub repository metadata for pytest-dev/pytest.",
+      "created_at": "2026-12-16 22:23:16",
+      "eid": "E0194-AAA",
+      "endpoint_str": "https://api.github.com/repos/pytest-dev/pytest",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 402,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "source-control"
+      ],
+      "updated_at": "2026-12-16 22:23:16"
+    },
+    {
+      "annotation": "Get public GitHub repository metadata for pallets/flask.",
+      "created_at": "2026-12-16 22:23:16",
+      "eid": "E0195-AAA",
+      "endpoint_str": "https://api.github.com/repos/pallets/flask",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 463,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "source-control"
+      ],
+      "updated_at": "2026-12-16 22:23:16"
+    },
+    {
+      "annotation": "Get public GitHub repository metadata for golang/go.",
+      "created_at": "2026-12-16 22:23:16",
+      "eid": "E0196-AAA",
+      "endpoint_str": "https://api.github.com/repos/golang/go",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 378,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "source-control"
+      ],
+      "updated_at": "2026-12-16 22:23:16"
+    },
+    {
+      "annotation": "Get public GitHub repository metadata for kubernetes/kubernetes.",
+      "created_at": "2026-12-16 22:23:16",
+      "eid": "E0197-AAA",
+      "endpoint_str": "https://api.github.com/repos/kubernetes/kubernetes",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 399,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "source-control"
+      ],
+      "updated_at": "2026-12-16 22:23:16"
+    },
+    {
+      "annotation": "Get public GitHub repository metadata for facebook/react.",
+      "created_at": "2026-12-16 22:23:17",
+      "eid": "E0198-AAA",
+      "endpoint_str": "https://api.github.com/repos/facebook/react",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 823,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "source-control"
+      ],
+      "updated_at": "2026-12-16 22:23:17"
+    },
+    {
+      "annotation": "Get public GitHub repository metadata for pandas-dev/pandas.",
+      "created_at": "2026-12-16 22:23:17",
+      "eid": "E0199-AAA",
+      "endpoint_str": "https://api.github.com/repos/pandas-dev/pandas",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 1412,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "source-control"
+      ],
+      "updated_at": "2026-12-16 22:23:17"
+    },
+    {
+      "annotation": "Look up the Magic: The Gathering card Black Lotus.",
+      "created_at": "2026-12-16 22:23:17",
+      "eid": "E0200-AAA",
+      "endpoint_str": "https://api.scryfall.com/cards/named?exact=Black%20Lotus",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 1069,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "games"
+      ],
+      "updated_at": "2026-12-16 22:23:17"
+    },
+    {
+      "annotation": "Look up the Magic: The Gathering card Lightning Bolt.",
+      "created_at": "2026-12-16 22:23:17",
+      "eid": "E0201-AAA",
+      "endpoint_str": "https://api.scryfall.com/cards/named?exact=Lightning%20Bolt",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 917,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "games"
+      ],
+      "updated_at": "2026-12-16 22:23:17"
+    },
+    {
+      "annotation": "Look up the Magic: The Gathering card Sol Ring.",
+      "created_at": "2026-12-16 22:23:18",
+      "eid": "E0202-AAA",
+      "endpoint_str": "https://api.scryfall.com/cards/named?exact=Sol%20Ring",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 1119,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "games"
+      ],
+      "updated_at": "2026-12-16 22:23:18"
+    },
+    {
+      "annotation": "Find a GBIF species record for Homo sapiens.",
+      "created_at": "2026-12-16 22:23:18",
+      "eid": "E0203-AAA",
+      "endpoint_str": "https://api.gbif.org/v1/species/match?name=Homo%20sapiens",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 708,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "biology"
+      ],
+      "updated_at": "2026-12-16 22:23:18"
+    },
+    {
+      "annotation": "Find a GBIF species record for Panthera leo.",
+      "created_at": "2026-12-16 22:23:18",
+      "eid": "E0204-AAA",
+      "endpoint_str": "https://api.gbif.org/v1/species/match?name=Panthera%20leo",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 759,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "biology"
+      ],
+      "updated_at": "2026-12-16 22:23:18"
+    },
+    {
+      "annotation": "Find a GBIF species record for Quercus robur.",
+      "created_at": "2026-12-16 22:23:19",
+      "eid": "E0205-AAA",
+      "endpoint_str": "https://api.gbif.org/v1/species/match?name=Quercus%20robur",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 709,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "biology"
+      ],
+      "updated_at": "2026-12-16 22:23:19"
+    },
+    {
+      "annotation": "Look up a book record by ISBN.",
+      "created_at": "2026-12-16 22:23:20",
+      "eid": "E0206-AAA",
+      "endpoint_str": "https://openlibrary.org/isbn/9780451524935.json",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 2235,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "books"
+      ],
+      "updated_at": "2026-12-16 22:23:20"
+    },
+    {
+      "annotation": "Get a specific Open Library work record.",
+      "created_at": "2026-12-16 22:23:19",
+      "eid": "E0207-AAA",
+      "endpoint_str": "https://openlibrary.org/works/OL45883W.json",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 1093,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "books"
+      ],
+      "updated_at": "2026-12-16 22:23:19"
+    },
+    {
+      "annotation": "Get current weather for Toronto.",
+      "created_at": "2026-12-16 22:23:20",
+      "eid": "E0208-AAA",
+      "endpoint_str": "https://api.open-meteo.com/v1/forecast?latitude=43.6532&longitude=-79.3832&current=temperature_2m,relative_humidity_2m&forecast_days=1",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 806,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "weather"
+      ],
+      "updated_at": "2026-12-16 22:23:20"
+    },
+    {
+      "annotation": "Get current weather for Paris.",
+      "created_at": "2026-12-16 22:23:20",
+      "eid": "E0209-AAA",
+      "endpoint_str": "https://api.open-meteo.com/v1/forecast?latitude=48.8566&longitude=2.3522&current=temperature_2m,relative_humidity_2m&forecast_days=1",
+      "method": "GET",
+      "qps": [
+        {
+          "method": "GET",
+          "request_number": 1,
+          "response_time_ms": 804,
+          "status_code": 200
+        }
+      ],
+      "tags": [
+        "weather"
+      ],
+      "updated_at": "2026-12-16 22:23:20"
     }
-  ],
-  "format": "edms-repoview",
-  "repoview": {
-    "annotation": "Saved Test View captures for endpoints suggested in this chat; privacy-sensitive header and synthetic profile fields are redacted.",
-    "created_at": "2026-12-11 23:41:07",
-    "kind": "repoview",
-    "name": "chat-tested-endpoints",
-    "source": "test-view-chat-suggestions",
-    "tags": [
-      "chat-test",
-      "captured-qps"
-    ]
-  },
-  "version": 1
+  ]
 }

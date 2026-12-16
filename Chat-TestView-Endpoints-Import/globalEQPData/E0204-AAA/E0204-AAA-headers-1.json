@@ -1,0 +1,18 @@
+{
+  "request_headers": {
+    "user-agent": "EDMS-TestView-Capture/1.0",
+    "accept": "application/json"
+  },
+  "response_headers": {
+    "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "content-type": "application/json",
+    "date": "Wed, 16 Dec 2026 16:36:54 GMT",
+    "cache-control": "public, max-age=3601",
+    "x-varnish": "39980208683 39951542259",
+    "age": "983",
+    "via": "1.1 prodapicache-vh.gbif.org (Varnish/9.0)",
+    "accept-ranges": "bytes",
+    "content-length": "433",
+    "connection": "close"
+  }
+}

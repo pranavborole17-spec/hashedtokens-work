@@ -1,0 +1,26 @@
+{
+  "request_headers": {
+    "user-agent": "EDMS-TestView-Capture/1.0",
+    "accept": "application/json"
+  },
+  "response_headers": {
+    "date": "Wed, 16 Dec 2026 16:53:14 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "close",
+    "x-ratelimit-limit": "180",
+    "x-ratelimit-reset": "1797440054",
+    "x-ratelimit-remaining": "177",
+    "x-ratelimit-ip": "103.185.235.149",
+    "x-trace-id": "67266c7e36ddef3524eee0ac8b6d28fd",
+    "x-trace-sampled": "false",
+    "x-frame-options": "deny",
+    "x-content-type-options": "nosniff",
+    "x-xss-protection": "1; mode=block",
+    "strict-transport-security": "max-age=31536000",
+    "cf-cache-status": "DYNAMIC",
+    "vary": "accept-encoding",
+    "server": "cloudflare",
+    "cf-ray": "a6af33fb7a0f3026-BOM"
+  }
+}

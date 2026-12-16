@@ -1,0 +1,21 @@
+{
+  "request_headers": {
+    "user-agent": "EDMS-TestView-Capture/1.0",
+    "accept": "application/json"
+  },
+  "response_headers": {
+    "date": "Wed, 16 Dec 2026 16:53:04 GMT",
+    "content-type": "application/json",
+    "content-length": "4833",
+    "connection": "close",
+    "cf-ray": "a6af33be3aafb1fe-BOM",
+    "cf-cache-status": "HIT",
+    "accept-ranges": "bytes",
+    "access-control-allow-origin": "*",
+    "age": "227",
+    "cache-control": "public, max-age=300",
+    "last-modified": "Wed, 16 Dec 2026 16:49:16 GMT",
+    "server": "cloudflare",
+    "vary": "accept-encoding, accept"
+  }
+}

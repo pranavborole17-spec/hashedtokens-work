@@ -1,0 +1,36 @@
+{
+  "request_headers": {
+    "user-agent": "EDMS-TestView-Capture/1.0",
+    "accept": "application/json"
+  },
+  "response_headers": {
+    "connection": "close",
+    "content-length": "1637",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-request-id": "c6cb42a4-2856-4162-9e75-817251a7ed08",
+    "access-control-max-age": "1728000",
+    "cross-origin-opener-policy": "same-origin",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-content-type-options": "nosniff",
+    "x-runtime": "0.023092",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "access-control-allow-origin": "*",
+    "content-type": "application/json; charset=utf-8",
+    "access-control-allow-methods": "GET",
+    "cache-control": "max-age=60, public",
+    "via": "1.1 varnish, 1.1 varnish",
+    "x-xss-protection": "0",
+    "x-backend": "F_sigsci_waf 151.101.209.51:443",
+    "accept-ranges": "bytes",
+    "age": "0",
+    "date": "Wed, 16 Dec 2026 16:53:13 GMT",
+    "x-served-by": "cache-bom-vanm7210031-BOM, cache-bom-vanm7210031-BOM, cache-bom-vanm7210066-BOM",
+    "x-cache": "MISS, MISS",
+    "x-cache-hits": "0, 0",
+    "x-timer": "S1797439993.664786,VS0,VE1227",
+    "vary": "Accept-Encoding",
+    "etag": "\"937041abba40ec7ffd40b5b24aebf6c1\"",
+    "server": "RubyGems.org"
+  }
+}
